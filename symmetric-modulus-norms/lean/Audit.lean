@@ -1,0 +1,5 @@
+import SymmetricModulusNorms
+
+#print axioms SymmetricModulusNorms.symModOpNorm2_universal_breakdown
+#print axioms SymmetricModulusNorms.symModOpNorm_all_dim_universal_breakdown
+#print axioms SymmetricModulusNorms.symmetric_norm_square_extension_p2_theorem

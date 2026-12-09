@@ -1,0 +1,11 @@
+Verified Lean 4.28.0 + Mathlib v4.28.0 full-project build and axiom audit log (`g2-lean-cpu-19a`).
+Command 1: LEAN_NUM_THREADS=2 CUDA_VISIBLE_DEVICES="" lake build  -> exit_code = 0 (372.25s, 3123 jobs, 0 warnings)
+Command 2: LEAN_NUM_THREADS=2 CUDA_VISIBLE_DEVICES="" lake env lean Audit.lean -> exit_code = 0 (43.74s, 47/47 theorems, 0 sorryAx)
+✔ [3113/3123] Built SymmetricModulusNorms.ModulusDefs (37s)
+✔ [3114/3123] Built SymmetricModulusNorms.QuadraticNormTheorem (37s)
+✔ [3116/3123] Built SymmetricModulusNorms.UniversalBreakdown (149s)
+✔ [3117/3123] Built SymmetricModulusNorms.AllDimLiftAndSchatten (34s)
+Build completed successfully (3123 jobs).
+'SymmetricModulusNorms.symModOpNorm2_universal_breakdown' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulusNorms.symmetric_norm_square_extension_p2_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulusNorms.symModOpNorm_all_dim_universal_breakdown' depends on axioms: [propext, Classical.choice, Quot.sound]
