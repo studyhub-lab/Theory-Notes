@@ -2,6 +2,13 @@
 
 Selected mathematical results with inspectable proofs and reproducible verification.
 
+## Read and cite
+
+| Resource | DOI |
+| --- | --- |
+| **Preprint (PDF):** *Symmetric Power-Mean Matrix Moduli: Lean-Verified Results for Real Matrices*, Chengjin Li and Yifan Zeng | [10.5281/zenodo.25021436](https://doi.org/10.5281/zenodo.25021436) |
+| **Lean 4 proof archive:** source snapshot and verification excerpt | [10.5281/zenodo.25020585](https://doi.org/10.5281/zenodo.25020585) |
+
 ## Symmetric power-mean matrix moduli
 
 This note records the real-matrix core of the symmetric-modulus result. For the power-mean symmetric modulus
@@ -31,4 +38,4 @@ shasum -a 256 -c verification/source-sha256.txt
 
 [Audit.lean](symmetric-modulus-norms/lean/Audit.lean) lists the three core declarations. The four proof modules are unchanged from the verified source package; the two entry files in this export narrow the imports and audit. The [archived excerpt](symmetric-modulus-norms/lean/verification/archived-core-excerpt.txt) records the full source package's successful build and the three declarations' axiom reports. It is not a fresh run of this extracted repository.
 
-When citing this artifact, use the public Git commit and the Lean declaration name.
+Cite the preprint for the mathematical exposition and the Lean archive for the formal artifact. For a specific formal result, also give the Lean declaration and the [archived source commit](https://github.com/studyhub-lab/Theory-Notes/tree/9c1ca8f40f860b61a940a9f1407896d33e964fad).
