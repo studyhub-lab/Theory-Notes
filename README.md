@@ -62,4 +62,76 @@ The packages use Lean 4.28.0 and pinned mathlib dependencies. Archived build, ke
 
 ## Citation
 
-Cite the preprint DOI for the mathematical result. For formal verification, cite the archive DOI or the combined record, and include the Lean declaration and source revision. The matrix note has separate paper and Lean DOIs; the other records each contain both the PDF and the Lean ZIP.
+To cite a mathematical result, copy the BibTeX entry for its preprint. Each DOI identifies a specific version. [Download all entries as a BibTeX file](CITATIONS.bib).
+
+### Symmetric power-mean matrix moduli
+
+```bibtex
+@misc{LiZeng2026MatrixModuli,
+  author       = {Li, Chengjin and Zeng, Yifan},
+  title        = {{Symmetric Power-Mean Matrix Moduli: Lean-Verified Results for Real Matrices}},
+  year         = {2026},
+  howpublished = {Zenodo},
+  note         = {Preprint, version v1},
+  doi          = {10.5281/zenodo.25021436},
+  url          = {https://doi.org/10.5281/zenodo.25021436}
+}
+```
+
+### Causal attention period-two orbit
+
+```bibtex
+@misc{LiZeng2026CausalAttentionCycle,
+  author       = {Li, Chengjin and Zeng, Yifan},
+  title        = {{An Attracting Period-Two Orbit in Three-Token Causal Softmax Attention}},
+  year         = {2026},
+  howpublished = {Zenodo},
+  note         = {Preprint, version v1},
+  doi          = {10.5281/zenodo.25036038},
+  url          = {https://doi.org/10.5281/zenodo.25036038}
+}
+```
+
+### Nonerasing pattern-language descent
+
+```bibtex
+@misc{LiZeng2026PatternLanguageDescent,
+  author       = {Li, Chengjin and Zeng, Yifan},
+  title        = {{Strict Descent for Nonerasing Pattern Languages at Upper Excess Three}},
+  year         = {2026},
+  howpublished = {Zenodo},
+  note         = {Preprint, version v1},
+  doi          = {10.5281/zenodo.25036057},
+  url          = {https://doi.org/10.5281/zenodo.25036057}
+}
+```
+
+### Scalar-input SpecGF width threshold
+
+```bibtex
+@misc{LiZeng2026SpecGFWidth,
+  author       = {Li, Chengjin and Zeng, Yifan},
+  title        = {{A Sharp Width Threshold for Polynomial First Integrals of Scalar-Input Spectral Gradient Flow}},
+  year         = {2026},
+  howpublished = {Zenodo},
+  note         = {Preprint, version v1},
+  doi          = {10.5281/zenodo.25036065},
+  url          = {https://doi.org/10.5281/zenodo.25036065}
+}
+```
+
+### Matrix moduli: companion Lean artifact
+
+Use this separate entry when citing the matrix proof sources or verification artifact itself. The other three preprints share their DOI with the accompanying Lean ZIP.
+
+```bibtex
+@misc{LiZeng2026MatrixModuliLean,
+  author       = {Li, Chengjin and Zeng, Yifan},
+  title        = {{Symmetric Power-Mean Matrix Moduli: Lean-Verified Results for Real Matrices}},
+  year         = {2026},
+  howpublished = {Zenodo},
+  note         = {Lean software artifact, version v1},
+  doi          = {10.5281/zenodo.25020585},
+  url          = {https://doi.org/10.5281/zenodo.25020585}
+}
+```

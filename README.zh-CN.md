@@ -62,4 +62,76 @@
 
 ## 引用
 
-引用数学结论时用预印本 DOI。引用形式化证明时用 Lean 档案或合并记录的 DOI，并附定理名称和源码版本。矩阵模的论文和证明档案有独立 DOI，其余三项各用一条记录收录 PDF 和 Lean ZIP。
+引用数学结论时，只需复制对应预印本的 BibTeX（使用该版本的 DOI）。需要导入文献管理器时，可[下载完整 BibTeX 文件](CITATIONS.bib)。
+
+### 对称幂平均矩阵模
+
+```bibtex
+@misc{LiZeng2026MatrixModuli,
+  author       = {Li, Chengjin and Zeng, Yifan},
+  title        = {{Symmetric Power-Mean Matrix Moduli: Lean-Verified Results for Real Matrices}},
+  year         = {2026},
+  howpublished = {Zenodo},
+  note         = {Preprint, version v1},
+  doi          = {10.5281/zenodo.25021436},
+  url          = {https://doi.org/10.5281/zenodo.25021436}
+}
+```
+
+### 因果注意力吸引二周期
+
+```bibtex
+@misc{LiZeng2026CausalAttentionCycle,
+  author       = {Li, Chengjin and Zeng, Yifan},
+  title        = {{An Attracting Period-Two Orbit in Three-Token Causal Softmax Attention}},
+  year         = {2026},
+  howpublished = {Zenodo},
+  note         = {Preprint, version v1},
+  doi          = {10.5281/zenodo.25036038},
+  url          = {https://doi.org/10.5281/zenodo.25036038}
+}
+```
+
+### 非擦除模式语言的严格下降
+
+```bibtex
+@misc{LiZeng2026PatternLanguageDescent,
+  author       = {Li, Chengjin and Zeng, Yifan},
+  title        = {{Strict Descent for Nonerasing Pattern Languages at Upper Excess Three}},
+  year         = {2026},
+  howpublished = {Zenodo},
+  note         = {Preprint, version v1},
+  doi          = {10.5281/zenodo.25036057},
+  url          = {https://doi.org/10.5281/zenodo.25036057}
+}
+```
+
+### 标量输入 SpecGF 的宽度阈值
+
+```bibtex
+@misc{LiZeng2026SpecGFWidth,
+  author       = {Li, Chengjin and Zeng, Yifan},
+  title        = {{A Sharp Width Threshold for Polynomial First Integrals of Scalar-Input Spectral Gradient Flow}},
+  year         = {2026},
+  howpublished = {Zenodo},
+  note         = {Preprint, version v1},
+  doi          = {10.5281/zenodo.25036065},
+  url          = {https://doi.org/10.5281/zenodo.25036065}
+}
+```
+
+### 矩阵模：配套 Lean 证明档案
+
+仅在需要单独引用矩阵模的 Lean 源码或核验证据时使用。其余三项的 PDF 和 Lean ZIP 共用预印本 DOI。
+
+```bibtex
+@misc{LiZeng2026MatrixModuliLean,
+  author       = {Li, Chengjin and Zeng, Yifan},
+  title        = {{Symmetric Power-Mean Matrix Moduli: Lean-Verified Results for Real Matrices}},
+  year         = {2026},
+  howpublished = {Zenodo},
+  note         = {Lean software artifact, version v1},
+  doi          = {10.5281/zenodo.25020585},
+  url          = {https://doi.org/10.5281/zenodo.25020585}
+}
+```
