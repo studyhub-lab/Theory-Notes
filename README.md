@@ -9,6 +9,16 @@ Selected mathematical results with inspectable proofs and reproducible verificat
 | **Preprint (PDF):** *Symmetric Power-Mean Matrix Moduli: Lean-Verified Results for Real Matrices*, Chengjin Li and Yifan Zeng | [10.5281/zenodo.25021436](https://doi.org/10.5281/zenodo.25021436) |
 | **Lean 4 proof archive:** source snapshot and verification excerpt | [10.5281/zenodo.25020585](https://doi.org/10.5281/zenodo.25020585) |
 
+## Additional notes
+
+Each Zenodo v1 record contains both the standalone preprint and its Lean source archive.
+
+| Field | Note and Lean source | Preprint | Zenodo DOI |
+| --- | --- | --- | --- |
+| Dynamical systems / transformer theory | [An Attracting Period-Two Orbit in Three-Token Causal Softmax Attention](causal-attention-period-two/) | [PDF](causal-attention-period-two/Causal-Attention-Period-Two.pdf) | [10.5281/zenodo.25036038](https://doi.org/10.5281/zenodo.25036038) |
+| Formal languages / theoretical computer science | [Strict Descent for Nonerasing Pattern Languages at Upper Excess Three](pattern-language-inclusion/) | [PDF](pattern-language-inclusion/Pattern-Languages-Upper-Excess-Three.pdf) | [10.5281/zenodo.25036057](https://doi.org/10.5281/zenodo.25036057) |
+| Optimization / machine learning theory | [A Sharp Width Threshold for Polynomial First Integrals of Scalar-Input Spectral Gradient Flow](specgf-scalar-input-width/) | [PDF](specgf-scalar-input-width/SpecGF-Scalar-Input-Sharp-Width.pdf) | [10.5281/zenodo.25036065](https://doi.org/10.5281/zenodo.25036065) |
+
 ## Symmetric power-mean matrix moduli
 
 This note records the real-matrix core of the symmetric-modulus result. For the power-mean symmetric modulus

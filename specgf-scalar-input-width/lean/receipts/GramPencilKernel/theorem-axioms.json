@@ -1,0 +1,178 @@
+[
+  {
+    "name": "SpecGFAudit.GramPencil.dp._proof_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.dp_C",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.dp_C._simp_1_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.dp_X",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.dp_add",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.dp_coeff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.dp_monomial",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.dp_mul",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.dp_mul._simp_1_1",
+    "axioms": [],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.eq_constant_of_euler_zero",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.euler.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.euler_coeff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.field.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.pencil.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.pencil_coeff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.pencil_kernel",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.pencil_kernel._proof_1_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.pencil_kernel._proof_1_2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.GramPencil.pencil_kernel._proof_1_3",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.GramPencilKernel.0.SpecGFAudit.GramPencil.field_const",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  }
+]

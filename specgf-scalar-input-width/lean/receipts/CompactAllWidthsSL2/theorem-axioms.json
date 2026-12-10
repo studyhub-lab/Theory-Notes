@@ -1,0 +1,29 @@
+[
+  {
+    "name": "SpecGFAudit.CompactScalarShears.compact_integral_iff_SL2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.mix.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.CompactAllWidthsSL2.0.SpecGFAudit.CompactScalarShears.nonzero_pivot_action",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  }
+]

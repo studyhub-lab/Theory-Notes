@@ -1,0 +1,26 @@
+[
+  {
+    "name": "E3CompleteOriginal.all_upper_excess_at_most_three",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "E3CompleteOriginal.all_upper_excess_at_most_three._proof_1_1",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "E3CompleteOriginal.no_literals_is_pure",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  }
+]

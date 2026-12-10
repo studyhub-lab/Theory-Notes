@@ -1,0 +1,115 @@
+[
+  {
+    "name": "SpecGFAudit.RectangularOriginal.actual_nonconstant_exists_iff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.RectangularOriginal.determinant_witness_integral",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.RectangularOriginal.determinant_witness_nonconstant",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.RectangularOriginal.determinant_witness_nonconstant._simp_1_2",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.RectangularOriginal.shaped_nonconstant_exists_iff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularSharpThreshold.0.SpecGFAudit.RectangularOriginal.curve_derivative",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularSharpThreshold.0.SpecGFAudit.RectangularOriginal.curve_derivative._simp_1_1",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularSharpThreshold.0.SpecGFAudit.RectangularOriginal.ev_detW",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularSharpThreshold.0.SpecGFAudit.RectangularOriginal.eval_curve",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularSharpThreshold.0.SpecGFAudit.RectangularOriginal.lower_unchanged",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularSharpThreshold.0.SpecGFAudit.RectangularOriginal.stack.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularSharpThreshold.0.SpecGFAudit.RectangularOriginal.top_unchanged",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularSharpThreshold.0.SpecGFAudit.RectangularOriginal.unchanged_derivative",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  }
+]

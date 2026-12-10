@@ -1,0 +1,28 @@
+{
+  "module": "SpecGFAudit.CompactTwoColumnRing",
+  "source_git_blob": "14a00ca3779afc1d043942c94bcf8eed9c30eb41",
+  "source_sha256": "9afd80173cdea9cef108e1082d81e533fcebde87adf6a24c23bf509577110d0f",
+  "source_bytes": 4829,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 4.331
+  },
+  "olean_sha256": "417487083f45a24042c0d50a184f3cbef48a1843d449b89fa0d94d3da1779e98",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 2.894
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 7.303
+  },
+  "imported_theorems": 12,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

@@ -1,0 +1,108 @@
+[
+  {
+    "name": "SpecGFAudit.CompactScalarShears.detSymbol.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.ev_detSymbol",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.ev_inMinor",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.exact_two_column_form",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.minor._proof_1",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.minor.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.two_latent_integral_iff_det",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.CompactTwoColumnRing.0.SpecGFAudit.CompactScalarShears.ca.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.CompactTwoColumnRing.0.SpecGFAudit.CompactScalarShears.canonical_elimination",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.CompactTwoColumnRing.0.SpecGFAudit.CompactScalarShears.cb.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.CompactTwoColumnRing.0.SpecGFAudit.CompactScalarShears.extEv",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.CompactTwoColumnRing.0.SpecGFAudit.CompactScalarShears.restriction_eval",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  }
+]

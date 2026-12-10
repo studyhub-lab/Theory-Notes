@@ -1,0 +1,38 @@
+[
+  {
+    "name": "SpecGFAudit.PolarSignedSeparation.abs_polynomial_separation",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.PolarSignedSeparation.abs_polynomial_separation._proof_1_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.PolarSignedSeparation.0.SpecGFAudit.PolarSignedSeparation.left_zero",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.PolarSignedSeparation.0.SpecGFAudit.PolarSignedSeparation.right_zero",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  }
+]

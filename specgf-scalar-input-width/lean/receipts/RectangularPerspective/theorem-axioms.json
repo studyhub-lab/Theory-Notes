@@ -1,0 +1,139 @@
+[
+  {
+    "name": "SpecGFAudit.RectangularOriginal.rectangular_hardclip_width_one_iff_constant",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.RectangularOriginal.rectangular_shape_iff_reg",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.RectangularOriginal.shapedLie.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.es",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.es._simp_1_1",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.es._simp_1_2",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.es._simp_1_3",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.es._simp_1_4",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.es._simp_1_5",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.es._simp_1_6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.es._simp_1_7",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.fact",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.gas",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.gbs",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.shape_separate",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.shape_separate._simp_1_1",
+    "axioms": [],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularPerspective.0.SpecGFAudit.RectangularOriginal.ss",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "module": "SpecGFAudit.RectangularOriginalSeparation",
+  "source_git_blob": "a5ead73892a9aa3a78acbf8d9392b4d91d6fcf77",
+  "source_sha256": "b6d0a419d25593c5973d8a61bd5224f8ad783f22879fa5ee9518e1164444b9aa",
+  "source_bytes": 8536,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 4.49
+  },
+  "olean_sha256": "6d99efcd856a651d589227744b74ff8bf8c3e08e12ec2e0c0903d92603aacf03",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 4.366
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 13.473
+  },
+  "imported_theorems": 28,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

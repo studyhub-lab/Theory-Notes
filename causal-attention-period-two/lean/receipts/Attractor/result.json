@@ -1,0 +1,28 @@
+{
+  "module": "AttentionCycle.Attractor",
+  "source_git_blob": "fa28cd5a5ff6371365616fd0f09ef0d38889de43",
+  "source_sha256": "9681846993d9236a1a509a58ac57161da0d8d9510a94e87d9228f4e6ecc31250",
+  "source_bytes": 4993,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 37.52
+  },
+  "olean_sha256": "f0e6b1fbe5e033df7a68d23c981fadffce40820dbc11eef2fd1420aa13e44768",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 13.378
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 36.932
+  },
+  "imported_theorems": 16,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

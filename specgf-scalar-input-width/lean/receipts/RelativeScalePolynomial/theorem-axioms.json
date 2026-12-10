@@ -1,0 +1,62 @@
+[
+  {
+    "name": "SpecGFAudit.CompactScalarShears.relative_polynomial",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.relative_polynomial._simp_1_1",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.relative_polynomial._simp_1_2",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.relative_polynomial._simp_1_3",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.relative_polynomial._simp_1_4",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.relative_polynomial._simp_1_5",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.relative_polynomial._simp_1_6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.relative_polynomial._simp_1_7",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  }
+]

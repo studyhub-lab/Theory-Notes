@@ -1,0 +1,75 @@
+[
+  {
+    "name": "AttentionCycle.g._proof_1",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "AttentionCycle.g._proof_2",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "AttentionCycle.g._proof_3",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "AttentionCycle.g_A",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "AttentionCycle.g_B",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "AttentionCycle.prebox._proof_1",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "AttentionCycle.prefix_bounds",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "AttentionCycle.prefix_raw",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "AttentionCycle.prefix_step",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  }
+]

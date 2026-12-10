@@ -1,0 +1,28 @@
+{
+  "module": "AttentionCycle.Layer",
+  "source_git_blob": "f373063a8c0f178f446b9c5082548d5936309e8b",
+  "source_sha256": "8b8b8703c608e7d3be3839997cc05f7d793fa1030d9d03b99c788bf2e888036c",
+  "source_bytes": 2141,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 6.725
+  },
+  "olean_sha256": "316dd463086d06ddc7baca717b77261eb29d63d83a43ea07a2a9cfd7c91824e8",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 5.733
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 25.861
+  },
+  "imported_theorems": 32,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

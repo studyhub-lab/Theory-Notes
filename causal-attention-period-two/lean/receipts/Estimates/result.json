@@ -1,0 +1,28 @@
+{
+  "module": "AttentionCycle.Estimates",
+  "source_git_blob": "9500322ef47cc6b93547b1aea13d2195fe908425",
+  "source_sha256": "05f27ff7a142b8e2e72d0f9f9014956552fa631ffea3dc20824fa59a78158df6",
+  "source_bytes": 2990,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 24.023
+  },
+  "olean_sha256": "87ae41a95671969f21a75df602b3f7759304b36cd368ac2de71519196024fe31",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 9.307
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 24.704
+  },
+  "imported_theorems": 9,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

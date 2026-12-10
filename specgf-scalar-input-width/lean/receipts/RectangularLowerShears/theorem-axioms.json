@@ -1,0 +1,99 @@
+[
+  {
+    "name": "SpecGFAudit.RectangularOriginal.arbitrary_lower_shears",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.RectangularOriginal.bshift.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.RectangularOriginal.constant_from_zero_residual",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularLowerShears.0.SpecGFAudit.RectangularOriginal.curve_derivative",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularLowerShears.0.SpecGFAudit.RectangularOriginal.curve_derivative._simp_1_1",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularLowerShears.0.SpecGFAudit.RectangularOriginal.eval_curve",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularLowerShears.0.SpecGFAudit.RectangularOriginal.eval_line",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularLowerShears.0.SpecGFAudit.RectangularOriginal.line.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularLowerShears.0.SpecGFAudit.RectangularOriginal.line_diff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularLowerShears.0.SpecGFAudit.RectangularOriginal.line_diff._simp_1_2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularLowerShears.0.SpecGFAudit.RectangularOriginal.shift_error",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  }
+]

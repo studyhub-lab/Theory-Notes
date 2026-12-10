@@ -1,0 +1,28 @@
+{
+  "module": "SpecGFAudit.RectangularSubcritical",
+  "source_git_blob": "acf4e022f4044c97e47a51885bc89016f87fe76d",
+  "source_sha256": "43a30056da559a6d25831350c7e89a0f3ff1f380528af264338c2692211a7cd9",
+  "source_bytes": 8046,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 5.05
+  },
+  "olean_sha256": "a14314699a7e398634f55b46cd94d1a1eee781a473027a9c6ae6927c681fecdf",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 4.832
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 13.496
+  },
+  "imported_theorems": 19,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

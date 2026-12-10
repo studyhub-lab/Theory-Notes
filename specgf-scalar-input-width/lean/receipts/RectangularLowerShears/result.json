@@ -1,0 +1,28 @@
+{
+  "module": "SpecGFAudit.RectangularLowerShears",
+  "source_git_blob": "48d7ea9b0e0480377a8f09e0aed9c4bd180afbfe",
+  "source_sha256": "4e32ce3beaf6ac720daa56ef33eb3b130a26673f1af767b3ce0c42ac2996133b",
+  "source_bytes": 6024,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 8.43
+  },
+  "olean_sha256": "389d7e506ea3386e1c443a18edfede010451e7fc63fe2d857c3ebe597b6fd59c",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 3.437
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 10.767
+  },
+  "imported_theorems": 11,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

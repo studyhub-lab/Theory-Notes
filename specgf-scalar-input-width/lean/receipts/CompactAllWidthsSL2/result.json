@@ -1,0 +1,28 @@
+{
+  "module": "SpecGFAudit.CompactAllWidthsSL2",
+  "source_git_blob": "506fe43ec638291e3b80ddef1293621c19d55f3e",
+  "source_sha256": "842cb13d43de7164bb3764d9a6596a6d5c1184accda6476557dd455c5f6a4ec9",
+  "source_bytes": 2658,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 3.078
+  },
+  "olean_sha256": "e483fc3e487664ede762da638b55fde617cfaec00b22af30f6931c53d69acf03",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 3.404
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 4.651
+  },
+  "imported_theorems": 3,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

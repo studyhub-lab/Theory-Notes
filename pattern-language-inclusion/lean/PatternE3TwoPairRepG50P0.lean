@@ -1,0 +1,12 @@
+import PatternE3TwoPairFinite
+import PatternE3TwoPairsExamples
+import PatternE3CanonicalTransport
+namespace E3TwoPairFinite
+set_option maxRecDepth 60000
+set_option maxHeartbeats 18000000
+theorem rep_g50_p0 (m:Fin 3):E3AllLengths.bound (source 0 m 50):=by
+  fin_cases m
+  · exact E3FixedWidthCompiler.certified _ (by decide) 131071 [131070,131069,131039,131007,130943,130815,130559,130047,129023,126975,122879,114687,98303,65535,5133,48023,7873] [1,2,125396,43148,32126,4,8,16,32,64,128,256,512,1024,2048,4096,8192] (by decide)
+  · exact E3FixedWidthCompiler.certified _ (by decide) 131071 [131070,131069,131039,131007,130943,130815,130559,130047,129023,126975,122879,114687,98303,65535,35813,53871,38811] [1,2,77068,52018,42416,4,8,16,32,64,128,256,512,1024,2048,4096,8192] (by decide)
+  · exact E3FixedWidthCompiler.certified _ (by decide) 131071 [131070,131069,131039,131007,130943,130815,130559,130047,129023,126975,122879,114687,98303,65535,35049,98901,8132] [1,2,122195,36790,111537,4,8,16,32,64,128,256,512,1024,2048,4096,8192] (by decide)
+end E3TwoPairFinite

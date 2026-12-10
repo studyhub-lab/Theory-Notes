@@ -1,0 +1,221 @@
+[
+  {
+    "name": "SpecGFAudit.CompactScalarShears.regPol.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.regTangent.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.regTangent_eq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.reg_integral_iff_SL2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.reg_integral_iff_compact",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "SpecGFAudit.CompactScalarShears.reg_two_column_iff_det",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.dot_biscale",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.dot_nonneg",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.reg_separates",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.reg_zero_iff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.reg_zero_iff._simp_1_1",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.reg_zero_iff._simp_1_2",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.reg_zero_iff._simp_1_3",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.reg_zero_iff._simp_1_4",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.reg_zero_iff._simp_1_5",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.reg_zero_iff._simp_1_6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.reg_zero_iff._simp_1_7",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.rescale_sh",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.rescale_sh._simp_1_1",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.rescale_sh._simp_1_2",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.rescale_sh._simp_1_3",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.rescale_sh._simp_1_4",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.rescale_sh._simp_1_5",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.rescale_sh._simp_1_6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.rescale_sh._simp_1_7",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.sh.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RegularizedScalarShears.0.SpecGFAudit.CompactScalarShears.sh_pos",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  }
+]

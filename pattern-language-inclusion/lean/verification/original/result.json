@@ -1,0 +1,30 @@
+{
+  "module": "PatternOriginalAllExcessThree",
+  "source_git_blob": "5ef91f95bac75cc587d9b05594fdba18a4d6927e",
+  "source_sha256": "47ff609d43b8fd4b7e713af8033adf9067cf02d9e2ffb3223b2b0eaca33ae678",
+  "source_bytes": 2516,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-Dpp.unicode.fun=true",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 66.5
+  },
+  "olean_sha256": "11482bcecf02b13106f2f0a593c77deb64ea8a006656830f1366af44f7c99b16",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 67.12
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 53.993
+  },
+  "imported_theorems": 3,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

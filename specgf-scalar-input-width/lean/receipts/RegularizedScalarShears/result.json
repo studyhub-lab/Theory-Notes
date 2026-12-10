@@ -1,0 +1,28 @@
+{
+  "module": "SpecGFAudit.RegularizedScalarShears",
+  "source_git_blob": "1f647a2563829611509ac13fc30455ff6c9939e7",
+  "source_sha256": "f631884de6c8ec34c077dc9e5310887b6a1269a807f97dc50b33031de9c4f6b6",
+  "source_bytes": 6408,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 6.672
+  },
+  "olean_sha256": "30a439d13de8b630550300524294df431ef1ae6fb334e685831d702f1508b9b0",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 4.832
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 11.874
+  },
+  "imported_theorems": 27,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

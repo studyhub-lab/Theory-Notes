@@ -1,0 +1,4498 @@
+{
+  "entry": "PatternOriginalAllExcessThree",
+  "lean": "4.28.0",
+  "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "sourceModuleCount": 404,
+  "sourceRecords": [
+    {
+      "module": "PatlangInclusionDepth.AlphabetThreshold",
+      "path": "PatlangInclusionDepth/AlphabetThreshold.lean",
+      "gitBlob": "e57fff9ee8b6bb49f47f2321be8d02dd5c33a63e",
+      "sha256": "f91ae8e9ab2833ba284bb938cd959bfde53cecaa0240ad32a6c88a78c7ab431f",
+      "imports": [
+        "PatlangInclusionDepth.ChainAndEqualLength",
+        "Mathlib.Data.Fintype.Basic",
+        "Mathlib.Data.Fintype.Card"
+      ]
+    },
+    {
+      "module": "PatlangInclusionDepth.ChainAndEqualLength",
+      "path": "PatlangInclusionDepth/ChainAndEqualLength.lean",
+      "gitBlob": "e645d83aa888e8ec99f1c1550d3a4101cbc671c4",
+      "sha256": "5ecfe771ba5dffcb3d6b093246364547fb933cfeb8994fdaedb2fa965065788f",
+      "imports": [
+        "PatlangInclusionDepth.Defs"
+      ]
+    },
+    {
+      "module": "PatlangInclusionDepth.CofiniteAllExcess",
+      "path": "PatlangInclusionDepth/CofiniteAllExcess.lean",
+      "gitBlob": "b996e13325758877290c2dfa28069b9116c91ca4",
+      "sha256": "3eedf871ac1eb443132c203a47101ddf91d78001d392ef7cb585867c82e28956",
+      "imports": [
+        "PatlangInclusionDepth.NonMorphicExcessOne"
+      ]
+    },
+    {
+      "module": "PatlangInclusionDepth.Defs",
+      "path": "PatlangInclusionDepth/Defs.lean",
+      "gitBlob": "c51f5672c973e7232764215421acdb65b1d7899e",
+      "sha256": "52d886bf89e63b5292d10e1ad54b1ba2c4a62956105a77fc3b249e8904947026",
+      "imports": [
+        "Mathlib.Data.Finset.Basic",
+        "Mathlib.Data.Finset.Card",
+        "Mathlib.Tactic"
+      ]
+    },
+    {
+      "module": "PatlangInclusionDepth.DeltaOneAllExcess",
+      "path": "PatlangInclusionDepth/DeltaOneAllExcess.lean",
+      "gitBlob": "01aacfaa0d5357f520e6e8834f1eed0efe0ce5d4",
+      "sha256": "ec69df16d40a4acf20369b738e8631c665596b9227bcf7c3012f09ea10a146ac",
+      "imports": [
+        "PatlangInclusionDepth.DeltaOneCompression"
+      ]
+    },
+    {
+      "module": "PatlangInclusionDepth.DeltaOneCompression",
+      "path": "PatlangInclusionDepth/DeltaOneCompression.lean",
+      "gitBlob": "0696a4dcada00f6cc4d10a91f6f6dcbb38955481",
+      "sha256": "4f3998a328ef9b9da5478ec1052bfc2dcd0d285aee6ee9cf8b00edd25e0a13fc",
+      "imports": [
+        "PatlangInclusionDepth.CofiniteAllExcess"
+      ]
+    },
+    {
+      "module": "PatlangInclusionDepth.NonMorphicExcessOne",
+      "path": "PatlangInclusionDepth/NonMorphicExcessOne.lean",
+      "gitBlob": "9cf9af114b17b534939155a8b2e7cfca364cc733",
+      "sha256": "4ae1df105b77d4043311faf64e552ee20f2240a8dbcab9947aed7542df12e8f2",
+      "imports": [
+        "PatlangInclusionDepth.AlphabetThreshold"
+      ]
+    },
+    {
+      "module": "PatternActualMatchBudget",
+      "path": "PatternActualMatchBudget.lean",
+      "gitBlob": "a65f2077348aaa87bb3fdf18ad17e3a031ec6fc2",
+      "sha256": "253791def440e034088454d38f4226dfc4e44aa8535642ac9d2c2a2a35215e87",
+      "imports": [
+        "PatternOriginalOccurrenceCoordinates",
+        "PatternTwoExtraAllocations",
+        "PatternE3AllShortPureCertificates"
+      ]
+    },
+    {
+      "module": "PatternBankGeometry",
+      "path": "PatternBankGeometry.lean",
+      "gitBlob": "751c0f30029cbb4b6523db6b604c51aefebb1201",
+      "sha256": "23221e24d9131fb150ccb904fb36d4003cd2c19503ebb35bcc68e424a8fdded5",
+      "imports": [
+        "PatternCompactSourceGaps",
+        "PatternOriginalRepeatedShift"
+      ]
+    },
+    {
+      "module": "PatternCompactSourceGaps",
+      "path": "PatternCompactSourceGaps.lean",
+      "gitBlob": "50b6278fa8d6d6ce50c815d96daebfc73584f9bc",
+      "sha256": "6e855c3b7293705d32819b1d5178dde3239f99fa377f2efd001a4f7324b6f0cd",
+      "imports": [
+        "PatternOriginalTwoCellWindows",
+        "PatternE3AllShortPureCertificates"
+      ]
+    },
+    {
+      "module": "PatternCompressionAudit",
+      "path": "PatternCompressionAudit.lean",
+      "gitBlob": "058cc3de4b18c43b9b4d5878c703abfc692a37e3",
+      "sha256": "2e775974bac018f7903ffe08ac18bf697644f8b695afc2933c24643c11ca8a7b",
+      "imports": [
+        "PatlangInclusionDepth.DeltaOneAllExcess"
+      ]
+    },
+    {
+      "module": "PatternE3AffineReceipt",
+      "path": "PatternE3AffineReceipt.lean",
+      "gitBlob": "261a79ac7540219908896af2e194d5b68f9ef537",
+      "sha256": "a32306d01345efb2b0bdd525ad0374a73f2dcc18f5d7e773eed6c4c40309497f",
+      "imports": [
+        "PatternStrongExcessThreeReduction",
+        "PatternWordAffine",
+        "PatternQuotientClassification",
+        "PatternSemanticMatcher"
+      ]
+    },
+    {
+      "module": "PatternE3AllShortPureCertificates",
+      "path": "PatternE3AllShortPureCertificates.lean",
+      "gitBlob": "7ce0403119caee399d045caaa156f3ef2ae066b3",
+      "sha256": "0b0de4920fd247e466f08ad10c71395e49f82e0ab7fe4aaf1d6ce72ef7a308e1",
+      "imports": [
+        "PatternE3ShortPureFirst"
+      ]
+    },
+    {
+      "module": "PatternE3AllTriplePairReduction",
+      "path": "PatternE3AllTriplePairReduction.lean",
+      "gitBlob": "a3c11ac9a6f5fc727e491113775b5cea1446614e",
+      "sha256": "fa889bf92c04d14061052de24366f2771a0561e13d97adbbdf4ee220b1e5de40",
+      "imports": [
+        "PatternE3OriginalTriplePairCounts"
+      ]
+    },
+    {
+      "module": "PatternE3AlphabetReflection",
+      "path": "PatternE3AlphabetReflection.lean",
+      "gitBlob": "451298224fa8caa765489dbd9c85c6dfcbc6c662",
+      "sha256": "512d4a53d2e60cb7602c56935350f3d41dbc676ef51bd22c7523a139a634801d",
+      "imports": [
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3AnyMarkedSkeleton",
+      "path": "PatternE3AnyMarkedSkeleton.lean",
+      "gitBlob": "8d410f9e28d31eb538fa43d0724fb625067bfc04",
+      "sha256": "d0609b0446b0c7527f8ce1122790f0a75f7d8e0c260f1fd687042dca1ef9e45d",
+      "imports": [
+        "PatternE3OriginalRuns"
+      ]
+    },
+    {
+      "module": "PatternE3ArbitraryMarkedTransport",
+      "path": "PatternE3ArbitraryMarkedTransport.lean",
+      "gitBlob": "26f893d7c27f3f8ab672fd9889b3d0af326258f6",
+      "sha256": "0539454430ce6dd6de8590129d6699cb307e5af3373423a1c3d5f838c2377c68",
+      "imports": [
+        "PatternE3GapWeaveTrim"
+      ]
+    },
+    {
+      "module": "PatternE3ArbitraryOriginalTwoNamePair",
+      "path": "PatternE3ArbitraryOriginalTwoNamePair.lean",
+      "gitBlob": "15afe1737301e5087e84c0336ad5f3cd638f3112",
+      "sha256": "9d322cd74dcad364a394dc9a521b09a046a42691b24fcc820f7abf136562f9d7",
+      "imports": [
+        "PatternE3PureReceiptBankTransfer",
+        "PatternE3Pure2331OriginalCoverage"
+      ]
+    },
+    {
+      "module": "PatternE3BothEnds",
+      "path": "PatternE3BothEnds.lean",
+      "gitBlob": "439d92b6dd24d701763b71b2bec3cfeed90271d3",
+      "sha256": "053f264ae837ae49dd5ade0812fedfc764eb21a125a8ed79a9fa47c90d386c9c",
+      "imports": [
+        "PatternE3BoundaryCylinder"
+      ]
+    },
+    {
+      "module": "PatternE3BoundaryCylinder",
+      "path": "PatternE3BoundaryCylinder.lean",
+      "gitBlob": "99b92c83da31e2c056a4c0dc9a2d4f0efdd050d6",
+      "sha256": "617512b59c5b061bed47125bc483027e6d599dfa8d525e9f8f0374d038fbdf30",
+      "imports": [
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3CanonicalTransport",
+      "path": "PatternE3CanonicalTransport.lean",
+      "gitBlob": "66cb21e9857d749351235e5880e751c6be755cae",
+      "sha256": "a1ef068e8f3408bf1432ac0507c45b8a1f34bceaf95d7170ec19b0f78b8f9201",
+      "imports": [
+        "PatternE3ShortMatcher",
+        "Mathlib.Data.List.Dedup"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedAllLiteral",
+      "path": "PatternE3CheckedAllLiteral.lean",
+      "gitBlob": "62d5e22c572257b3d67a3eeee4033c88f038e586",
+      "sha256": "5335ac3d0636577300bc40dead80e091c1594719998d9e2536fab1fec6764997",
+      "imports": [
+        "PatternE3CheckedLiteralPart0",
+        "PatternE3CheckedLiteralPart1",
+        "PatternE3CheckedLiteralPart2",
+        "PatternE3CheckedLiteralPart3",
+        "PatternE3CheckedLiteralPart4",
+        "PatternE3CheckedLiteralPart5",
+        "PatternE3CheckedLiteralPart6",
+        "PatternE3CheckedLiteralPart7",
+        "PatternE3CheckedLiteralPart8"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedLiteralPart0",
+      "path": "PatternE3CheckedLiteralPart0.lean",
+      "gitBlob": "c72d98331fbbf0c241e3a808ee9ac54fab36143c",
+      "sha256": "f5878b07f6ddde1c25c3c0c31615ffbe1d4fc4c13d8b977f6ee674a2f0dada3f",
+      "imports": [
+        "PatternE3OnePublishedResidual",
+        "PatternE3TwoPairRepG1P0",
+        "PatternE3TwoPairRepG1P1",
+        "PatternE3TwoPairRepG1P2",
+        "PatternE3TwoPairRepG1P3",
+        "PatternE3TwoPairRepG1P4",
+        "PatternE3TwoPairRepG2P0",
+        "PatternE3TwoPairRepG2P1",
+        "PatternE3TwoPairRepG2P2",
+        "PatternE3TwoPairRepG2P3",
+        "PatternE3TwoPairRepG2P4",
+        "PatternE3TwoPairRepG3P0",
+        "PatternE3TwoPairRepG3P1",
+        "PatternE3TwoPairRepG3P2",
+        "PatternE3TwoPairRepG3P3",
+        "PatternE3TwoPairRepG3P4",
+        "PatternE3TwoPairRepG4P0",
+        "PatternE3TwoPairRepG4P1",
+        "PatternE3TwoPairRepG4P2",
+        "PatternE3TwoPairRepG4P3",
+        "PatternE3TwoPairRepG4P4",
+        "PatternE3TwoPairRepG5P0",
+        "PatternE3TwoPairRepG5P1",
+        "PatternE3TwoPairRepG5P2",
+        "PatternE3TwoPairRepG5P3",
+        "PatternE3TwoPairRepG5P4",
+        "PatternE3TwoPairRepG6P0",
+        "PatternE3TwoPairRepG6P1",
+        "PatternE3TwoPairRepG6P2",
+        "PatternE3TwoPairRepG6P3",
+        "PatternE3TwoPairRepG6P4",
+        "PatternE3TwoPairRepG7P0",
+        "PatternE3TwoPairRepG7P1",
+        "PatternE3TwoPairRepG7P2",
+        "PatternE3TwoPairRepG7P3",
+        "PatternE3TwoPairRepG7P4",
+        "PatternE3TwoPairRepG8P0",
+        "PatternE3TwoPairRepG8P1",
+        "PatternE3TwoPairRepG8P2",
+        "PatternE3TwoPairRepG8P3",
+        "PatternE3TwoPairRepG8P4"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedLiteralPart1",
+      "path": "PatternE3CheckedLiteralPart1.lean",
+      "gitBlob": "1a8701f9e378553e3cecb74f0caf47703bff3d73",
+      "sha256": "4faa9d4e169b48dccce8958b3e54993e4fd3279a45f8174569ab8dd7eac50b86",
+      "imports": [
+        "PatternE3OnePublishedResidual",
+        "PatternE3TwoPairRepG10P0",
+        "PatternE3TwoPairRepG10P1",
+        "PatternE3TwoPairRepG10P2",
+        "PatternE3TwoPairRepG10P3",
+        "PatternE3TwoPairRepG10P4",
+        "PatternE3TwoPairRepG11P0",
+        "PatternE3TwoPairRepG11P1",
+        "PatternE3TwoPairRepG11P2",
+        "PatternE3TwoPairRepG11P3",
+        "PatternE3TwoPairRepG11P4",
+        "PatternE3TwoPairRepG12P0",
+        "PatternE3TwoPairRepG12P1",
+        "PatternE3TwoPairRepG12P2",
+        "PatternE3TwoPairRepG13P0",
+        "PatternE3TwoPairRepG13P1",
+        "PatternE3TwoPairRepG13P2",
+        "PatternE3TwoPairRepG13P3",
+        "PatternE3TwoPairRepG13P4",
+        "PatternE3TwoPairRepG14P0",
+        "PatternE3TwoPairRepG14P1",
+        "PatternE3TwoPairRepG14P2",
+        "PatternE3TwoPairRepG14P3",
+        "PatternE3TwoPairRepG14P4",
+        "PatternE3TwoPairRepG15P0",
+        "PatternE3TwoPairRepG15P1",
+        "PatternE3TwoPairRepG15P2",
+        "PatternE3TwoPairRepG15P3",
+        "PatternE3TwoPairRepG15P4",
+        "PatternE3TwoPairRepG16P0",
+        "PatternE3TwoPairRepG16P1",
+        "PatternE3TwoPairRepG16P2",
+        "PatternE3TwoPairRepG16P3",
+        "PatternE3TwoPairRepG16P4",
+        "PatternE3TwoPairRepG17P0",
+        "PatternE3TwoPairRepG17P1",
+        "PatternE3TwoPairRepG17P2",
+        "PatternE3TwoPairRepG17P3",
+        "PatternE3TwoPairRepG17P4"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedLiteralPart2",
+      "path": "PatternE3CheckedLiteralPart2.lean",
+      "gitBlob": "46c2b0055da4776c1a6953877cf12e8f7279b441",
+      "sha256": "3dda518d379ec4e60f678c59052703f2c674be6261978de7c0b4338d437d08c6",
+      "imports": [
+        "PatternE3OnePublishedResidual",
+        "PatternE3TwoPairRepG19P0",
+        "PatternE3TwoPairRepG19P1",
+        "PatternE3TwoPairRepG19P2",
+        "PatternE3TwoPairRepG19P3",
+        "PatternE3TwoPairRepG19P4",
+        "PatternE3TwoPairRepG20P0",
+        "PatternE3TwoPairRepG20P1",
+        "PatternE3TwoPairRepG20P2",
+        "PatternE3TwoPairRepG20P3",
+        "PatternE3TwoPairRepG20P4",
+        "PatternE3TwoPairRepG22P0",
+        "PatternE3TwoPairRepG22P1",
+        "PatternE3TwoPairRepG22P2",
+        "PatternE3TwoPairRepG22P3",
+        "PatternE3TwoPairRepG22P4",
+        "PatternE3TwoPairRepG23P0",
+        "PatternE3TwoPairRepG23P1",
+        "PatternE3TwoPairRepG23P2",
+        "PatternE3TwoPairRepG23P3",
+        "PatternE3TwoPairRepG23P4",
+        "PatternE3TwoPairRepG24P0",
+        "PatternE3TwoPairRepG24P1",
+        "PatternE3TwoPairRepG24P2",
+        "PatternE3TwoPairRepG25P0",
+        "PatternE3TwoPairRepG25P1",
+        "PatternE3TwoPairRepG25P2",
+        "PatternE3TwoPairRepG25P3",
+        "PatternE3TwoPairRepG25P4",
+        "PatternE3TwoPairRepG26P0",
+        "PatternE3TwoPairRepG26P1",
+        "PatternE3TwoPairRepG26P2",
+        "PatternE3TwoPairRepG26P3",
+        "PatternE3TwoPairRepG26P4"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedLiteralPart3",
+      "path": "PatternE3CheckedLiteralPart3.lean",
+      "gitBlob": "710b3d9b07e603193723e7923d79ed7bb29b091a",
+      "sha256": "6eb29fdc2f6ae3d36a5948cc5d4d3ab2fee340c84ad48989063ff6129aca0a9f",
+      "imports": [
+        "PatternE3OnePublishedResidual",
+        "PatternE3TwoPairRepG28P0",
+        "PatternE3TwoPairRepG28P1",
+        "PatternE3TwoPairRepG28P2",
+        "PatternE3TwoPairRepG29P0",
+        "PatternE3TwoPairRepG29P1",
+        "PatternE3TwoPairRepG29P2",
+        "PatternE3TwoPairRepG29P3",
+        "PatternE3TwoPairRepG29P4",
+        "PatternE3TwoPairRepG31P0",
+        "PatternE3TwoPairRepG31P1",
+        "PatternE3TwoPairRepG31P2",
+        "PatternE3TwoPairRepG31P3",
+        "PatternE3TwoPairRepG31P4",
+        "PatternE3TwoPairRepG32P0",
+        "PatternE3TwoPairRepG32P1",
+        "PatternE3TwoPairRepG32P2",
+        "PatternE3TwoPairRepG32P3",
+        "PatternE3TwoPairRepG32P4",
+        "PatternE3TwoPairRepG34P0",
+        "PatternE3TwoPairRepG34P1",
+        "PatternE3TwoPairRepG34P2",
+        "PatternE3TwoPairRepG34P3",
+        "PatternE3TwoPairRepG34P4",
+        "PatternE3TwoPairRepG35P0",
+        "PatternE3TwoPairRepG35P1",
+        "PatternE3TwoPairRepG35P2",
+        "PatternE3TwoPairRepG35P3",
+        "PatternE3TwoPairRepG35P4"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedLiteralPart4",
+      "path": "PatternE3CheckedLiteralPart4.lean",
+      "gitBlob": "f8665b58a0812c2b0a9c880c0365db4220e25f2a",
+      "sha256": "b0b98b192cbc1dab3faf218d0927c82cfbd18c279b685e2d779978b2272ba5e7",
+      "imports": [
+        "PatternE3OnePublishedResidual",
+        "PatternE3TwoPairRepG38P0",
+        "PatternE3TwoPairRepG38P1",
+        "PatternE3TwoPairRepG38P2",
+        "PatternE3TwoPairRepG38P3",
+        "PatternE3TwoPairRepG38P4",
+        "PatternE3TwoPairRepG40P0",
+        "PatternE3TwoPairRepG40P1",
+        "PatternE3TwoPairRepG40P2",
+        "PatternE3TwoPairRepG41P0",
+        "PatternE3TwoPairRepG41P1",
+        "PatternE3TwoPairRepG41P2",
+        "PatternE3TwoPairRepG41P3",
+        "PatternE3TwoPairRepG41P4",
+        "PatternE3TwoPairRepG43P0",
+        "PatternE3TwoPairRepG43P1",
+        "PatternE3TwoPairRepG43P2",
+        "PatternE3TwoPairRepG43P3",
+        "PatternE3TwoPairRepG43P4",
+        "PatternE3TwoPairRepG44P0",
+        "PatternE3TwoPairRepG44P1",
+        "PatternE3TwoPairRepG44P2",
+        "PatternE3TwoPairRepG44P3",
+        "PatternE3TwoPairRepG44P4"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedLiteralPart5",
+      "path": "PatternE3CheckedLiteralPart5.lean",
+      "gitBlob": "0e4aa80c21309268ec4bdc196514c3c93574900b",
+      "sha256": "c24b833be5fc59979f2bf617cd74b9dde2bca7d5df90ce652c3d8d4e23a050fe",
+      "imports": [
+        "PatternE3OnePublishedResidual",
+        "PatternE3TwoPairRepG47P0",
+        "PatternE3TwoPairRepG47P1",
+        "PatternE3TwoPairRepG47P2",
+        "PatternE3TwoPairRepG47P3",
+        "PatternE3TwoPairRepG47P4",
+        "PatternE3TwoPairRepG50P0",
+        "PatternE3TwoPairRepG50P1",
+        "PatternE3TwoPairRepG50P2",
+        "PatternE3TwoPairRepG50P3",
+        "PatternE3TwoPairRepG50P4",
+        "PatternE3TwoPairRepG52P0",
+        "PatternE3TwoPairRepG52P1",
+        "PatternE3TwoPairRepG52P2",
+        "PatternE3TwoPairRepG53P0",
+        "PatternE3TwoPairRepG53P1",
+        "PatternE3TwoPairRepG53P2",
+        "PatternE3TwoPairRepG53P3",
+        "PatternE3TwoPairRepG53P4"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedLiteralPart6",
+      "path": "PatternE3CheckedLiteralPart6.lean",
+      "gitBlob": "80e7e1a67d4f5e786d22274ed38247741519f31e",
+      "sha256": "5a62b516af50f8c1e86735821af1006b4324a906a6950b9942f97ecd753ee362",
+      "imports": [
+        "PatternE3OnePublishedResidual",
+        "PatternE3TwoPairRepG56P0",
+        "PatternE3TwoPairRepG56P1",
+        "PatternE3TwoPairRepG56P2",
+        "PatternE3TwoPairRepG59P0",
+        "PatternE3TwoPairRepG59P1",
+        "PatternE3TwoPairRepG59P2",
+        "PatternE3TwoPairRepG59P3",
+        "PatternE3TwoPairRepG59P4",
+        "PatternE3TwoPairRepG62P0",
+        "PatternE3TwoPairRepG62P1",
+        "PatternE3TwoPairRepG62P2",
+        "PatternE3TwoPairRepG62P3",
+        "PatternE3TwoPairRepG62P4"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedLiteralPart7",
+      "path": "PatternE3CheckedLiteralPart7.lean",
+      "gitBlob": "6e42ef46710ff48a6e1e6b2717c647f9584f977e",
+      "sha256": "b8eea796834dbec3e30982aca2ca0d0a0b7c6e198263c63bd1524978715538bd",
+      "imports": [
+        "PatternE3OnePublishedResidual",
+        "PatternE3TwoPairRepG68P0",
+        "PatternE3TwoPairRepG68P1",
+        "PatternE3TwoPairRepG68P2",
+        "PatternE3TwoPairRepG71P0",
+        "PatternE3TwoPairRepG71P1",
+        "PatternE3TwoPairRepG71P2",
+        "PatternE3TwoPairRepG71P3",
+        "PatternE3TwoPairRepG71P4"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedLiteralPart8",
+      "path": "PatternE3CheckedLiteralPart8.lean",
+      "gitBlob": "d2242cd85a1352865d98bbcb3651b7d5761abdc0",
+      "sha256": "6b2fa0b0e0ffc97b5cf9b5c9b7b4bac44fc38a1d8693f09a28ec77b52a7fd45a",
+      "imports": [
+        "PatternE3OnePublishedResidual"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedRank2",
+      "path": "PatternE3CheckedRank2.lean",
+      "gitBlob": "c535b2b7a7475f23f42b690662b86d2ae4d5f630",
+      "sha256": "55d3a23fe7b27922fd1dbb6df82d9c66f20cefff09be0422f8e8d5bf70f42e37",
+      "imports": [
+        "PatternE3CheckedW00011",
+        "PatternE3CheckedW00101",
+        "PatternE3CheckedW00110",
+        "PatternE3CheckedW01001",
+        "PatternE3CheckedW01010",
+        "PatternE3CheckedW01100",
+        "PatternE3CheckedW10001",
+        "PatternE3CheckedW10010",
+        "PatternE3CheckedW10100",
+        "PatternE3CheckedW11000"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedW00011",
+      "path": "PatternE3CheckedW00011.lean",
+      "gitBlob": "d1f00fc6b44447aa229c3e89dd5f8a050684eedd",
+      "sha256": "a4545ce0b4b58fe97170d7e9b3f604657c231f25082c40143542c43cc1f2d9a4",
+      "imports": [
+        "PatternE3PureProofW00011B0",
+        "PatternE3PureProofW00011B1",
+        "PatternE3PureProofW00011B2",
+        "PatternE3PureProofW00011B3",
+        "PatternE3PureReceiptBankTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedW00101",
+      "path": "PatternE3CheckedW00101.lean",
+      "gitBlob": "c48314578be6be8347f5229edd1410da3cdde70d",
+      "sha256": "579c3e77041b53f7ae1e6f246dc2d2f299d47884e65149bc2f40bd5ce063844b",
+      "imports": [
+        "PatternE3PureProofW00101B0",
+        "PatternE3PureProofW00101B1",
+        "PatternE3PureProofW00101B2",
+        "PatternE3PureProofW00101B3",
+        "PatternE3PureReceiptBankTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedW00110",
+      "path": "PatternE3CheckedW00110.lean",
+      "gitBlob": "154f595108af43af1945cfe0f6d3843d87dafd52",
+      "sha256": "532fd36dc03374c3b2c4d2914bd397ffe72e82da73ac5f1bd64b620f35223cc7",
+      "imports": [
+        "PatternE3PureProofW00110B0",
+        "PatternE3PureProofW00110B1",
+        "PatternE3PureProofW00110B2",
+        "PatternE3PureProofW00110B3",
+        "PatternE3PureReceiptBankTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedW01001",
+      "path": "PatternE3CheckedW01001.lean",
+      "gitBlob": "dcb344bd82e038c3b93b148eff6ef54d175990cc",
+      "sha256": "942e6ed9eca39574c9dfb203f5e9c6484cfe588cc454ae53a40111e75dd935f7",
+      "imports": [
+        "PatternE3PureProofW01001B0",
+        "PatternE3PureProofW01001B1",
+        "PatternE3PureProofW01001B2",
+        "PatternE3PureProofW01001B3",
+        "PatternE3PureReceiptBankTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedW01010",
+      "path": "PatternE3CheckedW01010.lean",
+      "gitBlob": "184c1c22363d740be7940d7f6b3d824b1766ba6d",
+      "sha256": "70d17b39d60ff26ebf3d33f867b5c07b2c3a2fc532dab7e02844c8753ddd89df",
+      "imports": [
+        "PatternE3PureProofW01010B0",
+        "PatternE3PureProofW01010B1",
+        "PatternE3PureProofW01010B2",
+        "PatternE3PureProofW01010B3",
+        "PatternE3PureReceiptBankTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedW01100",
+      "path": "PatternE3CheckedW01100.lean",
+      "gitBlob": "99b00c2322ca970531993f4a3d7240e3532dbd37",
+      "sha256": "d8890e2b25755fd85e095e0e78ab5b8a3d48e677004516264c3fca53fc7f0432",
+      "imports": [
+        "PatternE3PureProofW01100B0",
+        "PatternE3PureProofW01100B1",
+        "PatternE3PureProofW01100B2",
+        "PatternE3PureReceiptBankTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedW10001",
+      "path": "PatternE3CheckedW10001.lean",
+      "gitBlob": "9eed82e22282c9af667571f78bc297924a3b5563",
+      "sha256": "1f2cb9d6731d5d195beed3073783c9bb7e68bc4ee53b80d073f49017cbcae079",
+      "imports": [
+        "PatternE3PureProofW10001B0",
+        "PatternE3PureProofW10001B1",
+        "PatternE3PureProofW10001B2",
+        "PatternE3PureProofW10001B3",
+        "PatternE3PureReceiptBankTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedW10010",
+      "path": "PatternE3CheckedW10010.lean",
+      "gitBlob": "af863c1314c47867d23566ab515cdc839e9e704e",
+      "sha256": "eea1a3f7acab86d3b894d71c0a2eda40bae15d610c7f27888cc62c367a59f42e",
+      "imports": [
+        "PatternE3PureProofW10010B0",
+        "PatternE3PureProofW10010B1",
+        "PatternE3PureProofW10010B2",
+        "PatternE3PureReceiptBankTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedW10100",
+      "path": "PatternE3CheckedW10100.lean",
+      "gitBlob": "b564d5425f59b443c77e0bbef932ca958e18cf2f",
+      "sha256": "0f71bcfd7b33847c2478c2e4109b80c8adb01c5c52dd22e885c683459c4d23ae",
+      "imports": [
+        "PatternE3PureProofW10100B0",
+        "PatternE3PureProofW10100B1",
+        "PatternE3PureProofW10100B2",
+        "PatternE3PureReceiptBankTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3CheckedW11000",
+      "path": "PatternE3CheckedW11000.lean",
+      "gitBlob": "9ea30667ef845153caf8460c4f9b4ba8f32c3433",
+      "sha256": "9aba688061b730859a05b329e81231a1eb931bd618520338b0b9788bc8689236",
+      "imports": [
+        "PatternE3PureProofW11000B0",
+        "PatternE3PureProofW11000B1",
+        "PatternE3PureProofW11000B2",
+        "PatternE3PureReceiptBankTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3ExactResidualTransfer",
+      "path": "PatternE3ExactResidualTransfer.lean",
+      "gitBlob": "f16aeadf2fb3b2dcfd893b30d08f7b4b3d5569d4",
+      "sha256": "0647ac5448e5feb2727e899c8059cd59e62dcb1b0dac3c1105959656162cec6e",
+      "imports": [
+        "PatternE3OneLiteralOriginalFromRepresentatives",
+        "PatternE3PureMultiplicityPartitions",
+        "PatternE3LiteralSubsequence"
+      ]
+    },
+    {
+      "module": "PatternE3FixedWidthCompiler",
+      "path": "PatternE3FixedWidthCompiler.lean",
+      "gitBlob": "04cd304277cf609a34b2584625c69e5d7090593f",
+      "sha256": "fa068445d03bd7f8d145ad784d0b90f9141fd08b12ed7e93e5314bef3dccbd36",
+      "imports": [
+        "PatternE3ShortMatcher"
+      ]
+    },
+    {
+      "module": "PatternE3FourCopies",
+      "path": "PatternE3FourCopies.lean",
+      "gitBlob": "8b063c567355e7fc42b0e367704d66aae5233db8",
+      "sha256": "f37d4a0f7c09ffb3b980a83d27c586ff2798c6111c3debb6c88f22e6cfc84891",
+      "imports": [
+        "PatternE3BothEnds"
+      ]
+    },
+    {
+      "module": "PatternE3FourOccurrences",
+      "path": "PatternE3FourOccurrences.lean",
+      "gitBlob": "dfc88a4f2d93d2b545d2bd15506a5f188e05ec94",
+      "sha256": "615021f8b1c35d9b3b7714bf767f609cfa26240d9b8cea39eab6be03ba26ad1e",
+      "imports": [
+        "PatternE3OriginalRuns",
+        "PatternE3GapTransport"
+      ]
+    },
+    {
+      "module": "PatternE3FullOriginalTriplePair",
+      "path": "PatternE3FullOriginalTriplePair.lean",
+      "gitBlob": "c16cc4d0ac37636aceb1a205ae1b103de63f39c3",
+      "sha256": "3304f68120c624cec8b038af86514a53b4e0d2dcb27c7b0afdb065003e97ae7c",
+      "imports": [
+        "PatternE3AllTriplePairReduction",
+        "PatternE3CheckedRank2"
+      ]
+    },
+    {
+      "module": "PatternE3FullOriginalWithLiteral",
+      "path": "PatternE3FullOriginalWithLiteral.lean",
+      "gitBlob": "f540e31f0d9a1154f54c5b430061be3cdf39dedb",
+      "sha256": "8288f0c075271adb7a1a6b6eaa37840d9629823d474d762b7a489612d53c075d",
+      "imports": [
+        "PatternE3OriginalLiteralScientific",
+        "PatternE3CheckedAllLiteral"
+      ]
+    },
+    {
+      "module": "PatternE3GapTransport",
+      "path": "PatternE3GapTransport.lean",
+      "gitBlob": "4b2bd900926806dc3b558ae69a3dfe87f6d58fff",
+      "sha256": "92afcebd939b4e9ac87b793f60d9c4895ae10958a723e7f59a8def0a489fc786",
+      "imports": [
+        "PatternE3FourCopies"
+      ]
+    },
+    {
+      "module": "PatternE3GapWeave",
+      "path": "PatternE3GapWeave.lean",
+      "gitBlob": "27c9f1e666378d77d265153917446f787d26da55",
+      "sha256": "9b4ac96a9df0947dacaff0baacba2591bac0bce75cd62dc9039051ea061d6559",
+      "imports": [
+        "PatternE3TwoPairUnboundedExterior"
+      ]
+    },
+    {
+      "module": "PatternE3GapWeaveTrim",
+      "path": "PatternE3GapWeaveTrim.lean",
+      "gitBlob": "2ac23bbfad70be2ce154f19e88b383f17f39c9c9",
+      "sha256": "bfe1b2e908b9441b4ad81b942cf9fece3332168ecf8819e35be910e57f01a44b",
+      "imports": [
+        "PatternE3GapWeave",
+        "PatternE3AnyMarkedSkeleton"
+      ]
+    },
+    {
+      "module": "PatternE3LiteralFamilies",
+      "path": "PatternE3LiteralFamilies.lean",
+      "gitBlob": "26af5a7fe23bd9464c179bc109abd62428f48348",
+      "sha256": "e5a08716dc07df95bd1b0eed09f9b0a33dea77d60819fad09204a97ed4551bdf",
+      "imports": [
+        "PatternE3OneLiteralDef",
+        "PatternE3AlphabetReflection"
+      ]
+    },
+    {
+      "module": "PatternE3LiteralSubsequence",
+      "path": "PatternE3LiteralSubsequence.lean",
+      "gitBlob": "9f1b583fbad6035c09fb0461da22b611f741433b",
+      "sha256": "6b56117c29b8dddacc27fc7c4680fc13dec40783d0031b3258a7c7d8080763a1",
+      "imports": [
+        "PatternE3AffineReceipt",
+        "PatternSingleOccurrenceOrder"
+      ]
+    },
+    {
+      "module": "PatternE3MarkedParse",
+      "path": "PatternE3MarkedParse.lean",
+      "gitBlob": "1c8d413d9643af2742a36bb79b65fafcfbc1705d",
+      "sha256": "21c39c8972c684745a965164740f31dbfa57b86754554b0c5b886577f286aa58",
+      "imports": [
+        "PatternE3MarkedRuns"
+      ]
+    },
+    {
+      "module": "PatternE3MarkedRuns",
+      "path": "PatternE3MarkedRuns.lean",
+      "gitBlob": "bd103a96e61c005e9ad95dab5151baaea184259d",
+      "sha256": "e10627d45644b6cdb40a8931bd0099bd6979b136f54d34294b9a17a96133c3f4",
+      "imports": [
+        "PatternE3OneLiteralDef"
+      ]
+    },
+    {
+      "module": "PatternE3OneLiteralDef",
+      "path": "PatternE3OneLiteralDef.lean",
+      "gitBlob": "acecfa87b3f20304834f0e27ccd4a79363b110de",
+      "sha256": "c89ab082848c0995f36fe761da4bfd9c08427e9825cd688eae50e9f03b324a88",
+      "imports": [
+        "PatternE3UncappedFour"
+      ]
+    },
+    {
+      "module": "PatternE3OneLiteralHistogram",
+      "path": "PatternE3OneLiteralHistogram.lean",
+      "gitBlob": "0072bd2068ef655d7c1d234225d9b0a4dabb91f0",
+      "sha256": "ee77fd86acffc372a2f70cea7bf11500fb360dd8affc1406b32db59f08159909",
+      "imports": [
+        "PatternE3PairRawFresh"
+      ]
+    },
+    {
+      "module": "PatternE3OneLiteralLift",
+      "path": "PatternE3OneLiteralLift.lean",
+      "gitBlob": "a59da810f24472e8260237b3fb71e3d9b322da79",
+      "sha256": "4513861893b529ced131708c681e517539d708711d7138108f4f85f932f77e6a",
+      "imports": [
+        "PatternE3MarkedParse",
+        "PatternLiteralProjection"
+      ]
+    },
+    {
+      "module": "PatternE3OneLiteralOriginalFromRepresentatives",
+      "path": "PatternE3OneLiteralOriginalFromRepresentatives.lean",
+      "gitBlob": "0b425672bddd0c1acf1ccbcc60bde3483700b86b",
+      "sha256": "c96d1807791cf617551b92148f8e9174836029f137bd90fe030d5c3cf179b96b",
+      "imports": [
+        "PatternE3TwoPairMirrorAll",
+        "PatternE3TwoPairRawReduction",
+        "PatternE3OneLiteralHistogram",
+        "PatternE3UncappedOneLiteralTriple"
+      ]
+    },
+    {
+      "module": "PatternE3OneLiteralSat0",
+      "path": "PatternE3OneLiteralSat0.lean",
+      "gitBlob": "c44b5c820fcf3bc1e5041859b7722205e750ff94",
+      "sha256": "d1b5b9e125894971834e2e54771ec3e00d20ee842c06d4d06029331dad793949",
+      "imports": [
+        "PatternE3OneLiteralDef"
+      ]
+    },
+    {
+      "module": "PatternE3OneLiteralSat1",
+      "path": "PatternE3OneLiteralSat1.lean",
+      "gitBlob": "a00c8a3cdc71c40371ec7ab67f9d726d320fa2bc",
+      "sha256": "f194d0e0bfe5962250e098ce5362c41bfc402973fcec2ee011ce3e2dd1565020",
+      "imports": [
+        "PatternE3OneLiteralDef"
+      ]
+    },
+    {
+      "module": "PatternE3OneLiteralSat2",
+      "path": "PatternE3OneLiteralSat2.lean",
+      "gitBlob": "3faa1ffa6ee59a82cd6032f673f1f2ebf4c294f7",
+      "sha256": "7eee17e56b5784a387e56ca9db5c49a0d6db1e40f86eb96fe4f36309b9f56a2e",
+      "imports": [
+        "PatternE3OneLiteralDef"
+      ]
+    },
+    {
+      "module": "PatternE3OneLiteralSat3Reverse",
+      "path": "PatternE3OneLiteralSat3Reverse.lean",
+      "gitBlob": "459339ec5bf7b96135e5bc1176ae6b85d899d7e1",
+      "sha256": "d31f65dd47fb5ba3785b37b48ffe2f4dba1376a37d828ad3369e70890d407258",
+      "imports": [
+        "PatternE3SourceReversal"
+      ]
+    },
+    {
+      "module": "PatternE3OneLiteralTargetAgainstPure",
+      "path": "PatternE3OneLiteralTargetAgainstPure.lean",
+      "gitBlob": "5cd5e57bb330b4e3a922ee5ab133b681ed3174c4",
+      "sha256": "d5df71ba3d0c4cdee17d58cb1f35448c2af7f284392efde31e6aded132a9384b",
+      "imports": [
+        "PatternE3OriginalCounterexampleBoundary"
+      ]
+    },
+    {
+      "module": "PatternE3OnePublishedResidual",
+      "path": "PatternE3OnePublishedResidual.lean",
+      "gitBlob": "bed2e784ba4ba9d9aa70ef2bcd29e24c95978517",
+      "sha256": "881953e217d7b1bcf7e863299fa859657eca5b9790d9f398a213e0da823efbbe",
+      "imports": [
+        "PatternE3TwoPairRepG1P0",
+        "PatternE3TwoPairRepG1P1",
+        "PatternE3TwoPairRepG1P2",
+        "PatternE3TwoPairRepG1P3",
+        "PatternE3TwoPairRepG1P4",
+        "PatternE3TwoPairRepG2P0",
+        "PatternE3TwoPairRepG2P1",
+        "PatternE3TwoPairRepG2P2",
+        "PatternE3TwoPairRepG2P3",
+        "PatternE3TwoPairRepG2P4",
+        "PatternE3TwoPairRepG3P0",
+        "PatternE3TwoPairRepG3P1",
+        "PatternE3TwoPairRepG3P2",
+        "PatternE3TwoPairRepG3P3",
+        "PatternE3TwoPairRepG3P4",
+        "PatternE3TwoPairRepG4P0",
+        "PatternE3TwoPairRepG4P1",
+        "PatternE3TwoPairRepG4P2",
+        "PatternE3TwoPairRepG4P3",
+        "PatternE3TwoPairRepG4P4",
+        "PatternE3TwoPairRepG5P0",
+        "PatternE3TwoPairRepG5P1",
+        "PatternE3TwoPairRepG5P2",
+        "PatternE3TwoPairRepG5P3",
+        "PatternE3TwoPairRepG5P4",
+        "PatternE3TwoPairRepG6P0",
+        "PatternE3TwoPairRepG6P1",
+        "PatternE3TwoPairRepG6P2",
+        "PatternE3TwoPairRepG6P3",
+        "PatternE3TwoPairRepG6P4",
+        "PatternE3TwoPairRepG7P0",
+        "PatternE3TwoPairRepG7P1",
+        "PatternE3TwoPairRepG7P2",
+        "PatternE3TwoPairRepG7P3",
+        "PatternE3TwoPairRepG7P4",
+        "PatternE3TwoPairRepG8P0",
+        "PatternE3TwoPairRepG8P1",
+        "PatternE3TwoPairRepG8P2",
+        "PatternE3TwoPairRepG8P3",
+        "PatternE3TwoPairRepG8P4",
+        "PatternE3TwoPairRepG10P0",
+        "PatternE3TwoPairRepG10P1",
+        "PatternE3TwoPairRepG10P2",
+        "PatternE3TwoPairRepG10P3",
+        "PatternE3TwoPairRepG10P4",
+        "PatternE3TwoPairAllOrders",
+        "PatternE3TwoPairHeavyInteriors",
+        "PatternE3ExactResidualTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3OriginalCounterexampleBoundary",
+      "path": "PatternE3OriginalCounterexampleBoundary.lean",
+      "gitBlob": "6329e1708db96a67a2e581b36818d80995c29df0",
+      "sha256": "485e37ab3eafa13b0f602f68ad218cd35e955fc08f9fca11a0c62a522b6f814d",
+      "imports": [
+        "PatternE3OriginalLiteralScientific",
+        "PatternE3FullOriginalTriplePair"
+      ]
+    },
+    {
+      "module": "PatternE3OriginalLiteralScientific",
+      "path": "PatternE3OriginalLiteralScientific.lean",
+      "gitBlob": "07b5d3f7664de122cdaa0d519b9b9a64c599176e",
+      "sha256": "f3736b7a9566d382fda4c3fc16a18520fecb15b93b7a88bc65d69be09fd0c3d3",
+      "imports": [
+        "PatternE3ExactResidualTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3OriginalRuns",
+      "path": "PatternE3OriginalRuns.lean",
+      "gitBlob": "410583c98accb20beff33ef03e5494425502080d",
+      "sha256": "e3c4764c43ff7a99e653f866bb3af9f1e522547da77bb3ebb71abc82f86442e3",
+      "imports": [
+        "PatternE3FourCopies"
+      ]
+    },
+    {
+      "module": "PatternE3OriginalTriplePairCounts",
+      "path": "PatternE3OriginalTriplePairCounts.lean",
+      "gitBlob": "55b97ebce611fe5f49889230371d9981ff07b030",
+      "sha256": "3ecbd8e972f1f9710cb327a09ec3589142fa3a94c24a5741a6302a2672d727ee",
+      "imports": [
+        "PatternE3RawOriginalTwoNamePair"
+      ]
+    },
+    {
+      "module": "PatternE3PairBoundaryPeel",
+      "path": "PatternE3PairBoundaryPeel.lean",
+      "gitBlob": "513bb6a0a5e30b37ebbb58c4f5970f3fab7dab63",
+      "sha256": "d58958e6a49804fa6bc7b18b5bf0be3d13fb04b6bbf2cf24fb91d17e8b653bd4",
+      "imports": [
+        "PatternE3PairCappedShape"
+      ]
+    },
+    {
+      "module": "PatternE3PairCappedShape",
+      "path": "PatternE3PairCappedShape.lean",
+      "gitBlob": "2b3c56cd85bdd673faea8e4eb0282d32f30963a5",
+      "sha256": "7007f8c13c9a060de4a769858164bccab9f36f67e13ab3da7dda73bef5dea0e4",
+      "imports": [
+        "PatternE3GapWeave"
+      ]
+    },
+    {
+      "module": "PatternE3PairCappedWindow",
+      "path": "PatternE3PairCappedWindow.lean",
+      "gitBlob": "d41c8748305675ffc5ef9810f7485eaf4901e903",
+      "sha256": "e9b75a9fc6fe230af8a4603dc65a2ac14ad9e76ecd1093ea069939f61cc60886",
+      "imports": [
+        "PatternE3PairBoundaryPeel"
+      ]
+    },
+    {
+      "module": "PatternE3PairRawFresh",
+      "path": "PatternE3PairRawFresh.lean",
+      "gitBlob": "5a2ebf576d5f4c0bb370f88afc17e42a60bbd5c7",
+      "sha256": "266c4817f64f9ee7fac3f4c849a5b22f8c60d2ddd1b0122e340d484dae569e78",
+      "imports": [
+        "PatternE3MarkedParse",
+        "PatternE3LiteralFamilies"
+      ]
+    },
+    {
+      "module": "PatternE3PairSignatureLift",
+      "path": "PatternE3PairSignatureLift.lean",
+      "gitBlob": "83e4bb6736f712efa24b4c508314e19f15f5fc51",
+      "sha256": "ad64d5d5494e079c26ef15dafd6523fa1aeb147c9c645822319a01d257b4bd47",
+      "imports": [
+        "PatternE3PairCappedWindow",
+        "PatternE3GapWeaveTrim"
+      ]
+    },
+    {
+      "module": "PatternE3Pure2331OriginalCoverage",
+      "path": "PatternE3Pure2331OriginalCoverage.lean",
+      "gitBlob": "e325e0487bad1f33b59630b822700ba2ba075fd2",
+      "sha256": "dac902911275d42b2939ac20806e82f31087a56175b6a1b913f385ced1b8c78a",
+      "imports": [
+        "PatternE3PureOrbitStrictTransfer",
+        "PatternE3PureOrbitPilot",
+        "PatternE3PureOrbitRows2From1",
+        "PatternE3PureOrbitRows2From4",
+        "PatternE3PureOrbitRows2From7",
+        "PatternE3PureOrbitRows3From1",
+        "PatternE3PureOrbitRows3From4",
+        "PatternE3PureOrbitRows3From7",
+        "PatternE3PureOrbitRows3From10",
+        "PatternE3PureOrbitRows3From13"
+      ]
+    },
+    {
+      "module": "PatternE3PureAllTwentyFiveShapes",
+      "path": "PatternE3PureAllTwentyFiveShapes.lean",
+      "gitBlob": "efeaa1bb41eb62c622e8e19021e2e8c682db030f",
+      "sha256": "2af3c3156f450aefc1150cef1e10513856286ec5ce58fd9e3c295abab8980d4d",
+      "imports": [
+        "PatternE3PureOrderTransport",
+        "PatternE3PureSaturatedAllRaw",
+        "PatternE3PureContiguousCertificates"
+      ]
+    },
+    {
+      "module": "PatternE3PureArbitraryMirrorEquivalence",
+      "path": "PatternE3PureArbitraryMirrorEquivalence.lean",
+      "gitBlob": "fc4b783752d79c2b4805124f88887a9cead93f91",
+      "sha256": "4d7f97692e5369156a7306a94792aecc1ec2f46e39634c8d73ed4a9ec9e31641",
+      "imports": [
+        "PatternE3PureMirrorShells"
+      ]
+    },
+    {
+      "module": "PatternE3PureBasisPilot",
+      "path": "PatternE3PureBasisPilot.lean",
+      "gitBlob": "5a97d92eaae0eac044d57cd78acfcdf97a1a0fc0",
+      "sha256": "a42999a1cb9c99bead2b9bbe9329e0a7715eabca5554af86b278be402dcc451b",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureContiguousCertificates",
+      "path": "PatternE3PureContiguousCertificates.lean",
+      "gitBlob": "059234170579ecb30da3827d9c80af39e6e56e81",
+      "sha256": "da2cf34a67ee2fc347f43d0aa9ff18a8aacfe09f6210087a2e5cfa22a09d8a68",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3GapTransport"
+      ]
+    },
+    {
+      "module": "PatternE3PureCountedProfiles",
+      "path": "PatternE3PureCountedProfiles.lean",
+      "gitBlob": "a54834aff411013b7edae49c5a8a5d6a2089e384",
+      "sha256": "40e005e71cda72adca0acc021be5125df8a3def5e0faaee173ad0702f83551eb",
+      "imports": [
+        "PatternE3PureFiniteGapReference",
+        "PatternE3PureMarkedBudget",
+        "PatternE3ExactResidualTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3PureEdgeReduction",
+      "path": "PatternE3PureEdgeReduction.lean",
+      "gitBlob": "d583f9e0c5fbb489afb201620faf4bccc102c1e9",
+      "sha256": "a73734d6b137fed38d99d575c59c255a8aedd13a25636afb6421142d9c6ca357",
+      "imports": [
+        "PatternE3PureSaturatedEdges"
+      ]
+    },
+    {
+      "module": "PatternE3PureExactSourceManifest",
+      "path": "PatternE3PureExactSourceManifest.lean",
+      "gitBlob": "9065952498390f64825e4d42b7ba2d095de84f5c",
+      "sha256": "f402fbc4ffcdb2164888a7c998c9be3846f18f3b56975c03574128e3d1b67758",
+      "imports": [
+        "PatternE3PureSemantic2331Reduction"
+      ]
+    },
+    {
+      "module": "PatternE3PureFiniteGapReference",
+      "path": "PatternE3PureFiniteGapReference.lean",
+      "gitBlob": "ed9b40974fa4b30847e3e1e7cc592f09298317da",
+      "sha256": "4ad5bded8925f3ce5ac7f0dafb722e7c8388f950b3c9fe18437a403a7ed91b08",
+      "imports": [
+        "PatternE3PairSignatureLift",
+        "PatternE3PureOriginalRunParser",
+        "PatternE3GapWeaveTrim"
+      ]
+    },
+    {
+      "module": "PatternE3PureMarkedBudget",
+      "path": "PatternE3PureMarkedBudget.lean",
+      "gitBlob": "8aa264aabf530200b6c6ee06c549cd8cb249a0e4",
+      "sha256": "4967c2c778f81eeadc05f8d6d7c4e1eaee798103b2ff52a7b53e1e01d92589fa",
+      "imports": [
+        "PatternE3PureOriginalRunParser"
+      ]
+    },
+    {
+      "module": "PatternE3PureMatchingOrders",
+      "path": "PatternE3PureMatchingOrders.lean",
+      "gitBlob": "314ad0699a0b97b4bf98e16a2136dba76ef4b7bd",
+      "sha256": "df9e26ec7ba0b32c815226cea2c3e7af140fa55a03eadb062c425060c3948017",
+      "imports": [
+        "PatternE3PureRawCoreClassification"
+      ]
+    },
+    {
+      "module": "PatternE3PureMirrorRoles",
+      "path": "PatternE3PureMirrorRoles.lean",
+      "gitBlob": "37f33307c2fd3b2b23ec976d5ecd9681a6dfac8e",
+      "sha256": "723fab639a349cfed58aa4612fd5f1aa2d77a0dec38f9fedb4d980942ea1c1a3",
+      "imports": [
+        "PatternE3PureOrbitDispatch"
+      ]
+    },
+    {
+      "module": "PatternE3PureMirrorShells",
+      "path": "PatternE3PureMirrorShells.lean",
+      "gitBlob": "9ed813622b972a8bfa7e01ecdc5846a373e99324",
+      "sha256": "38061a43ef33ef5fcbb22a4540695cd6bf6bf512025a7e3fcd1a016f652c8757",
+      "imports": [
+        "PatternE3PureReversalWeave"
+      ]
+    },
+    {
+      "module": "PatternE3PureMultiplicityPartitions",
+      "path": "PatternE3PureMultiplicityPartitions.lean",
+      "gitBlob": "50d9dedc984dadadf9592a7b98c5cb797e0575b9",
+      "sha256": "de94fc3a084fadee6bd38a72877a8beed234750f0d1305d34856002f556bf951",
+      "imports": [
+        "PatternE3OneLiteralHistogram",
+        "PatternE3OneLiteralLift"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrbitDispatch",
+      "path": "PatternE3PureOrbitDispatch.lean",
+      "gitBlob": "a706c8f6f86ca33f1940b5d3c46d0fc70a36b99d",
+      "sha256": "9b8dc56842a4c84c122c199d636c3cdac0e200af129e11c75382199b2d1c1562",
+      "imports": [
+        "PatternE3PureMatchingOrders",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrbitNormalization",
+      "path": "PatternE3PureOrbitNormalization.lean",
+      "gitBlob": "214193809120f6370166d7766a8ea1b6da908431",
+      "sha256": "5f42723333ae341444cb1ba532435de7aa2f4b8404aec65a8bebe25afb9fac49",
+      "imports": [
+        "PatternE3PureSaturatedEdges",
+        "PatternE3SourceReversal"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrbitPilot",
+      "path": "PatternE3PureOrbitPilot.lean",
+      "gitBlob": "e4df4f82ce66e60c12b36406d6d578468726fb98",
+      "sha256": "f543469c24456df64c18ed60cdec0c1b019bc78252616146cb59b5982880683a",
+      "imports": [
+        "PatternE3PureOrbitDispatch"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrbitRows2From1",
+      "path": "PatternE3PureOrbitRows2From1.lean",
+      "gitBlob": "491c7d6a05dbcc9307ca23cf2b9061b15777c9cb",
+      "sha256": "29abacb88212483dcc5ad0ac17e2208c71e826835508a2b883ed455046ae4ed5",
+      "imports": [
+        "PatternE3PureOrbitDispatch"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrbitRows2From4",
+      "path": "PatternE3PureOrbitRows2From4.lean",
+      "gitBlob": "1fe3987dd076206dde05135a6c8e5ad870c58ba0",
+      "sha256": "f40c13e868c5b6cf693dde485f1156c7b75ae80a5111718a8fe3383cfbc08bce",
+      "imports": [
+        "PatternE3PureOrbitDispatch"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrbitRows2From7",
+      "path": "PatternE3PureOrbitRows2From7.lean",
+      "gitBlob": "d921abe8e13036de5caef5697dfe4a287052139b",
+      "sha256": "195a837c57067a36c0b5592cada3878ba8b4893329fd2b8138dc5108d43c8ddc",
+      "imports": [
+        "PatternE3PureOrbitDispatch"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrbitRows3From1",
+      "path": "PatternE3PureOrbitRows3From1.lean",
+      "gitBlob": "6760cbe5a7f7e1873a12c10f36baad4a20271cc6",
+      "sha256": "5ba96d7f6a35bf8ebfeee9aaac9c0be9af4d01e34148870125194b70d2452e40",
+      "imports": [
+        "PatternE3PureOrbitDispatch"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrbitRows3From10",
+      "path": "PatternE3PureOrbitRows3From10.lean",
+      "gitBlob": "8c99f9f07375a904f5342e67395c0f29f66103a7",
+      "sha256": "8860019d31d59c1c01712e0003b071a7f4adbbb833595e4e317576c89275249d",
+      "imports": [
+        "PatternE3PureOrbitDispatch"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrbitRows3From13",
+      "path": "PatternE3PureOrbitRows3From13.lean",
+      "gitBlob": "2e9b33ec6a2c891d96c276a0982c034d20ee9337",
+      "sha256": "58d43330ac560b41d35f2ff58a3edadc12741973d7daea83b5d4232cd0b9d85d",
+      "imports": [
+        "PatternE3PureOrbitDispatch"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrbitRows3From4",
+      "path": "PatternE3PureOrbitRows3From4.lean",
+      "gitBlob": "ddd859f31005f303efdf0d9b1db90f41841bb290",
+      "sha256": "d4951837c96678de74bf92a4fdba1d558c72ddb96c8f48c53f96a1b35458fc4f",
+      "imports": [
+        "PatternE3PureOrbitDispatch"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrbitRows3From7",
+      "path": "PatternE3PureOrbitRows3From7.lean",
+      "gitBlob": "a2dbe8dae141ea8b86a4c48fd225ae26878dd811",
+      "sha256": "b1a5b55a05aa61b8f442926a9c6c1d2fc7614cf86b75a01833a9600527e4ec8f",
+      "imports": [
+        "PatternE3PureOrbitDispatch"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrbitStrictTransfer",
+      "path": "PatternE3PureOrbitStrictTransfer.lean",
+      "gitBlob": "6ed5908fe3f46049098c49b89bb3875e32754f26",
+      "sha256": "6d2651d0c53cb48cad6969e46e7e20e1a5b945097d8fdbdbce531517bcfc4364",
+      "imports": [
+        "PatternE3PureOrbitDispatch",
+        "PatternE3PureAllTwentyFiveShapes"
+      ]
+    },
+    {
+      "module": "PatternE3PureOrderTransport",
+      "path": "PatternE3PureOrderTransport.lean",
+      "gitBlob": "a5181004d4cedf36f56ff01fb7e8697f018aca34",
+      "sha256": "e8798c42af004ad4c1a8fe1857c25d689b94343ceab6213d710d35dc703c752c",
+      "imports": [
+        "PatternE3PureMatchingOrders",
+        "PatternE3PureSaturatedEdges"
+      ]
+    },
+    {
+      "module": "PatternE3PureOriginalRunParser",
+      "path": "PatternE3PureOriginalRunParser.lean",
+      "gitBlob": "ec24c9468deb592438eabaddb148c7de806484c2",
+      "sha256": "86cd544dcbf687fea78a876cf053324d6ccc2f72d081d5390ae6677327a81018",
+      "imports": [
+        "PatternE3ArbitraryMarkedTransport",
+        "PatternE3PureMultiplicityPartitions"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW00011B0",
+      "path": "PatternE3PureProofW00011B0.lean",
+      "gitBlob": "967f5009e8408c2be25894d95525228bded8d129",
+      "sha256": "26e53f594039c948fa09ca7c6ce3133eb505098057b47a2b481c92d5d7842569",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW00011B1",
+      "path": "PatternE3PureProofW00011B1.lean",
+      "gitBlob": "fdcca818d2ff63a79bc69abd82d18649ecf65f6d",
+      "sha256": "1f33d491185478dc3609226c2158b872da49906c10404fb750ceb5a4b39d0045",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW00011B2",
+      "path": "PatternE3PureProofW00011B2.lean",
+      "gitBlob": "4322e811036ec1dd37c308d4c86c012844427768",
+      "sha256": "cac02a9d85cf8d576f61ac88a34fba12b2e92c6b7a3e2effe366f51b36ee4f78",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW00011B3",
+      "path": "PatternE3PureProofW00011B3.lean",
+      "gitBlob": "edb10719931977274132c62b939fcfdaabdcc81d",
+      "sha256": "9f8bd936a3ec848db0842c14c79e509a9b95aa7080826e801842e4fd1f9c93d4",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW00101B0",
+      "path": "PatternE3PureProofW00101B0.lean",
+      "gitBlob": "e960e7c5743ace6ee1adb401bccb07652d44a70f",
+      "sha256": "b0a6c0d90cc3c83afc1f232e9dedc9b57b8f99fb9fdf0a32bdc56041ad7a075a",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW00101B1",
+      "path": "PatternE3PureProofW00101B1.lean",
+      "gitBlob": "7fd656ba480a0e56f1f4b5919fe078b1c4ededad",
+      "sha256": "12826d73a5b6a55d112fa81c1486b7a6d3b05bb0d558e1524e5d84943da48a13",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW00101B2",
+      "path": "PatternE3PureProofW00101B2.lean",
+      "gitBlob": "82903f5023840834022fe605efac5993053d505f",
+      "sha256": "aed43609f2dc32986f405669bb33a139c33281de7a57be480be53333dc110607",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW00101B3",
+      "path": "PatternE3PureProofW00101B3.lean",
+      "gitBlob": "0bb112fc544a38249133db5f0b4045eb0c241dff",
+      "sha256": "42b659d89a75523cb31dc84f407723c6bbdbf383c948da0e588ed2b839749ab4",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW00110B0",
+      "path": "PatternE3PureProofW00110B0.lean",
+      "gitBlob": "5dffde60b07c4ce47401ab278b846e1a9b5ab661",
+      "sha256": "bf9e0a105fdd76cfcbb2aeaf8406192f5ee52e07abad11c0f49ba9860a7c65c4",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW00110B1",
+      "path": "PatternE3PureProofW00110B1.lean",
+      "gitBlob": "7e4c71b3116111a02fdb337c1af402e3606d1a96",
+      "sha256": "b11c47ce0132cebfeea7b39714ff347c97d2a3c4a8dbc9ca88f5bfc2eef52f6e",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW00110B2",
+      "path": "PatternE3PureProofW00110B2.lean",
+      "gitBlob": "a32b755497c11550a7195942a4dc21f8afdda37c",
+      "sha256": "8b1d54f1bb894575ddecd3e30a4a29f3e199212008bb84707453f7279da830ec",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW00110B3",
+      "path": "PatternE3PureProofW00110B3.lean",
+      "gitBlob": "3bf35a0b8246481e2b21a3cce392066edea0274c",
+      "sha256": "e6ffaa748ddf01f81f2c91553b3f786e501fd12f5946620332118f0abfb1b46f",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW01001B0",
+      "path": "PatternE3PureProofW01001B0.lean",
+      "gitBlob": "18fa27c92d38e62c3e05041b4568bf3cf01670b8",
+      "sha256": "e2d9ee8183a2ccf447f7ef3658a1607f88de10027775812f24021ddcaf2f27e6",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW01001B1",
+      "path": "PatternE3PureProofW01001B1.lean",
+      "gitBlob": "33944612b0c5198ab6cdee4fd7d8d967dee990ee",
+      "sha256": "f649552737859609a4fe52d0a6eb0c5a98834683de010709abd52d9874251af9",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW01001B2",
+      "path": "PatternE3PureProofW01001B2.lean",
+      "gitBlob": "a74dc94a50dfdbe35ac654f913b12481065ad3a6",
+      "sha256": "86f9513573269d7ad6af8af33aae6f0b8f81ce12faba3bf1c15dc09402a43e0d",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW01001B3",
+      "path": "PatternE3PureProofW01001B3.lean",
+      "gitBlob": "6b14a29ada9ff294018f69ddf8de750c467dfe95",
+      "sha256": "22d6c326e793aca47a810f9d27d8fcc738c251b2394ae73eb347139a266cf5d7",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW01010B0",
+      "path": "PatternE3PureProofW01010B0.lean",
+      "gitBlob": "b9ba8f390a5406631ac91ae05a5293f9ea56eb3a",
+      "sha256": "be41f065c64b36de8c9e3a4553f86720077446cc22a4e2975a88553904142403",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW01010B1",
+      "path": "PatternE3PureProofW01010B1.lean",
+      "gitBlob": "95438e001160ff479743291c39a85ce734334d94",
+      "sha256": "584320e932943a3f13ae3f8a34a8345413da26cbb6cbb3bf83fc4aaf9fb5df87",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW01010B2",
+      "path": "PatternE3PureProofW01010B2.lean",
+      "gitBlob": "2d916e98d741475428c73ae511c52aee95f74f6c",
+      "sha256": "04ef84860746c0447b125db88d4611f9279e1d1ed33e82f67b01681189cf826e",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW01010B3",
+      "path": "PatternE3PureProofW01010B3.lean",
+      "gitBlob": "d8abbdbc00055df2a0ed0b376a96a79cd642b757",
+      "sha256": "d4d9ae1ec4b1682ef05be65c67380933347991e8af62cc9514781a4db984a99f",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW01100B0",
+      "path": "PatternE3PureProofW01100B0.lean",
+      "gitBlob": "e9706bf412d1aa5af7a5e8c87b9fb7e7ae801648",
+      "sha256": "52870c3868c14382d01ce444b70a34bfa93f2486ce13b734bbea3a489dd56d48",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW01100B1",
+      "path": "PatternE3PureProofW01100B1.lean",
+      "gitBlob": "3d7168eefe9b7c9a708fa17800f110a169af6ad9",
+      "sha256": "d960185e86b885952530352db4bcc35838d4b6a4e77bcd0f47678dbab32773c7",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW01100B2",
+      "path": "PatternE3PureProofW01100B2.lean",
+      "gitBlob": "51b62c88816cb6138f24c1a0417758584ee54474",
+      "sha256": "a30fedff0aec1a9967721e3a522e29cc261b06e97034fe2d2e1366c0d165fd92",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW10001B0",
+      "path": "PatternE3PureProofW10001B0.lean",
+      "gitBlob": "69ca7d6eb8ec37b00bdd150ff157263f2b99fb1e",
+      "sha256": "25cf238bb3c41661d2d9e113abfdda46bb23f7f4e6b6eab3aebeafafbf57850d",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW10001B1",
+      "path": "PatternE3PureProofW10001B1.lean",
+      "gitBlob": "cdfe6a92ceb8c014c096a6da5b324f917d7df86b",
+      "sha256": "38803e62bc93d159352ae782bc7547f0396ba7b2eac91edb9c4c199769fd3521",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW10001B2",
+      "path": "PatternE3PureProofW10001B2.lean",
+      "gitBlob": "5337cbeca1918bcd88adc045e0eb026ee88c8e33",
+      "sha256": "707866940d957b1ad56e2a1e03fef3042eda11b91c1010b199db7a04554693ce",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW10001B3",
+      "path": "PatternE3PureProofW10001B3.lean",
+      "gitBlob": "e300014d32da95cc8e15fbba78a3c731ad4013f0",
+      "sha256": "ef4dd57779239ee6b0cdbd175432a121d22bd4cb9bded3fe9c232f36dfff5854",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW10010B0",
+      "path": "PatternE3PureProofW10010B0.lean",
+      "gitBlob": "a301124e4f3ba81c50b979f2eb72bc52b01259d8",
+      "sha256": "eee53091f7528696a16731447662f2fa6b5716d32ad540e678310f5833e163a5",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW10010B1",
+      "path": "PatternE3PureProofW10010B1.lean",
+      "gitBlob": "aab55c0d0d7e09de45de9f77079632b5c0e6dd8b",
+      "sha256": "7460e9fe87c2c9b1e349a7d43c99915d86ac3297c672c6cb26e03ae284bf58d2",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW10010B2",
+      "path": "PatternE3PureProofW10010B2.lean",
+      "gitBlob": "c977e696b211784d45276e2b0982156a9bf3a537",
+      "sha256": "1d674333b2316128285af52f8f10b921433ecd695920637eac87dcf3bb7a5c42",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW10100B0",
+      "path": "PatternE3PureProofW10100B0.lean",
+      "gitBlob": "bb48d3c506ba872edebecb91976f488d10c5ce1f",
+      "sha256": "9299ebd31cb788d9a0cf0e01dad861a3b6362da5c0eaf3e155f31b71b32f34c0",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW10100B1",
+      "path": "PatternE3PureProofW10100B1.lean",
+      "gitBlob": "a027500effa1eb7c8b80b6e11440ce28f7f256e0",
+      "sha256": "5b7adf37f75f8208d79132db721b8e929a11d956c828ba377321085a0d2c2d18",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW10100B2",
+      "path": "PatternE3PureProofW10100B2.lean",
+      "gitBlob": "117c5d48980613950a4477323750af2ab4fb129a",
+      "sha256": "22fc9230df1b212c6a6bfd527ea842c24f88bdf84dde2e2236e1ebce8c1999ac",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW11000B0",
+      "path": "PatternE3PureProofW11000B0.lean",
+      "gitBlob": "e4e526720034c55bd137eb50e867b1127a9d1aa1",
+      "sha256": "e1268af478ee8c4971530570c70b6829679d84d9020d2e5f01e5ed1e1a8652ad",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW11000B1",
+      "path": "PatternE3PureProofW11000B1.lean",
+      "gitBlob": "f83131817430457f36cdd8643339d8102af73bab",
+      "sha256": "f6f733a3729a9768a944afd1cec5564d8737c19aa9316c05c24ec05215b208d5",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureProofW11000B2",
+      "path": "PatternE3PureProofW11000B2.lean",
+      "gitBlob": "e3bf2b56c077eb59f36f1db6fdeac964f36510aa",
+      "sha256": "9f00daf664d787a61131ab258aa25038b3bc1d6ad1437ee6637f6340618c0e95",
+      "imports": [
+        "PatternE3WidthCertificate",
+        "PatternE3PureOrbitNormalization"
+      ]
+    },
+    {
+      "module": "PatternE3PureRawCoreClassification",
+      "path": "PatternE3PureRawCoreClassification.lean",
+      "gitBlob": "f7fb500823a9bf0ee96fd4be94f05b14dd986554",
+      "sha256": "5c66edfb6381faa6fa8548fff6f7f2503c0fc47e22857e51632be9e88ce858c1",
+      "imports": [
+        "PatternE3PureCountedProfiles"
+      ]
+    },
+    {
+      "module": "PatternE3PureReceiptBankTransfer",
+      "path": "PatternE3PureReceiptBankTransfer.lean",
+      "gitBlob": "7eef970882a1cea69f0963dd5285f93572c95bc6",
+      "sha256": "85d51682d83e2247fdd6b37e6ee26b4128a2e30e4f964c9e8983b681fb557866",
+      "imports": [
+        "PatternE3PureExactSourceManifest",
+        "PatternE3PureBasisPilot"
+      ]
+    },
+    {
+      "module": "PatternE3PureReversalWeave",
+      "path": "PatternE3PureReversalWeave.lean",
+      "gitBlob": "58ef6a1bbaa9c28f07a426c72d8af7a635dc230a",
+      "sha256": "7a0e3b8225120f6c08582a9dff9dd3a8d165676036f7d60c9d4733df0e855490",
+      "imports": [
+        "PatternE3PureSaturatedEdges",
+        "PatternE3SourceReversal"
+      ]
+    },
+    {
+      "module": "PatternE3PureSaturatedAllRaw",
+      "path": "PatternE3PureSaturatedAllRaw.lean",
+      "gitBlob": "4a81a67462a7bf5f8d955952d6ae7a2580dd87cc",
+      "sha256": "320dd38086ef54c460d105b4cb0aa64c8b79257f9b30b4dd1bc91709967d7357",
+      "imports": [
+        "PatternE3PureEdgeReduction",
+        "PatternE3PureRawCoreClassification"
+      ]
+    },
+    {
+      "module": "PatternE3PureSaturatedEdges",
+      "path": "PatternE3PureSaturatedEdges.lean",
+      "gitBlob": "edbb59d6e822adb5b26f7280291ecfcf1bad36ad",
+      "sha256": "76829b72920e0a370140f4de52a36f73e72ed239997ccab14dc5a2d5fd900557",
+      "imports": [
+        "PatternE3PureFiniteGapReference",
+        "PatternE3PairCappedWindow"
+      ]
+    },
+    {
+      "module": "PatternE3PureSemantic2331Reduction",
+      "path": "PatternE3PureSemantic2331Reduction.lean",
+      "gitBlob": "86342f90662338ddab7fde6cdeacc1e31c1be267",
+      "sha256": "87c62a9a1832d2dbf281159dbb72ef0c2b2a7c4c84831e6af275b7923477f2d1",
+      "imports": [
+        "PatternE3PureArbitraryMirrorEquivalence",
+        "PatternE3PureTritInvolution",
+        "PatternE3PureMirrorRoles",
+        "PatternE3PureOrbitStrictTransfer"
+      ]
+    },
+    {
+      "module": "PatternE3PureTritInvolution",
+      "path": "PatternE3PureTritInvolution.lean",
+      "gitBlob": "89745079c5c816b3d70d11df4712ac5048ff1a95",
+      "sha256": "0a268a1f66f506a0c5b4540d416244afd5f9063a153ac4ed6854c3496ad96d8c",
+      "imports": [
+        "PatternE3PureOrbitDispatch"
+      ]
+    },
+    {
+      "module": "PatternE3RawCountFour",
+      "path": "PatternE3RawCountFour.lean",
+      "gitBlob": "302866de9db4a7808c21017c8c22e286e8dbc3ad",
+      "sha256": "b6ffa2617078ce7b7834a246a4ec3b81a0dee45a2ede3c1a2576cb08dce61f6e",
+      "imports": [
+        "PatternE3FourOccurrences"
+      ]
+    },
+    {
+      "module": "PatternE3RawOriginalTwoNamePair",
+      "path": "PatternE3RawOriginalTwoNamePair.lean",
+      "gitBlob": "d48673d9ec7b48ea747482e4288d7ed0d934f4f3",
+      "sha256": "47ece73a2cefb772688e62a91cefd806497266610e6b4d650de2734238f7b2ca",
+      "imports": [
+        "PatternE3ArbitraryOriginalTwoNamePair"
+      ]
+    },
+    {
+      "module": "PatternE3ShortMatcher",
+      "path": "PatternE3ShortMatcher.lean",
+      "gitBlob": "8eafd97cfa6ad4a4ada2f2b93675e2c289fd7f9d",
+      "sha256": "0f935d143cc7300c8c1cac92c2722de7c48ba17660b5ce9254ac14e1299790b3",
+      "imports": [
+        "PatternE3AffineReceipt"
+      ]
+    },
+    {
+      "module": "PatternE3ShortPureFirst",
+      "path": "PatternE3ShortPureFirst.lean",
+      "gitBlob": "305f633a0743d6f64810fdac59c6154a619e9ef4",
+      "sha256": "197073bdb54fa89ab3698ac0c98b83e35bcd69b29299a475d5a52cba67b2a892",
+      "imports": [
+        "Mathlib.Tactic"
+      ]
+    },
+    {
+      "module": "PatternE3SourceReversal",
+      "path": "PatternE3SourceReversal.lean",
+      "gitBlob": "f1c69ec2fc51b8674db2485e7bd68a1e6e212f73",
+      "sha256": "c6f80a6dbccf572a2745d70c153f6c095370110ee9297e903c3d17ddf0ecb0dc",
+      "imports": [
+        "PatternE3OneLiteralSat0"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairAllOrders",
+      "path": "PatternE3TwoPairAllOrders.lean",
+      "gitBlob": "94eded51902e96e18672f79039d44fae747944fc",
+      "sha256": "2eeec7a4600f1a079acf3a37ccf1201e93c269dfed8622755dd69417974b05f9",
+      "imports": [
+        "PatternE3TwoPairFinite"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairContiguousCore",
+      "path": "PatternE3TwoPairContiguousCore.lean",
+      "gitBlob": "ab768ec3f026b97dfdb4d97be6eceabceb1d7ba5",
+      "sha256": "75672d7c199ce365ce0bc22b4b65d3abe672b82d10dedd7543302b8a81ca79bb",
+      "imports": [
+        "PatternE3TwoPairAllOrders",
+        "PatternE3AlphabetReflection",
+        "PatternE3GapTransport",
+        "PatternE3OriginalRuns"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairFinite",
+      "path": "PatternE3TwoPairFinite.lean",
+      "gitBlob": "13946306fea10e1a5ea7a8ac1d639d3fe921e867",
+      "sha256": "579b0b50f28117bc125fe74f9021f078d166c8ba43836755978fb53cb18ddf57",
+      "imports": [
+        "PatternE3WidthCertificate"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairHeavyInteriors",
+      "path": "PatternE3TwoPairHeavyInteriors.lean",
+      "gitBlob": "6a0af03af26e887d46772e1af4ec948ac9d1fe7b",
+      "sha256": "90709fe0d088c7d577f0d3ee396ff3d5de83864385757e47bae3b815f093877d",
+      "imports": [
+        "PatternE3TwoPairMirrorBlock8",
+        "PatternE3TwoPairTopP0",
+        "PatternE3TwoPairTopP1",
+        "PatternE3TwoPairTopP2",
+        "PatternE3PairSignatureLift"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairMirrorAll",
+      "path": "PatternE3TwoPairMirrorAll.lean",
+      "gitBlob": "e4d155089f324291a3ab0f88f4a15371b289f290",
+      "sha256": "f7d648bf86b3911e9ea150ed96fd46c344a59dc70bb0c1fa972ebb68c7509fd0",
+      "imports": [
+        "PatternE3TwoPairMirrorBlock0",
+        "PatternE3TwoPairMirrorBlock1",
+        "PatternE3TwoPairMirrorBlock2",
+        "PatternE3TwoPairMirrorBlock3",
+        "PatternE3TwoPairMirrorBlock4",
+        "PatternE3TwoPairMirrorBlock5",
+        "PatternE3TwoPairMirrorBlock6",
+        "PatternE3TwoPairMirrorBlock7",
+        "PatternE3TwoPairMirrorBlock8"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairMirrorBase",
+      "path": "PatternE3TwoPairMirrorBase.lean",
+      "gitBlob": "4187b1e747a0b0985127d2c4a96eded7434cf36d",
+      "sha256": "8866a9e5c68019630afa40aadfe017c5d44e65d92a291192567b3a3f8170f236",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3SourceReversal"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairMirrorBlock0",
+      "path": "PatternE3TwoPairMirrorBlock0.lean",
+      "gitBlob": "9284c84bc99cf2bfde0cef5b585cc7c9840fec81",
+      "sha256": "c906e1fcf645fbf46ae9fc635884fdd5f5e7e8bb41d9fcc6e8d47d68f250f6a9",
+      "imports": [
+        "PatternE3TwoPairMirrorBase"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairMirrorBlock1",
+      "path": "PatternE3TwoPairMirrorBlock1.lean",
+      "gitBlob": "a92ba9b7cbba786bcda5de99060be7569366497b",
+      "sha256": "5e59f81180719c97c276ce970d5d0c8de4effca76c2df13b7c2171a8ed72cdc7",
+      "imports": [
+        "PatternE3TwoPairMirrorBase"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairMirrorBlock2",
+      "path": "PatternE3TwoPairMirrorBlock2.lean",
+      "gitBlob": "d864f82790ef028b88383877fdbc4d19024a4838",
+      "sha256": "d6eba5e5935fb4b0bbeffff2cf701d6df54ebbae6beb25bedd5d2d02b03c8e0a",
+      "imports": [
+        "PatternE3TwoPairMirrorBase"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairMirrorBlock3",
+      "path": "PatternE3TwoPairMirrorBlock3.lean",
+      "gitBlob": "edbdcabcae600a6c60ff9418001ae3e012bd89cf",
+      "sha256": "b5b65ec0cd3119dd90dbac181b339da28c5530bc57acb5524034faf841215ce6",
+      "imports": [
+        "PatternE3TwoPairMirrorBase"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairMirrorBlock4",
+      "path": "PatternE3TwoPairMirrorBlock4.lean",
+      "gitBlob": "01c583c91a9c262b33c2a9ea948e7b605d43f29c",
+      "sha256": "56f67481578ecd64c01f15f572f191cbdb413897be7596f7fa461b53173f5cd1",
+      "imports": [
+        "PatternE3TwoPairMirrorBase"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairMirrorBlock5",
+      "path": "PatternE3TwoPairMirrorBlock5.lean",
+      "gitBlob": "db230aa23a80cd8546052e3fa37d02d7d6d26665",
+      "sha256": "97c133f9b4440a092900d8790e85012db94dec58200d79609fcca730a383a979",
+      "imports": [
+        "PatternE3TwoPairMirrorBase"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairMirrorBlock6",
+      "path": "PatternE3TwoPairMirrorBlock6.lean",
+      "gitBlob": "7d98b05f5e8feb2ebadfe6e0465f48c5490ef38e",
+      "sha256": "88895ed2badbd4215b36112f3ba4f1116616a41bce41eb5fd9da79d210a18406",
+      "imports": [
+        "PatternE3TwoPairMirrorBase"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairMirrorBlock7",
+      "path": "PatternE3TwoPairMirrorBlock7.lean",
+      "gitBlob": "407c9d6f1e9ec321a0dea741fc7a6b988b93612e",
+      "sha256": "6f1bad36de7f17912949e26e813cd74d321aee75c3623b3bbbad84087e90316c",
+      "imports": [
+        "PatternE3TwoPairMirrorBase"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairMirrorBlock8",
+      "path": "PatternE3TwoPairMirrorBlock8.lean",
+      "gitBlob": "f280d4868913efd552e1b068de656e98021d6581",
+      "sha256": "2306ed48424a80ecb2ff75ca525ceba4f5d61afdb322d8ea9974e694521560be",
+      "imports": [
+        "PatternE3TwoPairMirrorBase"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRawReduction",
+      "path": "PatternE3TwoPairRawReduction.lean",
+      "gitBlob": "2b4433d325e2e054ed7ba069148acb77e22f6e53",
+      "sha256": "683b9b6e526275f9d82fa765479f0dc1df7742e1c5d7e1a65328afbb22a9f808",
+      "imports": [
+        "PatternE3TwoPairTagModel",
+        "PatternE3PairRawFresh",
+        "PatternE3PairSignatureLift"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG10P0",
+      "path": "PatternE3TwoPairRepG10P0.lean",
+      "gitBlob": "07a916f731dc4eabcd3e30bdad93336cd87202f8",
+      "sha256": "351ef87e29403d2f8f0179794a55786319a9f7401978631d87211b70ee3341df",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG10P1",
+      "path": "PatternE3TwoPairRepG10P1.lean",
+      "gitBlob": "3945b117be51d250bae734f84fd93081faa589e8",
+      "sha256": "31e8aa6ce765bc571585b558000e8ee0c35c74244051504490cd18e7f8707e30",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG10P2",
+      "path": "PatternE3TwoPairRepG10P2.lean",
+      "gitBlob": "0ea0215a796588e610ab73a661a0242e3fbf1a0d",
+      "sha256": "1ed595c7538f13690074a8a0c7c4361addc9ac7028db2516f272dba2b8307ec1",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG10P3",
+      "path": "PatternE3TwoPairRepG10P3.lean",
+      "gitBlob": "7fa14961c53b6e3ff057dd7ec3eacf380d558361",
+      "sha256": "39e1d27d4c889083f4fb0f0824ca43cf5b83d0b0efa7c5af5dedf1e8c01f9b80",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG10P4",
+      "path": "PatternE3TwoPairRepG10P4.lean",
+      "gitBlob": "b2c68c330a9d77877eee03041f920710d4b7f384",
+      "sha256": "54ebede19bf159bb00b275dbbe9ffa98ddaef54cce40728a49bdbf26db97d727",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG11P0",
+      "path": "PatternE3TwoPairRepG11P0.lean",
+      "gitBlob": "67ce73b2e8fe7b7fb738d411eb8e6da3f3fb0a3c",
+      "sha256": "9768d601fe45d778f1c6dc55680d94761785db173c0e009c64dd1f403c9356ec",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG11P1",
+      "path": "PatternE3TwoPairRepG11P1.lean",
+      "gitBlob": "165ea2b8abe218c72e7785d0c3478c5650d33bdf",
+      "sha256": "579cd774a8ee275db89a44b0e0a2ad775035f8938ab8b53485d14e3c5e4bd305",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG11P2",
+      "path": "PatternE3TwoPairRepG11P2.lean",
+      "gitBlob": "1f11ca79d304a68740b09c386dfe3ad7a0bdd075",
+      "sha256": "527f1322cf83edb04d95d623fde8ecea4de55a528bfdab0d7c61e27dcc23f8e5",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG11P3",
+      "path": "PatternE3TwoPairRepG11P3.lean",
+      "gitBlob": "f60c8de98c9612c3dedad198d428381bcbf88722",
+      "sha256": "ba590e2e9100ac9afada76058dddc87567080b65536c5fcd93e56a69a0162dc4",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG11P4",
+      "path": "PatternE3TwoPairRepG11P4.lean",
+      "gitBlob": "00f70d868a0da01300d4e38c3cd3654a49c84ad0",
+      "sha256": "4ad8c476e2f52545b79beac253fc7b0dc2cd896fb567e5b779778d9b7f2b64f0",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG12P0",
+      "path": "PatternE3TwoPairRepG12P0.lean",
+      "gitBlob": "d667aabed9fc90f33b0999d28b2a40a6f3aa756f",
+      "sha256": "a28271cc03b606e8732d0686e223eb7d6dbac9a1fa8f6f424750e011798eeef2",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG12P1",
+      "path": "PatternE3TwoPairRepG12P1.lean",
+      "gitBlob": "b29f1dcdb27c920bd129320119c46f416c46ca37",
+      "sha256": "838492b2816fc997f34e1af30481c986368f44df08463847ea93c9bc9e135e96",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG12P2",
+      "path": "PatternE3TwoPairRepG12P2.lean",
+      "gitBlob": "81336804380fc9151d19391735b9c504f61d85db",
+      "sha256": "87d4416c7a0bbbb9c8c1ee5f5dba666893b3a889a7966c63218b12dfb4dfe604",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG13P0",
+      "path": "PatternE3TwoPairRepG13P0.lean",
+      "gitBlob": "95a87992bcef52ed70072ca2abf317c390afdbfa",
+      "sha256": "a029f9fc5cfbaa65532daae0dc2f0aab3ba5ab15d62ec69fe0b90a0be72b874f",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG13P1",
+      "path": "PatternE3TwoPairRepG13P1.lean",
+      "gitBlob": "1580f088a8d3e8435125d8b89bbc6e88f83bd0f2",
+      "sha256": "0cdd8ebe5bbf7757dd42334fe739929a9458e35f5e8f4a7cc8ffaecbe6d46fd8",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG13P2",
+      "path": "PatternE3TwoPairRepG13P2.lean",
+      "gitBlob": "eb60987192f29e09a2c214d4d46464e10a23d769",
+      "sha256": "7311050a9e4e0cf870e68c950c0b93f2ed312c8275edcd441d5059c328173bc0",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG13P3",
+      "path": "PatternE3TwoPairRepG13P3.lean",
+      "gitBlob": "f8785860631ec5258ab86756c6a370bd8036ba8e",
+      "sha256": "772f53934ffec4501c66410a67bcc4679efecda620044d363ea5c0e0e757eaf8",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG13P4",
+      "path": "PatternE3TwoPairRepG13P4.lean",
+      "gitBlob": "531b7cda6379a6711a6f201d7c03b337eb73090f",
+      "sha256": "a01b09823c19f5e84d43d29ca89f51428b11f584ce78e556d6dc308dbecdb726",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG14P0",
+      "path": "PatternE3TwoPairRepG14P0.lean",
+      "gitBlob": "c0960f6a120be809b0f95cc8a366d7cb761593a2",
+      "sha256": "837b3df3692f56a6ba9bcb195410b089a584f5288d191f99526d1dd3e84ca523",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG14P1",
+      "path": "PatternE3TwoPairRepG14P1.lean",
+      "gitBlob": "b8412e96622945f7e1b73a7019a1d7abd18ef263",
+      "sha256": "b5657df44259fe20f3c62fa340ce830f4bce842c66e129d57871381a2ae1a5a1",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG14P2",
+      "path": "PatternE3TwoPairRepG14P2.lean",
+      "gitBlob": "36cd0ee639dd9ef457f2a2ef649e790c94402234",
+      "sha256": "7394d65cdd08f02933cbabca58852046d62d4fa0200b6df3db96c6140e54155c",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG14P3",
+      "path": "PatternE3TwoPairRepG14P3.lean",
+      "gitBlob": "52206272497f354cde262997ea9f18bb58034bd6",
+      "sha256": "ec23377002b262b0612cdd0fbd669970e51b857f5d74aa472fec51907864e87b",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG14P4",
+      "path": "PatternE3TwoPairRepG14P4.lean",
+      "gitBlob": "a674f0eca5ef5206d267d9e255a30095793dec08",
+      "sha256": "10ca49db9a0a1d9e1f35da6fbec643bd48a253f18485439cc1b7292b1e9366b7",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG15P0",
+      "path": "PatternE3TwoPairRepG15P0.lean",
+      "gitBlob": "70b8e3c1972bda004827449559029de41963833a",
+      "sha256": "a25c4e96e8866728034deb2318fffc4502638c7b4e80a5bda92c49c69e312800",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG15P1",
+      "path": "PatternE3TwoPairRepG15P1.lean",
+      "gitBlob": "fd59c753f0ffd768a03ad18a6858d270bfb055cd",
+      "sha256": "2cda07ef6765f5e86b2480a7eea6053d4afd4be07a6e59e7c1b34f2dc0b6b46f",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG15P2",
+      "path": "PatternE3TwoPairRepG15P2.lean",
+      "gitBlob": "83df8b708d0c62c8477e82a8247408b4ba6e1ccc",
+      "sha256": "60f74477ba9706069a0c8e83bc74ea4e16407a2385818cde5c17ac0a4e1208f5",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG15P3",
+      "path": "PatternE3TwoPairRepG15P3.lean",
+      "gitBlob": "158412feb097f7bbf18efce5e6a44d6457906354",
+      "sha256": "fe38b602fc39370ddbb3febc636c680e8644a3f3ef37fc4274a54add71825377",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG15P4",
+      "path": "PatternE3TwoPairRepG15P4.lean",
+      "gitBlob": "561e145e3d58b2e5921244f81a813039f00c0010",
+      "sha256": "487208c660b09956bc7852e7deeab6a82926ce383cabbc822375cd768768aea4",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG16P0",
+      "path": "PatternE3TwoPairRepG16P0.lean",
+      "gitBlob": "da7205955f0706c2862ee11d159336c20af1c3fe",
+      "sha256": "86dcd04f014a9297e7cc8ca31aed7ca783637225f540782576393a9b2ce10f56",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG16P1",
+      "path": "PatternE3TwoPairRepG16P1.lean",
+      "gitBlob": "b3e5e0e91b492235c91f2b56ad30ffcd3fed701c",
+      "sha256": "d11539172f530c275108c02c873b0e8a3b7fc97031dd527590999516da528a20",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG16P2",
+      "path": "PatternE3TwoPairRepG16P2.lean",
+      "gitBlob": "78f1910210c518d28d539d40fa7019c7a704c853",
+      "sha256": "88bcee5be99ef5b61ae408d93e93c7a5cafef2ad3a7c6e033825326b894a59d9",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG16P3",
+      "path": "PatternE3TwoPairRepG16P3.lean",
+      "gitBlob": "aa51d7e39b2900d6ecddbe331e05d25cb8551c38",
+      "sha256": "872dfaf5084911ef355ae1a9a2c4c58d1ce127c5057cf68432d01508afa93a17",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG16P4",
+      "path": "PatternE3TwoPairRepG16P4.lean",
+      "gitBlob": "60e1e83f987dd310870109e524a14abcc9625348",
+      "sha256": "f64bf46a01ae130bae8849c192c5141893647dc2117d9d717d5ebd291fd89cfd",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG17P0",
+      "path": "PatternE3TwoPairRepG17P0.lean",
+      "gitBlob": "dfd97611d19c12473faf3ed1ac3c639520c2639d",
+      "sha256": "fda60dc7809e70a14b4319c2706584630450304f925724acafa4db3f61177cb3",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG17P1",
+      "path": "PatternE3TwoPairRepG17P1.lean",
+      "gitBlob": "48a2f0ff0c3c9a231b321ad0d0861fd736cc3143",
+      "sha256": "4607114cf966a6ba9a8da6f1415024b19159ad2f53ca4c9fbc6174f09b4aca5d",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG17P2",
+      "path": "PatternE3TwoPairRepG17P2.lean",
+      "gitBlob": "b239e968c85bfee1aec88d316441a2aa7b0956ad",
+      "sha256": "463930e6b62f08ac4f7b7e5a1cb322605c04361b4c56ddb81d9a4ddfc3fd0497",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG17P3",
+      "path": "PatternE3TwoPairRepG17P3.lean",
+      "gitBlob": "d31d3c4ba9e64d1ee81ce4233fe3f4688974c5a3",
+      "sha256": "f33583cf6fc741be9009b12ab94616f5d527b2d32e1bf6a07debcb1a712eb1aa",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG17P4",
+      "path": "PatternE3TwoPairRepG17P4.lean",
+      "gitBlob": "1aa168344dd5ec892e2259b14c48c0bbb5443556",
+      "sha256": "66d39100923fdde74f309fcd2e44b93937942e3736e6779470aaaf58f9c8b4a2",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG19P0",
+      "path": "PatternE3TwoPairRepG19P0.lean",
+      "gitBlob": "0401b062f25662d57cf8dcf3c5be66ab26c11785",
+      "sha256": "664e2393b975f56adbcbdfc218c8704347a2d94a3ea157a621a0301b3357579d",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG19P1",
+      "path": "PatternE3TwoPairRepG19P1.lean",
+      "gitBlob": "08c1bf08e67b5177584618d94156580d813d2d79",
+      "sha256": "87d9ac285edfe8ea753ba000200a1f5ed84a7d9a29f274b715c6baad8ed98f76",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG19P2",
+      "path": "PatternE3TwoPairRepG19P2.lean",
+      "gitBlob": "d053ad002d74834619408d87f79610827f838359",
+      "sha256": "7837b1977d8f0a9921937fd6e2f1742239129213a4dce3cf6a92e62a6479bb2c",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG19P3",
+      "path": "PatternE3TwoPairRepG19P3.lean",
+      "gitBlob": "ca732ae16475335c7541fc1346da3896e9c67352",
+      "sha256": "6ee522806aec6ec16fcd87657dacd83385363118038e84d3a762338b4c7490b9",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG19P4",
+      "path": "PatternE3TwoPairRepG19P4.lean",
+      "gitBlob": "24b58eff28a9e41abdcd20d949978110a1e84b15",
+      "sha256": "7a15918fae65cfa8256398e6278e5bf08e9c033c69093e0752e07ab21d29a6a3",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG1P0",
+      "path": "PatternE3TwoPairRepG1P0.lean",
+      "gitBlob": "c31a3e2b1b1d29c6060e0f26561fd3c940f75671",
+      "sha256": "dc132b083b4473096913f7e0d40aa8e863c78c3875031388aa7341e9bf0bb4f8",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG1P1",
+      "path": "PatternE3TwoPairRepG1P1.lean",
+      "gitBlob": "2f697e30a02fe0a41b9a4b3d74cad6680e7dc47a",
+      "sha256": "f340fd4c8de7f606e13f600731d48c9a255837dc501465123415c6049fc4c457",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG1P2",
+      "path": "PatternE3TwoPairRepG1P2.lean",
+      "gitBlob": "b72e508c08580f8ac9ddc3d38f32448ea2f600a2",
+      "sha256": "ac085ff6d6d4c2b63d629164a3482360c2d7bb29efe96299e9505dbb40557c9c",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG1P3",
+      "path": "PatternE3TwoPairRepG1P3.lean",
+      "gitBlob": "1876afae8ab03363f5b2d51314d4198f74e212db",
+      "sha256": "d667bc1c788c37911b78f177e92ecdcdcdd1f4b7cc58bb04e4699d8ce11624d8",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG1P4",
+      "path": "PatternE3TwoPairRepG1P4.lean",
+      "gitBlob": "b614ec6dba8dc0e16442fd1d44b45be25b9dd1a2",
+      "sha256": "12a16e2b26e1dcb1276271b8a3764df9a3141d64997e8545c4ca9c8ffa5d53ec",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG20P0",
+      "path": "PatternE3TwoPairRepG20P0.lean",
+      "gitBlob": "9299930625ca5d72b3d7c527634bad071cd9a60d",
+      "sha256": "4b8d4094d63751c17520133d0867809fc794f7f374ad71549e2992688e4944c2",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG20P1",
+      "path": "PatternE3TwoPairRepG20P1.lean",
+      "gitBlob": "d88d5ebec4ca3b8a59224754f4acfe652adb49ad",
+      "sha256": "b43e029bc8a9c161ee031b5d6a812ce695cf2b8b1ca2f0dbf659f7c7fd7c9fba",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG20P2",
+      "path": "PatternE3TwoPairRepG20P2.lean",
+      "gitBlob": "de99ea6cb3c88486d448b27290a0a96b954bc6a2",
+      "sha256": "05da8545dcbbe22d964875f937ba2c3c90eb88a19b32f9125e4fd23b2b025751",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG20P3",
+      "path": "PatternE3TwoPairRepG20P3.lean",
+      "gitBlob": "197bd9676bac70dcda4fe68157f754795e4841e1",
+      "sha256": "e99457547457517e5cd442ccb3a16dacd90103a6ade6da39e1a444760afac141",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG20P4",
+      "path": "PatternE3TwoPairRepG20P4.lean",
+      "gitBlob": "ef09b0bf6dea3fc4e8ba5ec71a74963dc371da12",
+      "sha256": "0e55f0a3f2d3f4a1a83bdce5438e0ebcdbea5706c46d6c8ad11f67b7d87ec383",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG22P0",
+      "path": "PatternE3TwoPairRepG22P0.lean",
+      "gitBlob": "63d5a7fe59be711ca6717cb626a057531d7a6842",
+      "sha256": "fc30e09b5a7e19546c8558035f14aa9215ec4e72edfe2d06a30ef50f3cb00ce1",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG22P1",
+      "path": "PatternE3TwoPairRepG22P1.lean",
+      "gitBlob": "c49168cc6a236ffe41ababc716cf0b64fba52660",
+      "sha256": "43fecde6f1fdc67f1b5231e6053a05733aa5588c21775458c4cc0e8e43d310cc",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG22P2",
+      "path": "PatternE3TwoPairRepG22P2.lean",
+      "gitBlob": "699a4f2d104bf6b766e3394c2095f1b4bcb6d055",
+      "sha256": "8c14d0c6b647ab11640876f623ac6d46aa25288b67d39f2c42e9b636d759f529",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG22P3",
+      "path": "PatternE3TwoPairRepG22P3.lean",
+      "gitBlob": "5e4caa84241b99a32cf253e67ba2fcf73f407bb9",
+      "sha256": "09852ad03ce49e35a178960068e62714b6a582b87f834e37348081d421d99241",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG22P4",
+      "path": "PatternE3TwoPairRepG22P4.lean",
+      "gitBlob": "e3c395e8e530f7ab5e1b20efa21aee94baf61115",
+      "sha256": "c5bf1181c006d1b5eb329bc6e392656b68c3080f35357b10ed725f2dad684b51",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG23P0",
+      "path": "PatternE3TwoPairRepG23P0.lean",
+      "gitBlob": "44a91d5acd1be99bd3b056cccbf465812f9ac93a",
+      "sha256": "cd798c473c28b2356e640565bc42adf3e97a2f804b9352d0aae4cab37ac8b638",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG23P1",
+      "path": "PatternE3TwoPairRepG23P1.lean",
+      "gitBlob": "4c8de8fd47d18244de26e2c18e3ff83d769095dc",
+      "sha256": "0b6d191366cddaae2f4c59ab7b8c98631681ceb7f3ce22d0c0894fb02dfcb103",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG23P2",
+      "path": "PatternE3TwoPairRepG23P2.lean",
+      "gitBlob": "41631969bc92c0296702a3fec1c73daa54ec8ded",
+      "sha256": "2f28a087a0a47b8fd5cd7104ce1eb6932597100292627d26d2073f97e4fc4279",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG23P3",
+      "path": "PatternE3TwoPairRepG23P3.lean",
+      "gitBlob": "256af53fddaff61fb17cfe2756287b10c471feb9",
+      "sha256": "08075be1318ad83ae177db29d897f8bb88ababf4f2d492b7cf6bba16929d47e3",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG23P4",
+      "path": "PatternE3TwoPairRepG23P4.lean",
+      "gitBlob": "ae764bb0f7cf51aca4a922482be2a1d09764cd1f",
+      "sha256": "e7d230c2bda134aecaade5a15f4106e823536a987d4ef884ca550031654f1d12",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG24P0",
+      "path": "PatternE3TwoPairRepG24P0.lean",
+      "gitBlob": "cb3a2caf84724d39cccda11949b2a4afdd40ac1c",
+      "sha256": "cb90e124083b96eee6bbb7e441aeeea47bb27a2b00e8baffe8cf7e85470fb079",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG24P1",
+      "path": "PatternE3TwoPairRepG24P1.lean",
+      "gitBlob": "d1458133464b1820b51d822a73807f8ad8f9f0f5",
+      "sha256": "2e78d95ea487ca082eda5f0377dfb5b0bb2938a8f5afb6bbae2a6d5c47a8123b",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG24P2",
+      "path": "PatternE3TwoPairRepG24P2.lean",
+      "gitBlob": "2de0737efb9364f06440ace3f790b0d57121a9d2",
+      "sha256": "508425bba4c1bd18e9fb20c8814e4827e69da5b954359a29f1f8340b06ae6319",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG25P0",
+      "path": "PatternE3TwoPairRepG25P0.lean",
+      "gitBlob": "d319e52cb3140827a583dc5721cfe15d105a7334",
+      "sha256": "83cc5aadf41e39238df56fb98f7b29473e26bb5860bff66f2bea75f0c8ed5ae1",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG25P1",
+      "path": "PatternE3TwoPairRepG25P1.lean",
+      "gitBlob": "953e08b1ae903e46fbfa626a22aa17e39a55226f",
+      "sha256": "02a1cd7fb09b48d396133830babcb7925db05962a0de449765d338f024798837",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG25P2",
+      "path": "PatternE3TwoPairRepG25P2.lean",
+      "gitBlob": "1196342d10450155754d1ff4dcea3fd94ecff85b",
+      "sha256": "6070860c747e4b03e7e89ce894d2532fdef09191ef390af56253ab55d230aba5",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG25P3",
+      "path": "PatternE3TwoPairRepG25P3.lean",
+      "gitBlob": "a22df6996560a73cd451b9eef71f32cf16eb358c",
+      "sha256": "dd1187a40a9da91f3b632444cecc62f295b81f0159b4f37ad3bd865d7ea277e8",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG25P4",
+      "path": "PatternE3TwoPairRepG25P4.lean",
+      "gitBlob": "f36df02e45af003bf6a1a966c6201acb68061b70",
+      "sha256": "9b626a767fdc8485be12aa81fecec008f1d295d892624470f474fe3ce999dd8c",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG26P0",
+      "path": "PatternE3TwoPairRepG26P0.lean",
+      "gitBlob": "70128da480497d4ae369ebabd142f548a3fef037",
+      "sha256": "5243382d46fdeaa04c44d555382e4d4e8ae57a086039747fc0343fdb92a3d1a3",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG26P1",
+      "path": "PatternE3TwoPairRepG26P1.lean",
+      "gitBlob": "51b27034b8a997de5ac4aa99e8af55c2191df1a2",
+      "sha256": "723297eeaf0aa0c1c04454220afb6eb9b604019d10ade6b41318e4140374ce46",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG26P2",
+      "path": "PatternE3TwoPairRepG26P2.lean",
+      "gitBlob": "23a602c2a9c29b1d1226777373d314cb73639d73",
+      "sha256": "45744e5eb5e9f2a834fe3fe3ae435f106bbd57aebc9847f50ee719887a0289dc",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG26P3",
+      "path": "PatternE3TwoPairRepG26P3.lean",
+      "gitBlob": "4236aa6d21ec8aafdbc930b80dae9942c5e07518",
+      "sha256": "3cccf474b56a4db4c89913feaadb798b891c8c6efad31ac027b20ab1ff6d74c0",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG26P4",
+      "path": "PatternE3TwoPairRepG26P4.lean",
+      "gitBlob": "0a3808ad2593c0298a4684d30bf6d7248fb125e4",
+      "sha256": "974b03876c1ea6d4d3023297ce9242e121d958b1d515a0c830a0c03e8ca4231e",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG28P0",
+      "path": "PatternE3TwoPairRepG28P0.lean",
+      "gitBlob": "9de38f7191109a3fd43ff8a783f13e442baad6f5",
+      "sha256": "e14aa0d6f075bbab765315fb560f86f63714bc8e8ea6cb6525d5a335f501f2f7",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG28P1",
+      "path": "PatternE3TwoPairRepG28P1.lean",
+      "gitBlob": "48fd6c9fe4f1320ec28420cb4cd200f1c1177229",
+      "sha256": "83f4894b5a16a3474cca52cdfd2dd107582ce0cc0cfd56a8c806152672386a72",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG28P2",
+      "path": "PatternE3TwoPairRepG28P2.lean",
+      "gitBlob": "d616a62eb62cd797184bdb8410e382b6ed1b4e46",
+      "sha256": "6ae743f7c992375735e4840fd9a947b28a7edf742bc4ccdf6228887445016996",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG29P0",
+      "path": "PatternE3TwoPairRepG29P0.lean",
+      "gitBlob": "7cb4ba5b703067adcd3cc9ed7f58341166c3027f",
+      "sha256": "d76478eaf1d924ad153e82f7963e71d06de5358c20edfb56855bf7cfb3666218",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG29P1",
+      "path": "PatternE3TwoPairRepG29P1.lean",
+      "gitBlob": "c5688f841edc72d8b53196020971fa8d831498d9",
+      "sha256": "8f920c74f8948a71543a779068f4a78dc9419d8c7fe30c674154ac13a4ff3359",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG29P2",
+      "path": "PatternE3TwoPairRepG29P2.lean",
+      "gitBlob": "0c21124265e8cbb1207d0a3db3621a7be7468d26",
+      "sha256": "af59b75d72651a255c7a46b6e92ccb3d929fb421c49e12d74996f39827794c8e",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG29P3",
+      "path": "PatternE3TwoPairRepG29P3.lean",
+      "gitBlob": "298cefe79efd67d92134b96917d87dadec1b6ba9",
+      "sha256": "dbaee4072a885c6b1a0aa6dabab8d4a5421e909ddcf67f024c73e9ef43a9bf5c",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG29P4",
+      "path": "PatternE3TwoPairRepG29P4.lean",
+      "gitBlob": "56ad85375986f7f139d1107bd73b1806c5b729d6",
+      "sha256": "98c16bcc31f695204097b0902f64fffb40786cd959bb5e296bb03a060d189835",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG2P0",
+      "path": "PatternE3TwoPairRepG2P0.lean",
+      "gitBlob": "3b381c81334b362ef6bee5ffd55af50aa3d2964c",
+      "sha256": "15f55fb0f291fc38bf2c2f77d52a8dbfa3176b59b8418e4eaa55472041f36dbc",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG2P1",
+      "path": "PatternE3TwoPairRepG2P1.lean",
+      "gitBlob": "a239a7b897b4f1c7efd2134b88bbecb8637a114c",
+      "sha256": "e4a4f38f7d4d01b78c49c1fbe6e6a2dea15b1f786df74284dd80c0e822b32c82",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG2P2",
+      "path": "PatternE3TwoPairRepG2P2.lean",
+      "gitBlob": "4ac1bc847c8fb4dbd714ec9b7113beac6b941e7f",
+      "sha256": "8e2569317e5180b6d44eb0cd144f9165a4d9e97d84cfc4b6d1e1cbafdbb8b1a5",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG2P3",
+      "path": "PatternE3TwoPairRepG2P3.lean",
+      "gitBlob": "038d3037266c1a5083b2077a2c43ccfa45be8f03",
+      "sha256": "0114a50985faedfd99ede9e3e125f5c73d2cb9dd01d364c8e5df781797a78a73",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG2P4",
+      "path": "PatternE3TwoPairRepG2P4.lean",
+      "gitBlob": "3b04fbe9e586b841eec46d93542fcaa149b3be48",
+      "sha256": "b7204d05e4fb7c81d14dd0ae80b1f1c6e1452d1214035ac081dc74b5bc9dfc06",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG31P0",
+      "path": "PatternE3TwoPairRepG31P0.lean",
+      "gitBlob": "bfc823f8d6d4baf4473ff397f38a98e0f549d9c9",
+      "sha256": "1508318994b1a580405083d02fe8ef06ba2cca29035048a5e2de1206f5716a46",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG31P1",
+      "path": "PatternE3TwoPairRepG31P1.lean",
+      "gitBlob": "b6b974718543b3e25cf013bd371699266471a924",
+      "sha256": "0765fe35ee5164acfeaba25a8dce525c0c2b613943c4273db97459acfc5f1a75",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG31P2",
+      "path": "PatternE3TwoPairRepG31P2.lean",
+      "gitBlob": "75dda98cb70962030d642a1e54385201f0991339",
+      "sha256": "814af91fdbb1fb4721c16b42cb7f5ddfd7fa982ba806b5153bc585e580e5f380",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG31P3",
+      "path": "PatternE3TwoPairRepG31P3.lean",
+      "gitBlob": "f1d1131da53ac92b2b7d8506ef32a55740a5588f",
+      "sha256": "6a5ea935e752910192a7692d4479ca07787346184a0fd9f6e26de01ad7a34de7",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG31P4",
+      "path": "PatternE3TwoPairRepG31P4.lean",
+      "gitBlob": "cfabacc3b7ddc5716d9b1396f5a3a659b87dcbba",
+      "sha256": "18290cae22315bba25b2e611f1d00c540bbc8ddb72a65cf313a53a4d49b04007",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG32P0",
+      "path": "PatternE3TwoPairRepG32P0.lean",
+      "gitBlob": "61eecce61b4a25a4d81b14cc368c7ede0e840bde",
+      "sha256": "385e311db8053111c5130fa1a2be7b9ccb54c5b8dd6fe7142e71380da50937fd",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG32P1",
+      "path": "PatternE3TwoPairRepG32P1.lean",
+      "gitBlob": "9af7226b8bf19ce2bd4e0a151bf8bca3c4e2b6a7",
+      "sha256": "4c26a324b337a1790fa3ab9080a2d0bb2f7dd2e1af0b74226cd5265bcca7c4b8",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG32P2",
+      "path": "PatternE3TwoPairRepG32P2.lean",
+      "gitBlob": "b96889b19e042aa9fed01d8f8bef832a83e2abf6",
+      "sha256": "6e03028e251074e1b0c2976da0be01fe3fc0b0a6a26faa957d4bb07d2b6be1f9",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG32P3",
+      "path": "PatternE3TwoPairRepG32P3.lean",
+      "gitBlob": "fc385d8772de58aacd3bade808af6a04c13a0c0c",
+      "sha256": "5cffbefa32419002b31a2694cd8ea0f79d206784afd5e3d6f6fe5c68224f430f",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG32P4",
+      "path": "PatternE3TwoPairRepG32P4.lean",
+      "gitBlob": "a911e15bfac377aec6fed8218c2c65372131bbb7",
+      "sha256": "db1923ca4a14bc04c587e7e094b905baa2985722ad2bcd9eb1a7459a5e0ad8b0",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG34P0",
+      "path": "PatternE3TwoPairRepG34P0.lean",
+      "gitBlob": "cdfb6ec9a3d63723d9b6d93c27840d44b85ba1f5",
+      "sha256": "9f3a61889b2ad3265925d357c77512deb8c5f935e233c6128f31992da114d627",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG34P1",
+      "path": "PatternE3TwoPairRepG34P1.lean",
+      "gitBlob": "bd923f3e8e7faca93d3b5f7428d9c8c2d542e435",
+      "sha256": "a45fcd58b34620dffcec8c790bab99759057c7cad6742ddfcc254c5ae7066e46",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG34P2",
+      "path": "PatternE3TwoPairRepG34P2.lean",
+      "gitBlob": "89c6a4816631b87499dac154af612e3edb0d0753",
+      "sha256": "fdeb799b9260b7fb1ad6e78ceb80fe115addd9c2f0516706c35c9a57dfbc9115",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG34P3",
+      "path": "PatternE3TwoPairRepG34P3.lean",
+      "gitBlob": "fdef752abb2f14cd0ed928d35e793d3e869fbacb",
+      "sha256": "a8796cc4f5ead4622514593d92f73f8d718a80003125685dfc6f404b5f717bea",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG34P4",
+      "path": "PatternE3TwoPairRepG34P4.lean",
+      "gitBlob": "7733495bd4536bda2bdf9eb835543240c2747853",
+      "sha256": "38d18cb20f018b73a253a941669cab644ca198315c278e09c6380c8fff35dedb",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG35P0",
+      "path": "PatternE3TwoPairRepG35P0.lean",
+      "gitBlob": "baa67f75ddd744d3bf29fdde82233c97c473eb63",
+      "sha256": "6c54c36d165187c7b167e4cfce2fb4d0250017eca84413bd5db145b2a0992c32",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG35P1",
+      "path": "PatternE3TwoPairRepG35P1.lean",
+      "gitBlob": "450e01e514d0681d8b65095a3831dc383c18aa48",
+      "sha256": "d51b6a55b15439afe24be1dfc1d59b65969bdbed8dd97abeeaa4c073b32b615b",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG35P2",
+      "path": "PatternE3TwoPairRepG35P2.lean",
+      "gitBlob": "c714ce307ea44f4de25f9011ca9b47d81a381372",
+      "sha256": "16f235a7250b159184d52143b42ec94d3ec92665ef49725ad73b74578128c620",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG35P3",
+      "path": "PatternE3TwoPairRepG35P3.lean",
+      "gitBlob": "26314119a433641df9dfc5948859411d8d33521b",
+      "sha256": "b34002028cab0f443dcd78dbd53a4d856479010681371a1c31afa64ca2feba2f",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG35P4",
+      "path": "PatternE3TwoPairRepG35P4.lean",
+      "gitBlob": "459e531e96e2da6c78ab0d3beeb584b1688361b3",
+      "sha256": "91c647f52ebdc0b5bc84a5921aae001e67d8a6f0232225175bcbaba6c6870bf3",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG38P0",
+      "path": "PatternE3TwoPairRepG38P0.lean",
+      "gitBlob": "1ea945d8e005ea38a64af145dd9b33bec65c551e",
+      "sha256": "3c73e0199aeb90ec6320eb90e6c8a480d654441dfcf6edf9323fb8c662e59f62",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG38P1",
+      "path": "PatternE3TwoPairRepG38P1.lean",
+      "gitBlob": "01c4951418d8408dec2db2aa12994f642c9d36c2",
+      "sha256": "88d75afbafb4ee926dc861ecc2f1c0b18081e37aedf17edd6cd9a824ebfa7937",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG38P2",
+      "path": "PatternE3TwoPairRepG38P2.lean",
+      "gitBlob": "886ecb564f2511537947110ad8601f8471d1ffe2",
+      "sha256": "6d8a35aad709db805a3e2d5a9c78ebd0e354d0f11d1025bf77161fea009f8dee",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG38P3",
+      "path": "PatternE3TwoPairRepG38P3.lean",
+      "gitBlob": "68f5b9d4bed247bf73ad2e9794edfb1e8469f24c",
+      "sha256": "11f4f39eedc7ccefea8ed6585ae29ff3d0d99e3f1bd3cd93fcc90b9bcabc3682",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG38P4",
+      "path": "PatternE3TwoPairRepG38P4.lean",
+      "gitBlob": "e76e17e1ec761ed3241fe88f45d81436139fbecb",
+      "sha256": "e98e639d3cba4fbfd2a82f4de28ae83834a3cde9ec73ef18e11a02cca5fa9bcb",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG3P0",
+      "path": "PatternE3TwoPairRepG3P0.lean",
+      "gitBlob": "0d0d9c3df71df46191f03688693f2db00cfef261",
+      "sha256": "e583d3f667c906851e46e66f82bd44086adb7ed3ee8ece4142293c7df8a3a5c5",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG3P1",
+      "path": "PatternE3TwoPairRepG3P1.lean",
+      "gitBlob": "4a26054d8f30dd2083e7a3974d642876cb473567",
+      "sha256": "bb43fd7faeaa44e3661170972122c828a71f286992bf03818a269220285532db",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG3P2",
+      "path": "PatternE3TwoPairRepG3P2.lean",
+      "gitBlob": "91f0230462bb4109be1786cd5150dc684daae42c",
+      "sha256": "5e323e793755fd93018a2240839a3d91e8b3285bc9f277239e6f105389e337fa",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG3P3",
+      "path": "PatternE3TwoPairRepG3P3.lean",
+      "gitBlob": "70bfa35f249b2ae3bf3b45346fb9bfa541ab9770",
+      "sha256": "71e5d0e7cf31c5ec298cefaceae53f49249e51e0568c96c846a4c62d555099c9",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG3P4",
+      "path": "PatternE3TwoPairRepG3P4.lean",
+      "gitBlob": "89c5aae2015ff7eb038ad57ce54b5900dbdf7614",
+      "sha256": "3c08de1d1fed1574598d31e763047be62d3d4b4a8cb8e40aa7b924bf032b9e7c",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG40P0",
+      "path": "PatternE3TwoPairRepG40P0.lean",
+      "gitBlob": "18200645fdc67aadd71515ec020918801250749c",
+      "sha256": "803b36016cf891b0176134a937a133de7b7ea72e5ec998d3a3c71ccce7ccdffa",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG40P1",
+      "path": "PatternE3TwoPairRepG40P1.lean",
+      "gitBlob": "4d030cc98ecc311c75fb6d3b5d466e2218a625ea",
+      "sha256": "cc3ee99b0c0003e8cc6afeb22bf0747966b4903119b56a3bf84c044a22136222",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG40P2",
+      "path": "PatternE3TwoPairRepG40P2.lean",
+      "gitBlob": "ad25a69e25313067f668bbc1050048c6ccb1ac7d",
+      "sha256": "3ed89b330ab8171a0e6e57bae5a01658cac69d5b37451c0b739f165d75143439",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG41P0",
+      "path": "PatternE3TwoPairRepG41P0.lean",
+      "gitBlob": "452d9ebceb762ff47b04f1c80499a7f3553ab94c",
+      "sha256": "1e1c5ba4a76ef2ad9d583cebcc681789b8cbc59f0d280d99216a9363a361133a",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG41P1",
+      "path": "PatternE3TwoPairRepG41P1.lean",
+      "gitBlob": "3128f3dfb3ad89d4d2869e0362e5806b5b82ca4b",
+      "sha256": "ccdf94431cfaa4c9255f203bfa65cbf4cdd96f6302bbf61ab6c1a517582dbb31",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG41P2",
+      "path": "PatternE3TwoPairRepG41P2.lean",
+      "gitBlob": "b22ec6f044b157722d55887c0f5722644833f860",
+      "sha256": "34f2b4d799e7601b182aa87bb2b084da9afa9a714079f1bc38a69a47ba85269b",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG41P3",
+      "path": "PatternE3TwoPairRepG41P3.lean",
+      "gitBlob": "aa29040bd3036ef366fd2aa2dec9a89704f904b4",
+      "sha256": "ddfe2a700503ef209ce475525c06286178c947dc7e253e8a7c6a307010ab1599",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG41P4",
+      "path": "PatternE3TwoPairRepG41P4.lean",
+      "gitBlob": "ad88be63967c7d6a4316a09be5fcc02557bae0a9",
+      "sha256": "d13fc1fb0153de4d2b5b3702cbfac24f3bf1a369759e64358bddccb4a9f78e86",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG43P0",
+      "path": "PatternE3TwoPairRepG43P0.lean",
+      "gitBlob": "21bbd895435e63b8765467e5abfff0d00f389d9e",
+      "sha256": "ee1542dd44a009fb3726b85411322cf92f18c52b98640653cc18f596e24bcf08",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG43P1",
+      "path": "PatternE3TwoPairRepG43P1.lean",
+      "gitBlob": "30c74b21931d229a4305a16b5577e5d76c121ec0",
+      "sha256": "f04dd63f156e02ec5fe1fe6cd1449dfbe840050a7051a629bd17b7994512c84a",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG43P2",
+      "path": "PatternE3TwoPairRepG43P2.lean",
+      "gitBlob": "840f1a8bae1f0665d789c5f790857f452b3a78ad",
+      "sha256": "cfb8e5353ab54f72e6b68b3119e8306c88523f938e8e0cb28618b2f6e251bf2c",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG43P3",
+      "path": "PatternE3TwoPairRepG43P3.lean",
+      "gitBlob": "7fc340b74b7dfb508d409b19f116f6f59666e104",
+      "sha256": "29a156d1a58fb3e0010df5b062d43bf34670248c7a4526129fe847ca9cd6de67",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG43P4",
+      "path": "PatternE3TwoPairRepG43P4.lean",
+      "gitBlob": "9a7d64e2f2528538e75e3628536807fde472b5d9",
+      "sha256": "e9acd739e1213117e4f9edf2a78384f4e06ba98d2acce5a49b871062dd9238db",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG44P0",
+      "path": "PatternE3TwoPairRepG44P0.lean",
+      "gitBlob": "ab0382f549934ebd12df43ac6aeee9e81f217227",
+      "sha256": "ad93848632ef3f9e575b3b2d1fd03d7ad71c7e104641e26762fbedc13d6e351d",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG44P1",
+      "path": "PatternE3TwoPairRepG44P1.lean",
+      "gitBlob": "57ddfc7550c3081b5090cf8d73c9f022eed97dd8",
+      "sha256": "b57e3b78e31f6c102d9fce9dd336908530dc1e02251c5cb776d3ac05d04ac51e",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG44P2",
+      "path": "PatternE3TwoPairRepG44P2.lean",
+      "gitBlob": "5456118c3fec0aaa879a4c93ebc881e0a51fb066",
+      "sha256": "bfff7517e6ed9472f6f84f2e1c0d96fd4955d95700ccf9ea9e992d12148688ee",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG44P3",
+      "path": "PatternE3TwoPairRepG44P3.lean",
+      "gitBlob": "74c9fe7380c7255b780ce05a20f16ce92fd9b0d3",
+      "sha256": "b0515ce2295e36e2a9a4ce15353af57a70ca4ef2a55bb83fa7d6c22906457e14",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG44P4",
+      "path": "PatternE3TwoPairRepG44P4.lean",
+      "gitBlob": "116282142348fa22d0e707e2afeec26877e61bfe",
+      "sha256": "0e5214c0ea3947c327db038ec01f0e07fc432be312655a0c00a790b87841a4ff",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG47P0",
+      "path": "PatternE3TwoPairRepG47P0.lean",
+      "gitBlob": "8030e0cabcc55ad2829aaf8f584d2e078e3c569b",
+      "sha256": "e33fbc4f8804d570bd94309cef0e070ba5a47485caf6caf1b489c2df23d24944",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG47P1",
+      "path": "PatternE3TwoPairRepG47P1.lean",
+      "gitBlob": "a0480430787c6cc99f50f95a03de8bee7cf72299",
+      "sha256": "bde38d02d7bdfe771f906bbe6efee994299bccf851384a14ab9167cff235cbde",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG47P2",
+      "path": "PatternE3TwoPairRepG47P2.lean",
+      "gitBlob": "56f4a37ff989a5ab224917b700d3a9843e5658ce",
+      "sha256": "3d8a0ac7d379d2d6417d9148873ad4d764a31066580b2f689b13b0c969e24844",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG47P3",
+      "path": "PatternE3TwoPairRepG47P3.lean",
+      "gitBlob": "e40d626a8cdce5907eaa4062448df0e5b7a2c046",
+      "sha256": "6ff75573398a8475aa423326e255c7c9f6001e3f776db3c82e9178cbe4800554",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG47P4",
+      "path": "PatternE3TwoPairRepG47P4.lean",
+      "gitBlob": "dcdbfe70d6be5d03548d61c9444f26df8f3f08e2",
+      "sha256": "7cc6e9e836419a63217feaffc26d5b3e8946d0eee62243ec6c63e871f386bc9b",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG4P0",
+      "path": "PatternE3TwoPairRepG4P0.lean",
+      "gitBlob": "e983c7a85c41da1e2ab34fc1a20173ee436f19cc",
+      "sha256": "2f934757cf97d610f497e519ab1aef4077736dfac17de13c2b558f0bc8001da9",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG4P1",
+      "path": "PatternE3TwoPairRepG4P1.lean",
+      "gitBlob": "b0b27a3f6f597a0fd53b16170b6a6df96c0774d0",
+      "sha256": "59e2620ecefe6b39a0653762c84023490cbe597a0f0e5cff58d24a77bf821fd3",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG4P2",
+      "path": "PatternE3TwoPairRepG4P2.lean",
+      "gitBlob": "46dc708786cb7050f26e7610b9043cfda38d4a71",
+      "sha256": "e742fbbd65fc114acd40f945c92cae6f5ad00faefce1824d65ebeddfa76e24ef",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG4P3",
+      "path": "PatternE3TwoPairRepG4P3.lean",
+      "gitBlob": "5d80ccb8ac9aa4d429386e8d49ca5970bbf0afcc",
+      "sha256": "8037f8d1360349cdab1cb3497cf01c3fa84fd603b66bae7d5fee6f8dc82974c1",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG4P4",
+      "path": "PatternE3TwoPairRepG4P4.lean",
+      "gitBlob": "41444947ed4a23ed466c5c410d2540035a65a313",
+      "sha256": "b349689b60c447487f19afc0afcad0f28ed427fece849bd116a09092fca8b0c9",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG50P0",
+      "path": "PatternE3TwoPairRepG50P0.lean",
+      "gitBlob": "d1030206f1f9ff7b970568075fabd8fedd2410d8",
+      "sha256": "cbcae5c491e27872c079baaf2ca64b54a4e072b049b43da0fc615d832f937b5a",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG50P1",
+      "path": "PatternE3TwoPairRepG50P1.lean",
+      "gitBlob": "0d64643b76a3cf66b9283d2fe07d68db855ce491",
+      "sha256": "68a856efc0936df7f6a70d895dfa14128f48d2ec424e4a5e72098d6fd7307a6d",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG50P2",
+      "path": "PatternE3TwoPairRepG50P2.lean",
+      "gitBlob": "bb519bc53bf272f8990714ddb4a8cb20d266e10f",
+      "sha256": "fed4ec299c1962a9fbd3dfd61f146fa1d163a9c82214aad1c84c8a851bc2c104",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG50P3",
+      "path": "PatternE3TwoPairRepG50P3.lean",
+      "gitBlob": "08835d7cc6820c5606a00df1607757df22a1e19b",
+      "sha256": "259623bc5f391745a204fc5a933f797817d9c65143a656fc3c145fe79905998f",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG50P4",
+      "path": "PatternE3TwoPairRepG50P4.lean",
+      "gitBlob": "37a2468e2b7c21988f746ed87ad927a3ce3d6602",
+      "sha256": "5773e80dcf1a481b0eff4c38e9f67912bba601be4839a9113c79e78523ef93a9",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG52P0",
+      "path": "PatternE3TwoPairRepG52P0.lean",
+      "gitBlob": "79c1f8c31b947af40010e07ac7d0f7d7488c9fe1",
+      "sha256": "8fb2729faa7b9b26b06ac4e466feb54001dd64cb38f6c88dc1b13366829aa670",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG52P1",
+      "path": "PatternE3TwoPairRepG52P1.lean",
+      "gitBlob": "d5d2bb464d719b2bc5e6a62ac73af87aa1125e39",
+      "sha256": "6cec10bef0ff713a2ad1f42e994305ee02bebb5bf7b5a1dc6234ba51935a07c0",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG52P2",
+      "path": "PatternE3TwoPairRepG52P2.lean",
+      "gitBlob": "194ca4c2025410862a29825b90bb52ee3249b402",
+      "sha256": "bf8c1244031b30ad429b7c255e86c41626e969e8b19d823dd4b2c7d2647de7c6",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG53P0",
+      "path": "PatternE3TwoPairRepG53P0.lean",
+      "gitBlob": "f9bef99a75e7aea51f7dfe779eca4506ee9c123c",
+      "sha256": "815f3b1a85331573434c59ac3c059abe58ec4fedcdb036033bb82a6559cab897",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG53P1",
+      "path": "PatternE3TwoPairRepG53P1.lean",
+      "gitBlob": "f9fc6aab35f37b73949019a5600b4e158d6136c6",
+      "sha256": "f92e1f02d02202ce6bd782b83ce14aa7b3e9c437230bda2ba4a7ba58c6a0c85e",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG53P2",
+      "path": "PatternE3TwoPairRepG53P2.lean",
+      "gitBlob": "b993ce261cb596594c6b185184d25822244e1cbc",
+      "sha256": "9c17f27673a053027c1b19cf65a63eb325e7e5a3d888c4952d5de986349428fa",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG53P3",
+      "path": "PatternE3TwoPairRepG53P3.lean",
+      "gitBlob": "4c73718659a992ee94ccd072d3feb889130eff2d",
+      "sha256": "069bdc49016ff1f98d997d70504637beef9bafbb6cbe0ceca8e62332fcaebd92",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG53P4",
+      "path": "PatternE3TwoPairRepG53P4.lean",
+      "gitBlob": "c9b45e79387b17f072ea687977e8f9246e3e427b",
+      "sha256": "1d4ac64906faed9d35f2007678ed9d05b04b0641a8aab616c2cd428d3de04f8b",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG56P0",
+      "path": "PatternE3TwoPairRepG56P0.lean",
+      "gitBlob": "b263a3da02de4b1842d24e1f3d42e0045fe33395",
+      "sha256": "eb4b273cdd63c2fdcf8389f8ca9eb205931e13b33ecb14c71152f2fa2b60a001",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG56P1",
+      "path": "PatternE3TwoPairRepG56P1.lean",
+      "gitBlob": "9934b325170fe8debc366d3efd114928374040ea",
+      "sha256": "e8adb0de1f9dd58335e946345556e4ce1971fcf00d85e8e6867f0327513f455c",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG56P2",
+      "path": "PatternE3TwoPairRepG56P2.lean",
+      "gitBlob": "fb188bb29ea9936ad7eb6ebb62d59d19661d8351",
+      "sha256": "93c8f8510cb1da7eff49247d8f59f9279e41ceecd26436686011e821cd88b10e",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG59P0",
+      "path": "PatternE3TwoPairRepG59P0.lean",
+      "gitBlob": "b8cb95b7210e75b0af2ee03613970ee601b04fd6",
+      "sha256": "c9f1b00a3a3d321595824be91be2c4763a82bb2a7fbe4021dfffe4cc36dd2e09",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG59P1",
+      "path": "PatternE3TwoPairRepG59P1.lean",
+      "gitBlob": "6325071483574604a0f0b202abca6e747a37891d",
+      "sha256": "4274fb5a41e3e0c93f69fa1dd78ac89dfec4400bfcaf6a40ccf56fb99a801386",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG59P2",
+      "path": "PatternE3TwoPairRepG59P2.lean",
+      "gitBlob": "e00c9918e4eaa757f2b6cc662838650642c12047",
+      "sha256": "1ad148921341d77e9a9fede0516b8d3b984e04ae6967c9c96b37e2f718958631",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG59P3",
+      "path": "PatternE3TwoPairRepG59P3.lean",
+      "gitBlob": "41e9db215c70971f6b5e189dde8bcca0ee3ceb8c",
+      "sha256": "4107e6138c3c41c6e0cf144254c758cb99cc3f6934118ced5a8eab63012c3435",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG59P4",
+      "path": "PatternE3TwoPairRepG59P4.lean",
+      "gitBlob": "27e93d8c892d6f070b4818263eabc3ee39f7da36",
+      "sha256": "97cb50249482e28fa3e66d973eea262b878dee4fd23fd01b6c00904c3ae354a7",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG5P0",
+      "path": "PatternE3TwoPairRepG5P0.lean",
+      "gitBlob": "23a9e9be5a48e4d3933b03b09353536a264fbb2f",
+      "sha256": "135c00281a406cb25137a27dd1b349b819cf59b620d2eb5252b3d18d8fdf68f2",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG5P1",
+      "path": "PatternE3TwoPairRepG5P1.lean",
+      "gitBlob": "853eedbe36005bb0ec621ce42ce4d6dd5c0195cc",
+      "sha256": "eacf77289039d773dff96edf59323fb5982b535b8da3003911d91dc3742b0e4d",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG5P2",
+      "path": "PatternE3TwoPairRepG5P2.lean",
+      "gitBlob": "483916086de37094408fbab2841930e1086698e8",
+      "sha256": "f7665b11b737cab104e052fb9e8ce5f22f3940f83bd037a629dc84867b963c62",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG5P3",
+      "path": "PatternE3TwoPairRepG5P3.lean",
+      "gitBlob": "042c1b670caa57405a64f6f654e0d9d9b94fbeff",
+      "sha256": "119434068283833706e67b5fe0d51190e829dbe8fa6a97e66761438f1c362021",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG5P4",
+      "path": "PatternE3TwoPairRepG5P4.lean",
+      "gitBlob": "95a5e9a0c082dd7a0a85b1926d5410062b39e51a",
+      "sha256": "a193f8ed80a25ef3366d568816cde618fab4136711652b0339717a836df0b8e7",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG62P0",
+      "path": "PatternE3TwoPairRepG62P0.lean",
+      "gitBlob": "963ed7c0e8d00ee431e566dce2416303994419cc",
+      "sha256": "d63f8817adf2a85deea1538f0d57cae7e105140db3bb081b760b50b9babb4d89",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG62P1",
+      "path": "PatternE3TwoPairRepG62P1.lean",
+      "gitBlob": "a672c7cb381ec47a45d9fc2c258840ce9ca48d98",
+      "sha256": "ee8a81b5263d03666ce218514eeafd799e7935d6be49367d4b336862fda1a2f9",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG62P2",
+      "path": "PatternE3TwoPairRepG62P2.lean",
+      "gitBlob": "c91a13b6b486e19939a4c61304cdd31e8e5bf506",
+      "sha256": "37ea3ff7315f1be892934784293fa3433a429142397a8810ad370c006b749b3b",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG62P3",
+      "path": "PatternE3TwoPairRepG62P3.lean",
+      "gitBlob": "866a566a0235f835229e75553434d9160c5c8fe6",
+      "sha256": "b87bad8ab049d330170f484a3c139f40fb373887af06d6a7e4f97c54bfba50fc",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG62P4",
+      "path": "PatternE3TwoPairRepG62P4.lean",
+      "gitBlob": "e734af0cef78261bfeb8d4c01ed489a3aa0e7930",
+      "sha256": "6f844596db9cb1203dd14f9c9355f1cfb189549e727cf02e57cc7b5cdaa93645",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG68P0",
+      "path": "PatternE3TwoPairRepG68P0.lean",
+      "gitBlob": "358bbef1811cdec96f3b5cc51f351ca34d8b72c9",
+      "sha256": "568fa0acaa7b09826adae1cc766dc5e8b7c681cd6ab3ca4847c1355f8f870bf6",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG68P1",
+      "path": "PatternE3TwoPairRepG68P1.lean",
+      "gitBlob": "0a41e7ed56b43ab33f5c3f1bbc65765945e1c65d",
+      "sha256": "14c3c1d4a0d392c772e36dd2e2b074920adae38154f905d2b4191ceccc305676",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG68P2",
+      "path": "PatternE3TwoPairRepG68P2.lean",
+      "gitBlob": "05e48076e38bcd470394d41ef4a62f4db4819b7e",
+      "sha256": "3d676b67d55385c90a46618e2c202e7c2014c0bf679a63e64bb41661262243ad",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG6P0",
+      "path": "PatternE3TwoPairRepG6P0.lean",
+      "gitBlob": "583035d6f7555e8db0c4e0d927fe8c82fdbe9446",
+      "sha256": "b63c547492032686c946b27ae63e81bdaaf842e9ef102a440bd87995423c5ca5",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG6P1",
+      "path": "PatternE3TwoPairRepG6P1.lean",
+      "gitBlob": "351256d583998906e77e51147f425e81cfc422db",
+      "sha256": "19ac999c0c8b2809461b03b6da9fb5e371a9e9ae1582dfb9ec12cb5fb3f229f4",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG6P2",
+      "path": "PatternE3TwoPairRepG6P2.lean",
+      "gitBlob": "539c0ca5d85fa032167db24cfce1cc680f251a2a",
+      "sha256": "5c68763b36db416006562a5efc3afb6b0f9a3a98d2bd7dd0bde5f6b7ddbdc994",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG6P3",
+      "path": "PatternE3TwoPairRepG6P3.lean",
+      "gitBlob": "b1231f8a69afa4ef07fa3dedeaec3b48da903cb7",
+      "sha256": "6b06ee130fdcfbc66ca8fc1b923704863ec0af57b33991d5adfbf451244b919c",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG6P4",
+      "path": "PatternE3TwoPairRepG6P4.lean",
+      "gitBlob": "82c37f7d2559c93b3b588579c1163588753a1090",
+      "sha256": "5194c1a00a0c3d5451e89dbea1744c8e173a03648998967e891abb4b4cf1e088",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG71P0",
+      "path": "PatternE3TwoPairRepG71P0.lean",
+      "gitBlob": "88acbab9ec6c8cc1c08fbf7ac095861f3de5c035",
+      "sha256": "060a8a15041108834c636bbed7398973667a549395d853c7bb1de43939d98065",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG71P1",
+      "path": "PatternE3TwoPairRepG71P1.lean",
+      "gitBlob": "47673132604ac1f3d1c77f65c65d007331bebeb7",
+      "sha256": "1e9f90a5cb16a0a8d4fcd1206417e5b050acffb90e316610ac3418fed9972dde",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG71P2",
+      "path": "PatternE3TwoPairRepG71P2.lean",
+      "gitBlob": "29f9ebd7ed1076a94832ffd1526587061ad2bbbd",
+      "sha256": "4acb46d54f19c18eb10e1db940a416ccd1a6cd85421ac61cc9f07abc8ef0f989",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG71P3",
+      "path": "PatternE3TwoPairRepG71P3.lean",
+      "gitBlob": "15ea8022139171880a28ed29f1673d747017bd80",
+      "sha256": "b08ef5281c22ebb05773fecb7e07378d13859dec084e493546df3d3cf0831ffc",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG71P4",
+      "path": "PatternE3TwoPairRepG71P4.lean",
+      "gitBlob": "cb94d206da3a1d72c308996e9bed1e3faacf4ef3",
+      "sha256": "07c80d092e9aa39fc3cf0a1ad85da316e5beb2a2eda24b843b6bfe44f4e38dcd",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG7P0",
+      "path": "PatternE3TwoPairRepG7P0.lean",
+      "gitBlob": "ac433e6cfdfc443f97c82c8e51947c7a6f96ab70",
+      "sha256": "3ec04361f67a7f9aae7fca0ff79978bb735c2ab377451743a72e29d5ea559990",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG7P1",
+      "path": "PatternE3TwoPairRepG7P1.lean",
+      "gitBlob": "1e42ef10e9c9d5ec7a7a5ae10b2eaed318ff981f",
+      "sha256": "b1056ed3633d9dc79a200b1e23ec99427433360b5a18b156cd6194c7be9a07d9",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG7P2",
+      "path": "PatternE3TwoPairRepG7P2.lean",
+      "gitBlob": "d3676c203690c478dc97e903811893f477f94d2c",
+      "sha256": "d0912f76833e5bf4ade06425cf72029f4da7d36e4a0d1f61dc5aa1322b459cec",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG7P3",
+      "path": "PatternE3TwoPairRepG7P3.lean",
+      "gitBlob": "5fbbbbcd001412f3cf6e32bc0889fedbe0706673",
+      "sha256": "3415bc8e6309f65b5723ce549db5c3cce0914e6e8eac91bcc201c9ca0c798402",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG7P4",
+      "path": "PatternE3TwoPairRepG7P4.lean",
+      "gitBlob": "1f465c8e4a4d6f5f0f6913804ae177d414a82073",
+      "sha256": "f26c4ca047edb1b8520df36bf5ec7013289b3fccfaee8056c8e822316b5a5fff",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG8P0",
+      "path": "PatternE3TwoPairRepG8P0.lean",
+      "gitBlob": "c4d8d932329f720e30cd72a69d7f33584e73ee77",
+      "sha256": "78c2f4cd26767f8dc5a3a1e6f49c647f03eafc456ec7dcfaaee77bed96456ce8",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG8P1",
+      "path": "PatternE3TwoPairRepG8P1.lean",
+      "gitBlob": "1e9f5faeee8fb90bb71f503df20836207a2e8e83",
+      "sha256": "3f8674fc8121bfac27e5c6e562e10126ec8e81f4c879f4eb011f09a79b594621",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG8P2",
+      "path": "PatternE3TwoPairRepG8P2.lean",
+      "gitBlob": "f70904fe1c9a483ed9646cff3a726e9c65a42d9a",
+      "sha256": "bbd951110279b98b7bcb34b94c3b9588f3d0468b5618757a49e00349af2be8d1",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG8P3",
+      "path": "PatternE3TwoPairRepG8P3.lean",
+      "gitBlob": "03e65c0633dd0fb71da75044a122a015c1a49a15",
+      "sha256": "270d87e61cf87163fcdb64d586601bb2d6284ad3c85bc63f0e31f25728344b5a",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairRepG8P4",
+      "path": "PatternE3TwoPairRepG8P4.lean",
+      "gitBlob": "f62f462296dc1e7fa401f3cccb54051f5aa4acea",
+      "sha256": "45f787088bf01f60876a006c348c4d8cd278277a08bf33dade54e31afbd79b31",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples",
+        "PatternE3CanonicalTransport"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairSourceParse",
+      "path": "PatternE3TwoPairSourceParse.lean",
+      "gitBlob": "aa66911698cb06493710816288bb36d255173892",
+      "sha256": "b1689b4dd0220bf3f250b824e6eb55825b8662203208e6c35957d31aa626832c",
+      "imports": [
+        "PatternE3GapWeave"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairTagModel",
+      "path": "PatternE3TwoPairTagModel.lean",
+      "gitBlob": "e3b5ef9e09cd4aabe2173912fd77905b675d6da5",
+      "sha256": "a416e73edf55d490194e4f7b59710643c7941a67b479245c9865fe384169438d",
+      "imports": [
+        "PatternE3TwoPairSourceParse",
+        "PatternE3TwoPairContiguousCore"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairTopP0",
+      "path": "PatternE3TwoPairTopP0.lean",
+      "gitBlob": "b96cdeefb41e7a6eb3c6d5b064a7f780e0174eda",
+      "sha256": "e5af56abfaf20a96888f758e44b6f0f7a2748c35ebff35a25d75956ac379a4f9",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairTopP1",
+      "path": "PatternE3TwoPairTopP1.lean",
+      "gitBlob": "f8578970ccefb731f7fda5fc08e2c63bc79f2d1f",
+      "sha256": "e0d61b27424ae2dafd2fc3a4f6e2941d01027ccad7d2d4a4862914101c935d87",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairTopP2",
+      "path": "PatternE3TwoPairTopP2.lean",
+      "gitBlob": "c6d4ca29a5f7ad536f85e758f6ddc7f020a9b870",
+      "sha256": "22bd41ec2f6b74d0c72dd02edd4590bf3c108114000dcd9f40f959906db29d78",
+      "imports": [
+        "PatternE3TwoPairFinite",
+        "PatternE3TwoPairsExamples"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairUnboundedExterior",
+      "path": "PatternE3TwoPairUnboundedExterior.lean",
+      "gitBlob": "6965040a4cfd3ed34020b2037cb2a818bf9e11e9",
+      "sha256": "e3545ceba64d9e09de4b4de2f0b5e99b25552b01719f1cc4e0d8367d0fa9047d",
+      "imports": [
+        "PatternE3TwoPairContiguousCore"
+      ]
+    },
+    {
+      "module": "PatternE3TwoPairsExamples",
+      "path": "PatternE3TwoPairsExamples.lean",
+      "gitBlob": "ba5da1d1316808954d9d307c5aecfcb1d962f716",
+      "sha256": "9548ff357497a7993f295d0281d669159a8d89f3ee2bbcfc1de53ea7c282c0d0",
+      "imports": [
+        "PatternE3ShortMatcher"
+      ]
+    },
+    {
+      "module": "PatternE3UncappedFour",
+      "path": "PatternE3UncappedFour.lean",
+      "gitBlob": "055f549995cc60b40b3f248b16d3a366832d94e5",
+      "sha256": "2481d6fe6756f79ade0cb73c8c3579918c14fd8068e81b95d80127368efdede6",
+      "imports": [
+        "PatternE3RawCountFour"
+      ]
+    },
+    {
+      "module": "PatternE3UncappedOneLiteralTriple",
+      "path": "PatternE3UncappedOneLiteralTriple.lean",
+      "gitBlob": "46f368aa0b8319281a400579508b4e15c272cc48",
+      "sha256": "57013fd1afe6a206b882aaf57089e44a095435b200a5c6918bf113c099b3c827",
+      "imports": [
+        "PatternE3OneLiteralSat0",
+        "PatternE3OneLiteralSat1",
+        "PatternE3OneLiteralSat2",
+        "PatternE3OneLiteralSat3Reverse",
+        "PatternE3OneLiteralLift",
+        "PatternE3LiteralFamilies"
+      ]
+    },
+    {
+      "module": "PatternE3WidthCertificate",
+      "path": "PatternE3WidthCertificate.lean",
+      "gitBlob": "2e273cf712b3f90200d47b7f296d864d854397b1",
+      "sha256": "1d582eb1cda6a1c9c60b1622aa8dd9a8dc756724104a59c65fb683a771926291",
+      "imports": [
+        "PatternE3FixedWidthCompiler"
+      ]
+    },
+    {
+      "module": "PatternEdgeBankIncompatibility",
+      "path": "PatternEdgeBankIncompatibility.lean",
+      "gitBlob": "04d032d16ea22c3a2e8b1f80161683160ef4bddc",
+      "sha256": "3eb1479709adc7401f12a258d657c4405eae15582a79aa556400cb1adc437c03",
+      "imports": [
+        "PatternE3AllShortPureCertificates"
+      ]
+    },
+    {
+      "module": "PatternExcessFourClosure",
+      "path": "PatternExcessFourClosure.lean",
+      "gitBlob": "2e4dde37c75341b8c10108e1c85494484e8f9eb6",
+      "sha256": "e670129fb5ceab86e4ebd28f70ec435acaa01b9dac557e3ecda97ad7558000f3",
+      "imports": [
+        "PatternOriginalSmallExcessDichotomy"
+      ]
+    },
+    {
+      "module": "PatternHomogeneousLowerProjection",
+      "path": "PatternHomogeneousLowerProjection.lean",
+      "gitBlob": "8798138e77361845465ebae066a9805c3f015d65",
+      "sha256": "b0293e3c27836b52eb001c0236113ac6f40b06556345c8df0ba750b33b91b1f4",
+      "imports": [
+        "PatternSingleLiteralAllLengths"
+      ]
+    },
+    {
+      "module": "PatternHomogeneousWindows",
+      "path": "PatternHomogeneousWindows.lean",
+      "gitBlob": "e40c616d5a6284cea830e938df41264401718dcb",
+      "sha256": "1a43d1e3e117c77eaf9acc582b3247ad87e3a6371fd5e064b51cde16846bb0be",
+      "imports": [
+        "PatternSingleLiteralAllLengths"
+      ]
+    },
+    {
+      "module": "PatternLiteralProjection",
+      "path": "PatternLiteralProjection.lean",
+      "gitBlob": "8901e90a85bdd94b52dabbd43aaef0fc6cd2e4e2",
+      "sha256": "7e56df3f84f90513fe7123a61ed731c134f209ca71e57945ef6cf56dd59f8663",
+      "imports": [
+        "PatlangInclusionDepth.DeltaOneAllExcess"
+      ]
+    },
+    {
+      "module": "PatternMatchingBankScenario",
+      "path": "PatternMatchingBankScenario.lean",
+      "gitBlob": "db57b8522059a226b7fb0982af3f4274e4529429",
+      "sha256": "b25e4340ea1626cb0395bb846879e881a7ef81a1ee390ce5028eec6021133561",
+      "imports": [
+        "PatternPhysicalEdgeContradiction",
+        "PatternPhysicalLiveGaps"
+      ]
+    },
+    {
+      "module": "PatternOriginalAllExcessThree",
+      "path": "PatternOriginalAllExcessThree.lean",
+      "gitBlob": "5ef91f95bac75cc587d9b05594fdba18a4d6927e",
+      "sha256": "47ff609d43b8fd4b7e713af8033adf9067cf02d9e2ffb3223b2b0eaca33ae678",
+      "imports": [
+        "PatternThreeMasksGenuineMissing",
+        "PatternRawSixCanonical",
+        "PatternE3FullOriginalWithLiteral",
+        "PatternE3OneLiteralTargetAgainstPure",
+        "PatternExcessFourClosure"
+      ]
+    },
+    {
+      "module": "PatternOriginalDeltaTwoReduction",
+      "path": "PatternOriginalDeltaTwoReduction.lean",
+      "gitBlob": "9cc250284e00dd919285d44300c530242bd6fab8",
+      "sha256": "54258454c9c5be44a3c79c94dfd5eff1362681cb71f63476445d92c20de1dda8",
+      "imports": [
+        "PatternTwoGapTightFamilies",
+        "PatternCompressionAudit"
+      ]
+    },
+    {
+      "module": "PatternOriginalOccurrenceCoordinates",
+      "path": "PatternOriginalOccurrenceCoordinates.lean",
+      "gitBlob": "268af40f7051c704bee0473bb49f5a2593ad40a9",
+      "sha256": "9d61ad4123bf282e44e9208c018fde01ac4f9fb25e77da3cf4210549e048ce74",
+      "imports": [
+        "PatternSingleLiteralAllLengths"
+      ]
+    },
+    {
+      "module": "PatternOriginalPrefixDebt",
+      "path": "PatternOriginalPrefixDebt.lean",
+      "gitBlob": "2a1fd21dd6332c0c30b9f9d70db95d62a09b62ef",
+      "sha256": "68b2b52858f5ba049a7fd093db926c12227d28daf12724f8c2308db7c761d432",
+      "imports": [
+        "PatternTrueLayoutDispatch"
+      ]
+    },
+    {
+      "module": "PatternOriginalReadback",
+      "path": "PatternOriginalReadback.lean",
+      "gitBlob": "633c90835b0a191525a8efda285196e6f0390862",
+      "sha256": "bf63a166207642c0a10bf118abd4fe6f7cfb271592e51b112b6793aa37a8b2e1",
+      "imports": [
+        "PatternBankGeometry",
+        "PatternEdgeBankIncompatibility"
+      ]
+    },
+    {
+      "module": "PatternOriginalRepeatedShift",
+      "path": "PatternOriginalRepeatedShift.lean",
+      "gitBlob": "cda8b6dc21f1b7bd603bb02f3716186af8ad64c7",
+      "sha256": "d6eb137fbf4c8ab522fcc256657d088e10d6dd2e10a8d85e20762995f9a70265",
+      "imports": [
+        "PatternOriginalPrefixDebt"
+      ]
+    },
+    {
+      "module": "PatternOriginalSmallExcessDichotomy",
+      "path": "PatternOriginalSmallExcessDichotomy.lean",
+      "gitBlob": "6d7e34e7864bb764be2d2b22015f4cff11d4554b",
+      "sha256": "0cb584a321482e3aecf1c195a7078bbcd784bc5219f81425c9308c2cdca26d12",
+      "imports": [
+        "PatternOriginalDeltaTwoReduction"
+      ]
+    },
+    {
+      "module": "PatternOriginalTwoCellWindows",
+      "path": "PatternOriginalTwoCellWindows.lean",
+      "gitBlob": "e86688740e35d2f716806400a084061ae0e5a85a",
+      "sha256": "11f75b37483483d4b4fdc8bdb3235a4b9267e74a4b981dec2887f9d3822e1911",
+      "imports": [
+        "PatternHomogeneousWindows"
+      ]
+    },
+    {
+      "module": "PatternPhysicalEdgeContradiction",
+      "path": "PatternPhysicalEdgeContradiction.lean",
+      "gitBlob": "fb047d53a0623c7cf8b82529c0f4929769083f56",
+      "sha256": "dfba441e7ad6596dd15e37a38f857fbcb06c64be0f2dea54b03b5b3100cbda9f",
+      "imports": [
+        "PatternOriginalReadback"
+      ]
+    },
+    {
+      "module": "PatternPhysicalLiveGaps",
+      "path": "PatternPhysicalLiveGaps.lean",
+      "gitBlob": "d649b4ef0f3819668ec9fbdb5a20ab6c91559d7e",
+      "sha256": "7c4847ac68f855a33208a627a6edb23f824e407e575d9fc462df671d07dfa1b6",
+      "imports": [
+        "PatternBankGeometry"
+      ]
+    },
+    {
+      "module": "PatternQuotientClassification",
+      "path": "PatternQuotientClassification.lean",
+      "gitBlob": "2b266c8c857e9a8658b42e1ea6d3b064d104ddd0",
+      "sha256": "6063fabe0d755502aa351b800f18b48b4b90ba0b38ac99501fc51579abc9ecd1",
+      "imports": [
+        "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+        "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+        "Mathlib.LinearAlgebra.Dimension.Constructions"
+      ]
+    },
+    {
+      "module": "PatternRawSixCanonical",
+      "path": "PatternRawSixCanonical.lean",
+      "gitBlob": "1f6aae9be111647f9b57cde6b5421e46183a81ed",
+      "sha256": "93793e6598cff787e125ccde140796686c0057730a6d548e19f4f3df59fef5f2",
+      "imports": [
+        "PatternE3PureMatchingOrders",
+        "PatternE3AllShortPureCertificates",
+        "PatternActualMatchBudget"
+      ]
+    },
+    {
+      "module": "PatternSemanticMatcher",
+      "path": "PatternSemanticMatcher.lean",
+      "gitBlob": "79deedf68b1ae18957a1148d9a5a3218a8204585",
+      "sha256": "b303c3922a0ea6ae4245b6510c3c2ffe9bcfb9be757a6075c964103478164908",
+      "imports": [
+        "PatlangInclusionDepth.Defs"
+      ]
+    },
+    {
+      "module": "PatternSingleLiteralAllLengths",
+      "path": "PatternSingleLiteralAllLengths.lean",
+      "gitBlob": "860cb264f0c6e9592bf1664fb83f56f9bf28eaf6",
+      "sha256": "668181d3f1070d015730d42ee55d0ad5ae0bea659726f259bb18a15e7a08f7e2",
+      "imports": [
+        "PatternE3OneLiteralTargetAgainstPure"
+      ]
+    },
+    {
+      "module": "PatternSingleOccurrenceOrder",
+      "path": "PatternSingleOccurrenceOrder.lean",
+      "gitBlob": "3639dda9a24a0a7a96660f25027b871b4fa0c549",
+      "sha256": "d6a72a36c80a512cfa9875014f98c8adea47d404dc42bc6a119c20904a05875a",
+      "imports": [
+        "PatternLiteralProjection"
+      ]
+    },
+    {
+      "module": "PatternStrongExcessThreeReduction",
+      "path": "PatternStrongExcessThreeReduction.lean",
+      "gitBlob": "818e8340acc407a74367e68f489cd46cfe5a78b1",
+      "sha256": "aa71b6c3f9e560d4993713017ca73e01a7c5dbf6978ce39c81823cdac3ce4ded",
+      "imports": [
+        "PatternOriginalSmallExcessDichotomy",
+        "PatternCompressionAudit"
+      ]
+    },
+    {
+      "module": "PatternThreeMasksGenuineMissing",
+      "path": "PatternThreeMasksGenuineMissing.lean",
+      "gitBlob": "7e6408d74df92e8b54359f5c611d14e67ca01a58",
+      "sha256": "601da62ba5b65b85a3e0c3434ef7ae7f60205da1ceba7e5eed0e2ae29a26591c",
+      "imports": [
+        "PatternMatchingBankScenario",
+        "PatternHomogeneousLowerProjection"
+      ]
+    },
+    {
+      "module": "PatternTrueLayoutDispatch",
+      "path": "PatternTrueLayoutDispatch.lean",
+      "gitBlob": "bdfcd41bfd96f1c4fad780b7b224e26f714939e0",
+      "sha256": "033d9c26410fd48cdb441bfe208d258f83193009d6a3da79cc659a62c0955416",
+      "imports": [
+        "PatternActualMatchBudget"
+      ]
+    },
+    {
+      "module": "PatternTwoExtraAllocations",
+      "path": "PatternTwoExtraAllocations.lean",
+      "gitBlob": "82c9458915d5a79f3f5ae7dcb704ec59b48361ed",
+      "sha256": "aa9d6360ac5ef44b8454265faaf7c0e06cbb9e1de5bde39b4e0d05915fb991d5",
+      "imports": [
+        "Mathlib.Tactic"
+      ]
+    },
+    {
+      "module": "PatternTwoGapTightFamilies",
+      "path": "PatternTwoGapTightFamilies.lean",
+      "gitBlob": "a3d92d82568032d8911ab84d40546ed206e4e717",
+      "sha256": "049d67e31033111c16a6da4b0ac8dd477e94f137054073cace1c80d4022010b8",
+      "imports": [
+        "PatlangInclusionDepth.DeltaOneAllExcess"
+      ]
+    },
+    {
+      "module": "PatternWordAffine",
+      "path": "PatternWordAffine.lean",
+      "gitBlob": "fa78e77f92e1019806dbaf2feceda25c7be15e45",
+      "sha256": "c457911b25a74f3bcead5b86b70e0eff00801e9621804700b670c1bc73ea19d4",
+      "imports": [
+        "PatlangInclusionDepth.DeltaOneAllExcess",
+        "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+        "Mathlib.FieldTheory.Finiteness",
+        "Mathlib.Data.ZMod.Basic"
+      ]
+    }
+  ],
+  "externalImports": [
+    "Mathlib.Data.Finset.Basic",
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.Fintype.Basic",
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.List.Dedup",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.FieldTheory.Finiteness",
+    "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Basic",
+    "Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.Tactic"
+  ]
+}

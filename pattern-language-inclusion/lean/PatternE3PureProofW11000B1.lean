@@ -1,0 +1,46 @@
+import PatternE3WidthCertificate
+import PatternE3PureOrbitNormalization
+namespace E3PureBasis
+open PatlangInclusionDepth E3PureRuns E3PureOrbit
+set_option maxRecDepth 60000
+set_option maxHeartbeats 80000000
+theorem basis_11000_15:E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 15)):=
+ E3FixedWidthCompiler.certified _ (by decide) 15256 [12678,9478,9750,7769,13732,1266,11927,9095,6251,9658,5922,1142,9520,13754] [6568,10583,2804,14723,14896,2449,9458,724,287,15145,8407,6968,8704,7758] (by decide)
+theorem basis_11000_16:E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 16)):=
+ E3FixedWidthCompiler.certified _ (by decide) 10824 [13630,13245,25536,29151,29702,13137,10922,27124,27106,17998,13758,22087,5463,20366,21415] [28422,14879,3868,13665,13443,9980,6306,1025,10440,2956,23191,5739,20583,29752,4039] (by decide)
+theorem basis_11000_17:E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 17)):=
+ E3FixedWidthCompiler.certified _ (by decide) 45836 [4959,39218,21663,27459,38684,37090,25952,8873,61852,41967,36887,36695,43380,43909,38064,38486] [42637,38121,159,42568,49915,56368,26493,56196,54732,13503,29007,44012,20653,45988,11456,9287] (by decide)
+theorem basis_11000_19:E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 19)):=
+ E3FixedWidthCompiler.certified _ (by decide) 10846 [4551,6859,4334,1486,6245,7993,10350,2630,14999,15143,497,14418,13034,9564] [14006,12002,6915,8867,15321,10596,6785,11465,15732,4861,14145,5674,9053,6650] (by decide)
+theorem basis_11000_20:E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 20)):=
+ E3FixedWidthCompiler.certified _ (by decide) 18081 [27625,31201,19473,27160,17180,26710,1522,30170,29404,2689,3861,26566,21840,5939,21820] [12136,859,22924,4106,20751,14706,8436,16341,22589,27137,26987,15789,31240,15364,28596] (by decide)
+theorem basis_11000_22:E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 22)):=
+ E3FixedWidthCompiler.certified _ (by decide) 2884 [8666,9644,19576,10810,11287,2636,13474,18706,20942,32344,14894,31270,12422,3069,10850] [21022,23112,24197,2563,24098,19940,5161,27611,2595,18501,801,28793,1199,778,1539] (by decide)
+theorem basis_11000_23:E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 23)):=
+ E3FixedWidthCompiler.certified _ (by decide) 28425 [64619,40634,50155,21886,29751,48286,61711,38740,54867,47181,20619,12194,5503,60140,27250,11611] [17767,1029,19360,25278,62628,6048,53662,26899,24109,62544,3947,56473,47339,43122,21871,53420] (by decide)
+theorem basis_11000_25:E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 25)):=
+ E3FixedWidthCompiler.certified _ (by decide) 14447 [29838,53575,26569,22558,9709,12133,60534,39977,59271,31952,8551,20749,22123,9586,38322,60460] [1977,42085,2310,23274,49730,49213,48269,4706,58065,50175,59645,35655,14204,45971,2768,18944] (by decide)
+theorem basis_11000_26:E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 26)):=
+ E3FixedWidthCompiler.certified _ (by decide) 8370 [54933,29155,46607,4095,67389,23053,107859,77195,76523,5517,8463,111794,14698,39710,118158,89314,55934] [130178,80793,81888,47253,111452,73279,18826,102501,82673,23983,18795,127284,29155,38260,79172,74706,70490] (by decide)
+theorem basis_11000_29:E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 29)):=
+ E3FixedWidthCompiler.certified _ (by decide) 128 [16255,3733,3626,13143,2383,6002,10411,14861,4979,7491,14092,1876,5699,7364] [2958,2285,14679,14760,11521,12763,6508,8000,1908,6048,2734,724,2113,2436] (by decide)
+theorem basis_11000_31:E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 31)):=
+ E3FixedWidthCompiler.certified _ (by decide) 10636 [3412,5435,7268,13016,6325,7261,14009,13006,9051,4752,5030,2189,15542,9124] [7580,7373,3936,12524,4901,15985,8065,11528,14585,9243,15396,2694,5544,11621] (by decide)
+theorem basis_11000_32:E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 32)):=
+ E3FixedWidthCompiler.certified _ (by decide) 26517 [905,31994,26477,4193,12947,20448,22586,23179,5460,28192,1845,29389,6377,2019,5276] [24375,17167,18629,17662,32680,27440,6974,19292,21916,51,22526,8106,10762,2014,9138] (by decide)
+theorem dispatch_11000_1 (g:Nat)(h:g∈([15,16,17,19,20,22,23,25,26,29,31,32]:List Nat)):E3AllLengths.bound (saturated 2 [1,1,0,0,0] (digits 4 g)):=by
+ simp only [List.mem_cons,List.not_mem_nil,or_false] at h
+ rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+ · exact basis_11000_15
+ · exact basis_11000_16
+ · exact basis_11000_17
+ · exact basis_11000_19
+ · exact basis_11000_20
+ · exact basis_11000_22
+ · exact basis_11000_23
+ · exact basis_11000_25
+ · exact basis_11000_26
+ · exact basis_11000_29
+ · exact basis_11000_31
+ · exact basis_11000_32
+end E3PureBasis

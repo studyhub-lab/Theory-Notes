@@ -1,0 +1,28 @@
+{
+  "module": "SpecGFAudit.RelativeScalePolynomial",
+  "source_git_blob": "1c45ddfe6dce2a0c9b428d84b14651813eaada33",
+  "source_sha256": "e1c23129aed06409d8f1c47f6a33cd072f183d06e7da0ac1aa4ce1ecf0281a9b",
+  "source_bytes": 1366,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 3.123
+  },
+  "olean_sha256": "380375ae92e722509fd70ec9020a0b59763a19d17b7b151b47741305b2de9f0c",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 3.526
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 5.446
+  },
+  "imported_theorems": 8,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

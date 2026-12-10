@@ -1,0 +1,134 @@
+[
+  {
+    "name": "AttentionCycle.any_prescribed_step",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "AttentionCycle.converges",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "AttentionCycle.genuine_neighborhood",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "AttentionCycle.genuine_neighborhood._simp_1_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "AttentionCycle.unit.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.AttentionCycle.Attractor.0.AttentionCycle.real_pre_error",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.AttentionCycle.Attractor.0.AttentionCycle.real_pre_error._simp_1_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.AttentionCycle.Attractor.0.AttentionCycle.real_tail_error",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.AttentionCycle.Attractor.0.AttentionCycle.real_tail_error._simp_1_1",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.AttentionCycle.Attractor.0.AttentionCycle.real_tail_error._simp_1_2",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.AttentionCycle.Attractor.0.AttentionCycle.real_tail_error._simp_1_3",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.AttentionCycle.Attractor.0.AttentionCycle.real_tail_error._simp_1_4",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.AttentionCycle.Attractor.0.AttentionCycle.real_tail_error._simp_1_5",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.AttentionCycle.Attractor.0.AttentionCycle.real_tail_error._simp_1_6",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.AttentionCycle.Attractor.0.AttentionCycle.real_tail_error._simp_1_7",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.AttentionCycle.Attractor.0.AttentionCycle.state_error",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  }
+]

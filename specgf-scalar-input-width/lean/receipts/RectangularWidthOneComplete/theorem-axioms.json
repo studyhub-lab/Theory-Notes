@@ -1,0 +1,99 @@
+[
+  {
+    "name": "SpecGFAudit.RectangularOriginal.hidden_width_one_integral_iff_constant",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularWidthOneComplete.0.SpecGFAudit.RectangularOriginal.acurve.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularWidthOneComplete.0.SpecGFAudit.RectangularOriginal.axis.eq_1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularWidthOneComplete.0.SpecGFAudit.RectangularOriginal.axis_gradient",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularWidthOneComplete.0.SpecGFAudit.RectangularOriginal.base_eval",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularWidthOneComplete.0.SpecGFAudit.RectangularOriginal.curve_derivative",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularWidthOneComplete.0.SpecGFAudit.RectangularOriginal.curve_derivative._simp_1_1",
+    "axioms": [
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularWidthOneComplete.0.SpecGFAudit.RectangularOriginal.ev_zero_aux",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularWidthOneComplete.0.SpecGFAudit.RectangularOriginal.eval_curve",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularWidthOneComplete.0.SpecGFAudit.RectangularOriginal.scalar_on_axis",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  },
+  {
+    "name": "_private.SpecGFAudit.RectangularWidthOneComplete.0.SpecGFAudit.RectangularOriginal.scalar_on_axis._simp_1_2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "other": []
+  }
+]

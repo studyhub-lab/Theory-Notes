@@ -1,0 +1,28 @@
+{
+  "module": "SpecGFAudit.ClippedScalarUniversality",
+  "source_git_blob": "599382c38ee2e3a0ebb0744a74c2a448ed3a7997",
+  "source_sha256": "4fb4a970c0dac85e49b2decb0749ffbefff9d8c5d18505e8443a6e904b6deefd",
+  "source_bytes": 6586,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 6.866
+  },
+  "olean_sha256": "3614af44b92eb2993f16eb150fbdfacdddf63d48f83906129c48a9c08f95b8ae",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 90.493
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 19.17
+  },
+  "imported_theorems": 23,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

@@ -1,0 +1,28 @@
+{
+  "module": "SpecGFAudit.CompactFiniteShears",
+  "source_git_blob": "a4b7735ed55cb241b1775def27a8eb3e39a3e61a",
+  "source_sha256": "28452206f3ff5fe5e3cf3dc89db6f67aec7029fc4da6b8621381bcb23190bf3d",
+  "source_bytes": 5077,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 3.677
+  },
+  "olean_sha256": "a36552ee99a4f5a7970c00737f6de83e9b72332d626f9129d4d292ecc31cb9ff",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 3.081
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 9.14
+  },
+  "imported_theorems": 16,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

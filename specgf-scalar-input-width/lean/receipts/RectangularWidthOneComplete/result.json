@@ -1,0 +1,28 @@
+{
+  "module": "SpecGFAudit.RectangularWidthOneComplete",
+  "source_git_blob": "c5c1eb3acadce5d1c270c890ef48bff6b25d578c",
+  "source_sha256": "58b46aefb704206ef21dd8e48c8bc79f68dfe088c5c8cf3f1f857dcb837a2976",
+  "source_bytes": 4753,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 3.722
+  },
+  "olean_sha256": "fdcb5c958974daaaff48686679627f37c7d8c63111d2ef60eb4a3883133d8c3a",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 5.738
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 9.085
+  },
+  "imported_theorems": 11,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

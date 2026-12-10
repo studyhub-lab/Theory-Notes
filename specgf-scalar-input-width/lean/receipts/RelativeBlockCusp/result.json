@@ -1,0 +1,28 @@
+{
+  "module": "SpecGFAudit.RelativeBlockCusp",
+  "source_git_blob": "8e2321e99f87726f1cd352a22ca42ba7513caa32",
+  "source_sha256": "e06649a16f2791f40c5d3ae7852573ae637e6796405940df4c8e4f0d9ad54d40",
+  "source_bytes": 3182,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 6.598
+  },
+  "olean_sha256": "9e87b2f8b146c05f178ee673af16907345c57f164cadc056621c0ca43f7c4648",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 90.769
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 12.695
+  },
+  "imported_theorems": 11,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}

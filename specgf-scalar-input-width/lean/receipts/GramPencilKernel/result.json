@@ -1,0 +1,28 @@
+{
+  "module": "SpecGFAudit.GramPencilKernel",
+  "source_git_blob": "0f0e018ed39a041d41266c0745cbd44cde406f85",
+  "source_sha256": "fd28af798eeb3cc3ef23ff8096908e95b4d91e061fcfbdd8b928939ec11416a9",
+  "source_bytes": 5271,
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "leanOptions": [
+    "-DautoImplicit=false"
+  ],
+  "elaboration": {
+    "exit": 0,
+    "seconds": 4.303
+  },
+  "olean_sha256": "c3d35afe9e072ee6d03ef32265bef212d958b33dc034223a33fcbb8b8b61c91b",
+  "recheck_from_imports": {
+    "exit": 0,
+    "seconds": 4.767
+  },
+  "kernel_mode": "single target; direct official LeanChecker.replayFromImports (same core function as CLI default, without including all prefix-matching child targets concurrently)",
+  "axiom_run": {
+    "exit": 0,
+    "seconds": 12.418
+  },
+  "imported_theorems": 20,
+  "sorryAx": [],
+  "additional_axioms": {},
+  "audit_scope": "imported .thmInfo constants owned by exact module, including generated/private if present; counts need not equal text theorem lines"
+}
