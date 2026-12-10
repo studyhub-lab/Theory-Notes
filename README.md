@@ -1,51 +1,65 @@
-# Theory Notes
+<div align="center">
+  <h1>Theory Notes</h1>
+  <p><strong>Proofs, counterexamples, and formal verification</strong></p>
+  <p>
+    <a href="#verification"><img src="https://img.shields.io/badge/Proofs-Lean_4.28.0-5B46AE" alt="Lean 4.28.0"></a>
+    <a href="#verification"><img src="https://img.shields.io/badge/Library-mathlib-4353A4" alt="mathlib"></a>
+    <a href="#verification"><img src="https://img.shields.io/badge/Checks-Python-3776AB?logo=python&amp;logoColor=white" alt="Python"></a>
+    <a href="#citation"><img src="https://img.shields.io/badge/Archive-Zenodo-1682D4" alt="Zenodo"></a>
+  </p>
+  <p>
+    <a href="#overview">Overview</a> · <a href="#research-directions">Research directions</a> · <a href="#quick-start">Quick start</a> · <a href="#verification">Verification</a> · <a href="#citation">Citation</a> · <a href="README.zh-CN.md">中文索引</a>
+  </p>
+</div>
 
-Selected mathematical results with inspectable proofs and reproducible verification.
+## Overview
 
-## Read and cite
+Selected research notes by **Chengjin Li and Yifan Zeng**. Each note states the result, its assumptions, and what it does not resolve. The public collection includes preprints and the Lean sources needed to inspect the stated formal results.
 
-| Resource | DOI |
-| --- | --- |
-| **Preprint (PDF):** *Symmetric Power-Mean Matrix Moduli: Lean-Verified Results for Real Matrices*, Chengjin Li and Yifan Zeng | [10.5281/zenodo.25021436](https://doi.org/10.5281/zenodo.25021436) |
-| **Lean 4 proof archive:** source snapshot and verification excerpt | [10.5281/zenodo.25020585](https://doi.org/10.5281/zenodo.25020585) |
+## Research directions
 
-## Additional notes
+<table>
+  <thead>
+    <tr><th>Field</th><th>Research note</th><th>Result and scope</th><th>PDF · Lean · DOI</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Matrix analysis</strong></td>
+      <td><a href="symmetric-modulus-norms/">Symmetric power-mean matrix moduli</a></td>
+      <td>In the real-matrix setting, every exponent except <i>p</i> = 2 has an operator-norm counterexample. The quadratic positive result is prior work; its Lean formulation states compatibility assumptions explicitly.</td>
+      <td><a href="https://zenodo.org/records/25021436/files/Symmetric-Power-Mean-Matrix-Moduli-Review-v6.pdf?download=1">PDF</a> · <a href="symmetric-modulus-norms/lean/">Lean</a><br><a href="https://doi.org/10.5281/zenodo.25021436">Zenodo preprint</a><br><a href="https://doi.org/10.5281/zenodo.25020585">Zenodo Lean archive</a></td>
+    </tr>
+    <tr>
+      <td><strong>Transformer theory / dynamical systems</strong></td>
+      <td><a href="causal-attention-period-two/">An attracting period-two orbit in causal attention</a></td>
+      <td>One explicit three-token layer has an attracting two-cycle. The basin allows all three tokens to move; no general Transformer convergence claim is made.</td>
+      <td><a href="causal-attention-period-two/Causal-Attention-Period-Two.pdf">PDF</a> · <a href="causal-attention-period-two/lean/">Lean</a><br><a href="https://doi.org/10.5281/zenodo.25036038">Zenodo preprint + Lean</a></td>
+    </tr>
+    <tr>
+      <td><strong>Formal languages / theoretical computer science</strong></td>
+      <td><a href="pattern-language-inclusion/">Strict descent for nonerasing pattern languages</a></td>
+      <td>Proves the strict-descent part of Luo’s conjecture for upper excess at most 3, with no bound on pattern length. The unrestricted conjecture remains open.</td>
+      <td><a href="pattern-language-inclusion/Pattern-Languages-Upper-Excess-Three.pdf">PDF</a> · <a href="pattern-language-inclusion/lean/">Lean</a><br><a href="https://doi.org/10.5281/zenodo.25036057">Zenodo preprint + Lean</a></td>
+    </tr>
+    <tr>
+      <td><strong>Machine learning theory / optimization</strong></td>
+      <td><a href="specgf-scalar-input-width/">Sharp width threshold for scalar-input SpecGF</a></td>
+      <td>In the positively regularized continuous flow, a nonconstant polynomial first integral exists exactly when the latent width exceeds the output dimension. This does not address discrete Muon.</td>
+      <td><a href="specgf-scalar-input-width/SpecGF-Scalar-Input-Sharp-Width.pdf">PDF</a> · <a href="specgf-scalar-input-width/lean/">Lean</a><br><a href="https://doi.org/10.5281/zenodo.25036065">Zenodo preprint + Lean</a></td>
+    </tr>
+  </tbody>
+</table>
 
-Each Zenodo v1 record contains both the standalone preprint and its Lean source archive.
+## Quick start
 
-| Field | Note and Lean source | Preprint | Zenodo DOI |
-| --- | --- | --- | --- |
-| Dynamical systems / transformer theory | [An Attracting Period-Two Orbit in Three-Token Causal Softmax Attention](causal-attention-period-two/) | [PDF](causal-attention-period-two/Causal-Attention-Period-Two.pdf) | [10.5281/zenodo.25036038](https://doi.org/10.5281/zenodo.25036038) |
-| Formal languages / theoretical computer science | [Strict Descent for Nonerasing Pattern Languages at Upper Excess Three](pattern-language-inclusion/) | [PDF](pattern-language-inclusion/Pattern-Languages-Upper-Excess-Three.pdf) | [10.5281/zenodo.25036057](https://doi.org/10.5281/zenodo.25036057) |
-| Optimization / machine learning theory | [A Sharp Width Threshold for Polynomial First Integrals of Scalar-Input Spectral Gradient Flow](specgf-scalar-input-width/) | [PDF](specgf-scalar-input-width/SpecGF-Scalar-Input-Sharp-Width.pdf) | [10.5281/zenodo.25036065](https://doi.org/10.5281/zenodo.25036065) |
+1. **Read** the PDF for the statement and proof.
+2. **Inspect** the Lean source and its README for the exact declarations, pinned dependencies, and replay commands.
+3. **Archive or cite** a specific version using its Zenodo DOI.
 
-## Symmetric power-mean matrix moduli
+## Verification
 
-This note records the real-matrix core of the symmetric-modulus result. For the power-mean symmetric modulus
+The packages use Lean 4.28.0 and pinned mathlib dependencies. Archived build, kernel replay, and axiom reports are identified per project. Those logs document the stated source snapshots; they are not fresh rebuilds of the public exports. Numerical checks and results outside the formalized scope are identified separately.
 
-```text
-M_p(X) = ((|X|^p + |Xᵀ|^p) / 2)^(1/p),   |X| = (XᵀX)^(1/2).
-```
+## Citation
 
-* **For every real exponent `p ≥ 1` with `p ≠ 2`:** the Lean development constructs real 2×2 counterexamples to the triangle inequality for the induced operator-norm functional, and formalizes their zero-padding lift to every dimension at least two.
-* **For `p = 2`:** the Lean development verifies a block-embedding argument establishing the norm axioms for the pullback from a compatible larger-dimensional real norm. The formal theorem states its square-root, norm, orthogonal-invariance, and Gram-invariance hypotheses explicitly.
-
-The quadratic positive case is prior work; it is stated in [Bourin and Zhang, Corollary 6.5](https://arxiv.org/html/2610.30538v1#S6), and the question is [Conjecture 8.7](https://arxiv.org/html/2610.30538v1#S8). Earlier [work by Teng Zhang](https://arxiv.org/html/2602.01463v3#S9) also gives a trace-norm obstruction for `p > 2`. The fixed operator-norm witness is distinct from that trace obstruction. This repository makes no claim of priority for every individual case.
-
-The Lean scope here is real matrices, not a full complex or two-parameter Schatten classification.
-
-## Verify
-
-The package pins Lean and mathlib to 4.28.0. With [Elan](https://github.com/leanprover/elan) installed:
-
-```sh
-cd symmetric-modulus-norms/lean
-lake exe cache get
-lake build
-lake env lean Audit.lean
-shasum -a 256 -c verification/source-sha256.txt
-```
-
-[Audit.lean](symmetric-modulus-norms/lean/Audit.lean) lists the three core declarations. The four proof modules are unchanged from the verified source package; the two entry files in this export narrow the imports and audit. The [archived excerpt](symmetric-modulus-norms/lean/verification/archived-core-excerpt.txt) records the full source package's successful build and the three declarations' axiom reports. It is not a fresh run of this extracted repository.
-
-Cite the preprint for the mathematical exposition and the Lean archive for the formal artifact. For a specific formal result, also give the Lean declaration and the [archived source commit](https://github.com/studyhub-lab/Theory-Notes/tree/9c1ca8f40f860b61a940a9f1407896d33e964fad).
+Cite the preprint DOI for the mathematical result. For formal verification, cite the archive DOI or the combined record, and include the Lean declaration and source revision. The matrix note has separate paper and Lean DOIs; the other records each contain both the PDF and the Lean ZIP.
