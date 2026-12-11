@@ -10,4 +10,6 @@ The repository includes the scoped proof sources, pinned dependencies, replay in
 
 Version of record: v1, DOI `10.5281/zenodo.25036057`. Zenodo ZIP SHA-256: `92b3175e3ff8a6d54b7352438d9f4fc608668603cdb05f61728e2e9b2ca15262`.
 
+**Related research update (11 December 2026):** [Gap-two descent with up to twenty double variables](length-gap-two-descent.md). This is a separate analytic result; it is not part of the archived Lean package or DOI above.
+
 All rights reserved; any pre-existing third-party licenses remain unaffected.

@@ -18,9 +18,11 @@ Selected research notes by **Chengjin Li and Yifan Zeng**. Each note states the 
 
 ## Research directions
 
+**11 December 2026 update.** Three analytic research notes are now listed alongside the existing Lean and Zenodo archives. The existing DOIs do not cover the new statements.
+
 <table>
   <thead>
-    <tr><th>Field</th><th>Research note</th><th>Result and scope</th><th>PDF · Lean · DOI</th></tr>
+    <tr><th>Field</th><th>Research note</th><th>Result and scope</th><th>Materials and verification</th></tr>
   </thead>
   <tbody>
     <tr>
@@ -32,14 +34,20 @@ Selected research notes by **Chengjin Li and Yifan Zeng**. Each note states the 
     <tr>
       <td><strong>Transformer theory / dynamical systems</strong></td>
       <td><a href="causal-attention-period-two/">An attracting period-two orbit in causal attention</a></td>
-      <td>One explicit three-token layer has an attracting two-cycle. The basin allows all three tokens to move; no general Transformer convergence claim is made.</td>
+      <td>One explicit three-token layer has an attracting two-cycle. The basin allows all three tokens to move; no general Transformer convergence claim is made.<br><strong>New:</strong> <a href="causal-attention-period-two/matched-causal-convergence.md">Point convergence with tied biases</a> for the specified planar and common rank-one matched models.</td>
       <td><a href="causal-attention-period-two/Causal-Attention-Period-Two.pdf">PDF</a> · <a href="causal-attention-period-two/lean/">Lean</a><br><a href="https://doi.org/10.5281/zenodo.25036038">Zenodo preprint + Lean</a></td>
     </tr>
     <tr>
       <td><strong>Formal languages / theoretical computer science</strong></td>
       <td><a href="pattern-language-inclusion/">Strict descent for nonerasing pattern languages</a></td>
-      <td>Proves the strict-descent part of Luo’s conjecture for upper excess at most 3, with no bound on pattern length. The unrestricted conjecture remains open.</td>
+      <td>Proves the strict-descent part of Luo’s conjecture for upper excess at most 3, with no bound on pattern length. The unrestricted conjecture remains open.<br><strong>New:</strong> <a href="pattern-language-inclusion/length-gap-two-descent.md">Gap-two descent with up to twenty double variables</a>.</td>
       <td><a href="pattern-language-inclusion/Pattern-Languages-Upper-Excess-Three.pdf">PDF</a> · <a href="pattern-language-inclusion/lean/">Lean</a><br><a href="https://doi.org/10.5281/zenodo.25036057">Zenodo preprint + Lean</a></td>
+    </tr>
+    <tr>
+      <td><strong>Numerical linear algebra</strong></td>
+      <td><a href="nystrom-kernel-column-selection/">Nyström column selection from kernel products</a></td>
+      <td>With a relative gap and a near-block leading projector, selects exactly <i>k</i> original columns with a guarantee on the original-matrix loss.</td>
+      <td>Analytic note; no Lean archive or DOI</td>
     </tr>
     <tr>
       <td><strong>Machine learning theory / optimization</strong></td>
@@ -61,6 +69,8 @@ Selected research notes by **Chengjin Li and Yifan Zeng**. Each note states the 
 The packages use Lean 4.28.0 and pinned mathlib dependencies. Archived build, kernel replay, and axiom reports are identified per project. Those logs document the stated source snapshots; they are not fresh rebuilds of the public exports. Numerical checks and results outside the formalized scope are identified separately.
 
 ## Citation
+
+For the new analytic notes, cite the note at a pinned Git commit. They have no separate DOI and are not included under the archived DOIs below.
 
 To cite a mathematical result, copy the BibTeX entry for its preprint. Each DOI identifies a specific version. [Download all entries as a BibTeX file](CITATIONS.bib).
 

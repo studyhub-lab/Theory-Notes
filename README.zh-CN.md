@@ -18,9 +18,11 @@
 
 ## 研究方向
 
+**2026-12-11 更新：** 新增三项解析研究札记，和下列已有 Lean／Zenodo 档案分开标注；原 DOI 不涵盖这些新结果。
+
 <table>
   <thead>
-    <tr><th>研究领域</th><th>研究札记</th><th>已证结果与边界</th><th>PDF · Lean · DOI</th></tr>
+    <tr><th>研究领域</th><th>研究札记</th><th>已证结果与边界</th><th>材料与验证状态</th></tr>
   </thead>
   <tbody>
     <tr>
@@ -32,14 +34,20 @@
     <tr>
       <td><strong>Transformer 理论 / 动力系统</strong></td>
       <td><a href="causal-attention-period-two/">因果注意力中的吸引二周期</a></td>
-      <td>构造了一个三 token 因果注意力层，其吸引域允许同时扰动三个 token。这不是一般 Transformer 的收敛结论。</td>
+      <td>构造了一个三 token 因果注意力层，其吸引域允许同时扰动三个 token。这不是一般 Transformer 的收敛结论。<br><strong>新进展：</strong><a href="causal-attention-period-two/matched-causal-convergence.md">匹配因果层的收敛条件</a>，覆盖特定二维及共同秩一情形。</td>
       <td><a href="causal-attention-period-two/Causal-Attention-Period-Two.pdf">PDF</a> · <a href="causal-attention-period-two/lean/">Lean</a><br><a href="https://doi.org/10.5281/zenodo.25036038">Zenodo 预印本与源码</a></td>
     </tr>
     <tr>
       <td><strong>形式语言 / 理论计算机</strong></td>
       <td><a href="pattern-language-inclusion/">非擦除模式语言的严格下降</a></td>
-      <td>证明了 Luo 猜想中的严格下降结论在上侧模式超额不超过 3 时成立，不限制模式长度。一般情形仍未解决。</td>
+      <td>证明了 Luo 猜想中的严格下降结论在上侧模式超额不超过 3 时成立，不限制模式长度。一般情形仍未解决。<br><strong>新进展：</strong><a href="pattern-language-inclusion/length-gap-two-descent.md">长度差为 2、至多 20 个双出现变量的严格下降</a>。</td>
       <td><a href="pattern-language-inclusion/Pattern-Languages-Upper-Excess-Three.pdf">PDF</a> · <a href="pattern-language-inclusion/lean/">Lean</a><br><a href="https://doi.org/10.5281/zenodo.25036057">Zenodo 预印本与源码</a></td>
+    </tr>
+    <tr>
+      <td><strong>数值线性代数</strong></td>
+      <td><a href="nystrom-kernel-column-selection/">仅用核矩阵乘向量的 Nyström 选列</a></td>
+      <td>在相对谱间隔和主投影近分块的假设下，恰好选出 <i>k</i> 个原始列，并保证原矩阵上的残差。</td>
+      <td>解析札记；无 Lean 档案或 DOI</td>
     </tr>
     <tr>
       <td><strong>机器学习理论 / 优化</strong></td>
@@ -61,6 +69,8 @@
 证明包使用 Lean 4.28.0，mathlib 依赖版本已锁定。各目录分别标注已归档的编译、内核重放与公理审计记录。这些记录对应注明的源码快照，不代表对公开导出包做过新的完整编译。数值检查与未形式化的结论另行注明。
 
 ## 引用
+
+新增解析札记暂未分配 DOI，请引用对应札记的固定 Git 提交链接，不要沿用下列旧档案 DOI。
 
 引用数学结论时，只需复制对应预印本的 BibTeX（使用该版本的 DOI）。需要导入文献管理器时，可[下载完整 BibTeX 文件](CITATIONS.bib)。
 

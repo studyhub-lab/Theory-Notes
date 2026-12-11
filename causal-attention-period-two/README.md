@@ -10,4 +10,6 @@ The repository includes the scoped proof sources, pinned dependencies, replay in
 
 Version of record: v1, DOI `10.5281/zenodo.25036038`. Zenodo ZIP SHA-256: `dfc94efa96e2910567f73b3e7d946d79df710d65092ff3af60d9c99b59f59a73`.
 
+**Related research update (11 December 2026):** [Point convergence for a matched tied-bias layer](matched-causal-convergence.md). This is a separate analytic result; it is not part of the archived Lean package or DOI above.
+
 All rights reserved; any pre-existing third-party licenses remain unaffected.
