@@ -12,4 +12,6 @@ Version of record: v1, DOI `10.5281/zenodo.25036038`. Zenodo ZIP SHA-256: `dfc94
 
 **Related research update (11 December 2026):** [Point convergence for a matched tied-bias layer](matched-causal-convergence.md). This is a separate analytic result; it is not part of the archived Lean package or DOI above.
 
+**Related research update (12 December 2026):** [Score mismatch and onset of a two-cycle](score-mismatch-bifurcation.md). This analytic local result concerns a different two-token layer and is not part of the archived Lean package or DOI.
+
 All rights reserved; any pre-existing third-party licenses remain unaffected.

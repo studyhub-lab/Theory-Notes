@@ -18,7 +18,7 @@
 
 ## 研究方向
 
-**2026-12-11 更新：** 新增三项解析研究札记，和下列已有 Lean／Zenodo 档案分开标注；原 DOI 不涵盖这些新结果。
+**2026-12-12 更新：** 模式语言的长度差 2 结论扩到 28 个双出现变量，三字母情形扩到 73；注意力新增二周期出现的局部临界点证明。这些解析结果不属于已有 Lean／Zenodo 档案。
 
 <table>
   <thead>
@@ -34,13 +34,13 @@
     <tr>
       <td><strong>Transformer 理论 / 动力系统</strong></td>
       <td><a href="causal-attention-period-two/">因果注意力中的吸引二周期</a></td>
-      <td>构造了一个三 token 因果注意力层，其吸引域允许同时扰动三个 token。这不是一般 Transformer 的收敛结论。<br><strong>新进展：</strong><a href="causal-attention-period-two/matched-causal-convergence.md">匹配因果层的收敛条件</a>，覆盖特定二维及共同秩一情形。</td>
+      <td>构造了一个三 token 因果注意力层，其吸引域允许同时扰动三个 token。这不是一般 Transformer 的收敛结论。<br><strong>新进展：</strong><a href="causal-attention-period-two/matched-causal-convergence.md">匹配因果层的收敛条件</a>，覆盖特定二维及共同秩一情形；<a href="causal-attention-period-two/score-mismatch-bifurcation.md">另一两 token 模型中二周期出现的临界点</a>。</td>
       <td><a href="causal-attention-period-two/Causal-Attention-Period-Two.pdf">PDF</a> · <a href="causal-attention-period-two/lean/">Lean</a><br><a href="https://doi.org/10.5281/zenodo.25036038">Zenodo 预印本与源码</a></td>
     </tr>
     <tr>
       <td><strong>形式语言 / 理论计算机</strong></td>
       <td><a href="pattern-language-inclusion/">非擦除模式语言的严格下降</a></td>
-      <td>证明了 Luo 猜想中的严格下降结论在上侧模式超额不超过 3 时成立，不限制模式长度。一般情形仍未解决。<br><strong>新进展：</strong><a href="pattern-language-inclusion/length-gap-two-descent.md">长度差为 2、至多 20 个双出现变量的严格下降</a>。</td>
+      <td>证明了 Luo 猜想中的严格下降结论在上侧模式超额不超过 3 时成立，不限制模式长度。一般情形仍未解决。<br><strong>新进展：</strong><a href="pattern-language-inclusion/length-gap-two-descent.md">长度差为 2，覆盖 28 个双出现变量（三字母时 73）</a>。</td>
       <td><a href="pattern-language-inclusion/Pattern-Languages-Upper-Excess-Three.pdf">PDF</a> · <a href="pattern-language-inclusion/lean/">Lean</a><br><a href="https://doi.org/10.5281/zenodo.25036057">Zenodo 预印本与源码</a></td>
     </tr>
     <tr>

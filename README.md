@@ -18,7 +18,7 @@ Selected research notes by **Chengjin Li and Yifan Zeng**. Each note states the 
 
 ## Research directions
 
-**11 December 2026 update.** Three analytic research notes are now listed alongside the existing Lean and Zenodo archives. The existing DOIs do not cover the new statements.
+**12 December 2026 update.** The gap-two descent note extends to 28 double variables without a fixed-letter count condition, and to 73 over a three-symbol alphabet. A new attention note describes a local transition to period two. The existing Lean and Zenodo archives do not cover these updates.
 
 <table>
   <thead>
@@ -34,13 +34,13 @@ Selected research notes by **Chengjin Li and Yifan Zeng**. Each note states the 
     <tr>
       <td><strong>Transformer theory / dynamical systems</strong></td>
       <td><a href="causal-attention-period-two/">An attracting period-two orbit in causal attention</a></td>
-      <td>One explicit three-token layer has an attracting two-cycle. The basin allows all three tokens to move; no general Transformer convergence claim is made.<br><strong>New:</strong> <a href="causal-attention-period-two/matched-causal-convergence.md">Point convergence with tied biases</a> for the specified planar and common rank-one matched models.</td>
+      <td>One explicit three-token layer has an attracting two-cycle. The basin allows all three tokens to move; no general Transformer convergence claim is made.<br><strong>New:</strong> <a href="causal-attention-period-two/matched-causal-convergence.md">Point convergence with tied biases</a> for the specified planar and common rank-one matched models. <a href="causal-attention-period-two/score-mismatch-bifurcation.md">Score mismatch and onset of a two-cycle</a> in a separate two-token example.</td>
       <td><a href="causal-attention-period-two/Causal-Attention-Period-Two.pdf">PDF</a> · <a href="causal-attention-period-two/lean/">Lean</a><br><a href="https://doi.org/10.5281/zenodo.25036038">Zenodo preprint + Lean</a></td>
     </tr>
     <tr>
       <td><strong>Formal languages / theoretical computer science</strong></td>
       <td><a href="pattern-language-inclusion/">Strict descent for nonerasing pattern languages</a></td>
-      <td>Proves the strict-descent part of Luo’s conjecture for upper excess at most 3, with no bound on pattern length. The unrestricted conjecture remains open.<br><strong>New:</strong> <a href="pattern-language-inclusion/length-gap-two-descent.md">Gap-two descent with up to twenty double variables</a>.</td>
+      <td>Proves the strict-descent part of Luo’s conjecture for upper excess at most 3, with no bound on pattern length. The unrestricted conjecture remains open.<br><strong>New:</strong> <a href="pattern-language-inclusion/length-gap-two-descent.md">Gap-two descent through 28 double variables (73 over three symbols)</a>.</td>
       <td><a href="pattern-language-inclusion/Pattern-Languages-Upper-Excess-Three.pdf">PDF</a> · <a href="pattern-language-inclusion/lean/">Lean</a><br><a href="https://doi.org/10.5281/zenodo.25036057">Zenodo preprint + Lean</a></td>
     </tr>
     <tr>
